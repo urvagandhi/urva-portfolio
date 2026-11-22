@@ -264,6 +264,30 @@ function executeMockCommand(command, args) {
 }
 
 /**
+ * Retrieves the configured Upstash Redis REST URL.
+ */
+function getRedisUrl() {
+  return (
+    process.env.UPSTASH_REDIS_KV_REST_API_URL ||
+    process.env.KV_REST_API_URL ||
+    process.env.UPSTASH_REDIS_REST_API_URL ||
+    ''
+  );
+}
+
+/**
+ * Retrieves the configured Upstash Redis REST Token.
+ */
+function getRedisToken() {
+  return (
+    process.env.UPSTASH_REDIS_KV_REST_API_TOKEN ||
+    process.env.KV_REST_API_TOKEN ||
+    process.env.UPSTASH_REDIS_REST_API_TOKEN ||
+    ''
+  );
+}
+
+/**
  * Checks whether live Upstash Redis credentials are configured.
  *
  * @returns {boolean} True if live REST connection is possible
@@ -272,10 +296,7 @@ function hasLiveConfig() {
   if (process.env.USE_MOCK_REDIS === 'true') {
     return false;
   }
-  return Boolean(
-    process.env.UPSTASH_REDIS_KV_REST_API_URL &&
-    process.env.UPSTASH_REDIS_KV_REST_API_TOKEN
-  );
+  return Boolean(getRedisUrl() && getRedisToken());
 }
 
 /**
@@ -290,8 +311,8 @@ export async function executeCommand(command, ...args) {
     return executeMockCommand(command, args);
   }
 
-  const url = process.env.UPSTASH_REDIS_KV_REST_API_URL;
-  const token = process.env.UPSTASH_REDIS_KV_REST_API_TOKEN;
+  const url = getRedisUrl();
+  const token = getRedisToken();
 
   const timeoutMs = process.env.REDIS_TIMEOUT_MS
     ? Number(process.env.REDIS_TIMEOUT_MS)
@@ -340,8 +361,8 @@ export async function pipeline(commands) {
     return commands.map(([cmd, ...args]) => executeMockCommand(cmd, args));
   }
 
-  const url = process.env.UPSTASH_REDIS_KV_REST_API_URL;
-  const token = process.env.UPSTASH_REDIS_KV_REST_API_TOKEN;
+  const url = getRedisUrl();
+  const token = getRedisToken();
 
   const timeoutMs = process.env.REDIS_TIMEOUT_MS
     ? Number(process.env.REDIS_TIMEOUT_MS)

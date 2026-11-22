@@ -6,7 +6,8 @@ import { verifyAdminSession } from './token.js';
  */
 export async function getServerSideProps(context) {
   const { req, res } = context;
-  const isAuth = verifyAdminSession(req);
+  const requirePasskey = process.env.REQUIRE_DASHBOARD_PASSKEY !== 'false' && Boolean(process.env.DASHBOARD_SECRET_KEY);
+  const isAuth = !requirePasskey || verifyAdminSession(req);
 
   if (!isAuth && res) {
     res.statusCode = 404;
@@ -14,7 +15,8 @@ export async function getServerSideProps(context) {
 
   return {
     props: {
-      initialAuth: Boolean(isAuth)
+      initialAuth: Boolean(isAuth),
+      requirePasskey
     }
   };
 }

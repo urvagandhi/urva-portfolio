@@ -951,12 +951,35 @@ async function runIntegrationTests() {
       await statsHandler(req, res);
 
       assert.equal(res.statusCode, 200);
+      assert.equal(res.getHeader('cache-control'), 'public, s-maxage=300, stale-while-revalidate=600');
       assert.equal(typeof res.body.summary, 'object');
       assert.equal(res.body.summary.total_sent >= 1, true);
       assert.equal(res.body.summary.verified_opens >= 1, true);
       assert.equal(Array.isArray(res.body.slug_rankings), true);
       assert.equal(Array.isArray(res.body.company_rollups), true);
       assert.equal(Array.isArray(res.body.recent_events), true);
+
+      // Pre-aggregated summary serving from mail:reconciliation:stats
+      await hset(k('mail:reconciliation:stats'), {
+        sent_verified_total: '1014',
+        verified_opens: '148',
+        total_clicks: '85',
+        total_resume_views: '5'
+      });
+
+      const { req: preReq, res: preRes } = createMockReqRes({
+        method: 'GET',
+        query: { force: 'true' },
+        headers: {
+          cookie: `outreach_admin_session=${sessionCookie}`
+        }
+      });
+      await statsHandler(preReq, preRes);
+      assert.equal(preRes.statusCode, 200);
+      assert.equal(preRes.getHeader('x-stats-cache'), 'PRE_AGGREGATED');
+      assert.equal(preRes.getHeader('cache-control'), 'public, s-maxage=300, stale-while-revalidate=600');
+      assert.equal(preRes.body.summary.sent_verified_total, 1014);
+      assert.equal(preRes.body.summary.verified_opens, 148);
 
       // Unauthenticated request to /api/mail/stats returns 401
       const { req: unauthReq, res: unauthRes } = createMockReqRes({ method: 'GET' });

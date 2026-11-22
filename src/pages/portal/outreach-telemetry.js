@@ -368,7 +368,7 @@ function PaginationBar({
   );
 }
 
-export default function OutreachTelemetry({ initialAuth }) {
+export default function OutreachTelemetry({ initialAuth, requirePasskey = false }) {
   const [isAuthenticated, setIsAuthenticated] = useState(initialAuth);
   const [passkey, setPasskey] = useState('');
   const [showPass, setShowPass] = useState(false);
@@ -750,16 +750,18 @@ export default function OutreachTelemetry({ initialAuth }) {
                 <span>{isManualRefreshing ? 'Refreshing' : 'Refresh'}</span>
               </button>
 
-              {/* Sign Out Action */}
-              <button
-                type="button"
-                onClick={handleLogout}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-xs font-medium transition-colors cursor-pointer"
-                title="Sign out"
-              >
-                <LogOut className="w-3.5 h-3.5" />
-                <span>Sign out</span>
-              </button>
+              {/* Sign Out Action (Rendered only when passkey authentication is active) */}
+              {requirePasskey && (
+                <button
+                  type="button"
+                  onClick={handleLogout}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-xs font-medium transition-colors cursor-pointer"
+                  title="Sign out"
+                >
+                  <LogOut className="w-3.5 h-3.5" />
+                  <span>Sign out</span>
+                </button>
+              )}
             </div>
           </div>
 
