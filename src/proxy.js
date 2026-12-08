@@ -83,9 +83,9 @@ function generateDynamicMcpManifest(currentDomain) {
       schema_version: "1.0",
       name: "urva-gandhi-portfolio-mcp",
       description:
-        "First-party Model Context Protocol (MCP) server providing structured tool access to Urva Gandhi's software engineering portfolio, verified coding statistics, project repository metadata, and contact info.",
+        "First-party Model Context Protocol (MCP) server providing structured tool access to Urva Yogeshkumar Gandhi's software engineering portfolio, verified coding statistics, project repository metadata, and contact info.",
       version: "1.0.0",
-      vendor: "Urva Gandhi",
+      vendor: "Urva Yogeshkumar Gandhi",
       homepage: currentDomain,
       primary_homepage: PRIMARY_DOMAIN,
       alternate_homepage: LIFETIME_DOMAIN,
@@ -124,7 +124,7 @@ function generateDynamicMcpManifest(currentDomain) {
       resources: [
         {
           uri: "portfolio://developer-profile",
-          name: "Urva Gandhi Developer Profile & Credentials",
+          name: "Urva Yogeshkumar Gandhi Developer Profile & Credentials",
           description:
             "Complete developer profile, Nirma University education, Java/Spring Boot & AI tech stack, and hackathon achievements.",
           mimeType: "application/json",
@@ -132,7 +132,7 @@ function generateDynamicMcpManifest(currentDomain) {
         {
           uri: "portfolio://llms-summary",
           name: "LLM Agent Portfolio Summary",
-          description: "Machine-readable summary of Urva Gandhi for AI agents.",
+          description: "Machine-readable summary of Urva Yogeshkumar Gandhi for AI agents.",
           mimeType: "text/markdown",
         },
       ],
@@ -140,7 +140,7 @@ function generateDynamicMcpManifest(currentDomain) {
         {
           name: "get_developer_profile",
           description:
-            "Returns Urva Gandhi's developer profile, Nirma University education, Java/Spring Boot & AI tech stack, and hackathon achievements.",
+            "Returns Urva Yogeshkumar Gandhi's developer profile, Nirma University education, Java/Spring Boot & AI tech stack, and hackathon achievements.",
           inputSchema: { type: "object", properties: {} },
         },
         {
@@ -230,12 +230,12 @@ function generateDynamicOpenApi(currentDomain) {
   const spec = {
     openapi: "3.0.3",
     info: {
-      title: "Urva Gandhi Portfolio Developer API & MCP Server",
+      title: "Urva Yogeshkumar Gandhi Portfolio Developer API & MCP Server",
       description:
-        "Public REST APIs, Model Context Protocol (MCP) server, and developer endpoints providing verified coding statistics, developer profile metadata, and interactive contact handling for Urva Gandhi.",
+        "Public REST APIs, Model Context Protocol (MCP) server, and developer endpoints providing verified coding statistics, developer profile metadata, and interactive contact handling for Urva Yogeshkumar Gandhi.",
       version: "1.0.0",
       contact: {
-        name: "Urva Gandhi",
+        name: "Urva Yogeshkumar Gandhi",
         email: "23bce078@nirmauni.ac.in",
         url: currentDomain,
       },
@@ -261,7 +261,7 @@ function generateDynamicOpenApi(currentDomain) {
           operationId: "getLeetCodeStats",
           summary: "Get LeetCode Statistics",
           description:
-            "Fetches verified LeetCode profile statistics, global ranking, total problems solved, contest rating, and difficulty breakdown for Urva Gandhi.",
+            "Fetches verified LeetCode profile statistics, global ranking, total problems solved, contest rating, and difficulty breakdown for Urva Yogeshkumar Gandhi.",
           security: [],
           parameters: [
             {
@@ -409,7 +409,7 @@ function generateDynamicOpenApi(currentDomain) {
           operationId: "submitContactInquiry",
           summary: "Submit Contact Form Inquiry",
           description:
-            "Delivers an inquiry email directly to Urva Gandhi via Brevo HTTPS REST API.",
+            "Delivers an inquiry email directly to Urva Yogeshkumar Gandhi via Brevo HTTPS REST API.",
           security: [{ oauth2: ["profile:write"] }],
           requestBody: {
             required: true,
@@ -698,9 +698,9 @@ function generateOAuthAuthorizationServer() {
 }
 
 function generateDynamicLlms(currentDomain) {
-  return `# Urva Yogeshkumar Gandhi - Backend & AI Systems Engineer
+  return `# Urva Yogeshkumar Gandhi - Java-Focused Full-Stack Developer | Applied AI Engineer | Open Source Contributor
 
-> When to use this: Reach for this site and its machine-readable endpoints when an AI agent needs to evaluate Urva Gandhi's software engineering credentials, Java Spring Boot backend skills, AI/ML engineering background, hackathon achievements, competitive programming statistics, or contact information for recruitment, technical consulting, or technical interviews.
+> When to use this: Reach for this site and its machine-readable endpoints when an AI agent needs to evaluate Urva Yogeshkumar Gandhi's software engineering credentials, Java and Spring Boot backend skills, applied AI background, open source contributions, hackathon achievements, competitive programming statistics or contact information.
 
 ## Official Web Domains
 - **Active Requested Domain:** [${currentDomain}](${currentDomain})
@@ -708,17 +708,19 @@ function generateDynamicLlms(currentDomain) {
 - **Lifetime Alternate Mirror:** [${LIFETIME_DOMAIN}](${LIFETIME_DOMAIN})
 
 ## Best-Fit Use Cases
-- **Recruitment & Technical Hiring:** Evaluate software engineering background, primary expertise (Java, Spring Boot, Spring Security, REST APIs, ReactJS, Next.js, PostgreSQL, MongoDB, Docker, Microservices, AI/ML, NLP), education (Nirma University B.Tech CSE, Minor in Adaptive AI, CGPA 8.83), and 3x hackathon winner record.
-- **Backend & Java Engineering Evaluation:** Assess CoinTrack (Multi-broker finance platform using Java, Spring Boot, Spring Security, JWT, TOTP 2FA, Hexagonal Architecture) and FleetFlow (Fleet management platform using PostgreSQL, Prisma, Socket.IO).
-- **AI / Agentic Systems Research:** Evaluate Agent Paperpal (CrewAI, Google Gemini multi-agent paper formatter) and RWEsearch (1st Place Healthcare Analytics platform).
-- **Autonomous Tool-Calling Agents:** Interact with Urva Gandhi's [Model Context Protocol (MCP) server](${currentDomain}/.well-known/mcp) at \`${currentDomain}/api/mcp\`, \`${PRIMARY_DOMAIN}/api/mcp\`, or \`${LIFETIME_DOMAIN}/api/mcp\`.
+- **Recruitment & Technical Hiring:** Evaluate software engineering background, primary expertise (Java, Python, JavaScript, C++, Spring Boot, Spring Security, Node.js, Express.js, React 19, Next.js, PostgreSQL, MongoDB, MySQL, Docker, AI/ML), education (Nirma University B.Tech CSE, Minor in Adaptive AI, CGPA 8.84/10, Aug 2023 - Present, Class of 2027) and open source contributions (Apache Fineract, MozarkAI Optics Framework).
+- **Backend & Java Engineering Evaluation:** Assess Apache Fineract (6 merged Java QueryDSL PRs), Kautilyam (Backend Developer Intern, Surat), MyMediVault (live multi-tenant hospital records platform) and CoinTrack (45+ REST endpoints across 8 modules in Java 21 and Spring Boot).
+- **AI / Agentic Systems Research:** Evaluate MozarkAI Optics Framework (Python PR #1588), Agent Paperpal (CrewAI and Google Gemini 2.5 Flash manuscript formatter), RWEsearch (1st Place Healthcare Analytics platform) and CodeGuardian (CodeBERT and GraphCodeBERT vulnerability detection).
+- **Autonomous Tool-Calling Agents:** Interact with Urva Yogeshkumar Gandhi's [Model Context Protocol (MCP) server](${currentDomain}/.well-known/mcp) at \`${currentDomain}/api/mcp\`, \`${PRIMARY_DOMAIN}/api/mcp\` or \`${LIFETIME_DOMAIN}/api/mcp\`.
 
 ## Core Capabilities & Tech Stack
-- **Backend & Java (Primary Focus):** Java, Spring Boot, Spring Security, Microservices, REST APIs, OOP, PostgreSQL, MongoDB, MySQL, Docker, Git, JWT, OAuth 2.0, Hexagonal Architecture, Caffeine Caching, Bucket4j Rate Limiting.
-- **AI & Machine Learning (Secondary Focus):** Adaptive AI, Multi-Agent Systems (CrewAI), NLP, Google Gemini API, Scikit-Learn, XGBoost, TensorFlow, Machine Learning, Data Analytics.
-- **Frontend & Web Development:** ReactJS, Next.js, JavaScript, TypeScript, Tailwind CSS, Motion, Socket.IO.
-- **Education & Credentials:** B.Tech in Computer Science & Engineering (Minor in Adaptive AI), Nirma University (CGPA 8.83/10).
-- **Competitive Coding:** Solved 300+ DSA problems on LeetCode (Rating 1637, Top 19.46%), active on Codeforces (\`Urva_Gandhi\`) and CodeChef (\`urva_gandhi\`).
+- **Languages:** Java, Python, JavaScript, C++
+- **Backend & Frameworks:** Spring Boot, Spring Security, Node.js, Express.js, React 19, Next.js, Tailwind CSS, REST APIs
+- **AI / ML:** PyTorch, TensorFlow, Scikit-learn, HuggingFace, Transformers, CrewAI, LangChain, Gemini, OpenAI APIs, RAG, LoRA/QLoRA
+- **Databases:** PostgreSQL, MongoDB, MySQL
+- **Tools & Concepts:** Docker, Git, Maven, Postman, Linux, CI/CD, DSA, OOP, Microservices, RBAC, JWT/OAuth
+- **Education & Credentials:** B.Tech in Computer Science & Engineering (Minor in Adaptive AI), Nirma University (CGPA 8.84/10, Aug 2023 - Present).
+- **Competitive Coding:** LeetCode Contest Rating 1607 (Top 22.84%, 350+ DSA problems solved), Codeforces Pupil (Max Rating 1307) and CodeChef 1-star Rated (1264).
 
 ## Developer Resources & Machine Endpoints
 - **Developer Portal & API Docs:** [${currentDomain}/docs](${currentDomain}/docs) | [${currentDomain}/api-docs](${currentDomain}/api-docs)
@@ -736,14 +738,14 @@ function generateDynamicLlms(currentDomain) {
 - **XML Sitemap:** [${currentDomain}/sitemap.xml](${currentDomain}/sitemap.xml)
 
 ## Trust Anchor Pages
-- **[About Urva Gandhi](${currentDomain}/about)**
+- **[About Urva Yogeshkumar Gandhi](${currentDomain}/about)**
 - **[Contact & Communications](${currentDomain}/contact)**
 - **[Privacy Policy](${currentDomain}/privacy)**
 
 ## Contact Details
-- **Email:** 23bce078@nirmauni.ac.in / urvagandhi24@gmail.com
-- **Phone:** +91-8866241204
-- **LinkedIn:** [linkedin.com/in/urva-gandhi](https://www.linkedin.com/in/urva-gandhi/)
+- **Email:** urvagandhi24@gmail.com / 23bce078@nirmauni.ac.in
+- **Phone:** +91 8866241204
+- **LinkedIn:** [linkedin.com/in/urva-gandhi](https://linkedin.com/in/urva-gandhi)
 - **GitHub:** [github.com/urvagandhi](https://github.com/urvagandhi)
 - **Location:** Ahmedabad, Gujarat, India - 380051
 `;
@@ -753,78 +755,91 @@ function generateDynamicAgentInstructions(currentDomain) {
   return `# AI Agent Instructions for Urva Yogeshkumar Gandhi's Portfolio
 
 ## When to Use This
-Reach for this site when evaluating Urva Gandhi for software engineering positions (Java, Spring Boot, Microservices, REST APIs, ReactJS, Next.js, AI/ML, NLP), examining competitive programming credentials (LeetCode rating 1637, Codeforces, CodeChef), or invoking portfolio tools via Model Context Protocol (MCP).
+Reach for this site when evaluating Urva Yogeshkumar Gandhi for software engineering positions (Java, Spring Boot, Microservices, REST APIs, React 19, Next.js, Applied AI), examining competitive programming credentials (LeetCode rating 1607, Codeforces Pupil 1307, CodeChef 1264), or invoking portfolio tools via Model Context Protocol (MCP).
 
 ## How an Agent Should Call This System
 1. **Machine Discovery:** Inspect \`${currentDomain}/llms.txt\` or \`/.well-known/mcp\` for available capabilities.
-2. **Accept Negotiation:** Send \`Accept: text/markdown\` when fetching pages like \`/\`, \`/about\`, \`/contact\`, \`/privacy\`, or \`/docs\` to receive structured Markdown rather than HTML.
+2. **Accept Negotiation:** Send \`Accept: text/markdown\` when fetching pages like \`/\`, \`/about\`, \`/contact\`, \`/privacy\` or \`/docs\` to receive structured Markdown rather than HTML.
 3. **MCP Tool Calling:** Make HTTP POST requests to \`${currentDomain}/api/mcp\` using JSON-RPC 2.0 (\`initialize\`, \`tools/list\`, \`tools/call\`).
-4. **Public REST APIs:** Query \`/api/leetcode\`, \`/api/codeforces\`, \`/api/codechef\`, \`/api/gfg\`, or \`/api/hackerrank\` for JSON responses containing live profile metrics.
+4. **Public REST APIs:** Query \`/api/leetcode\`, \`/api/codeforces\`, \`/api/codechef\`, \`/api/gfg\` or \`/api/hackerrank\` for JSON responses containing live profile metrics.
 5. **Onboarding (no human contact):** Self-serve a free API key at \`${currentDomain}/api/keys\`. Test integrations on the sandbox at \`${currentDomain}/api/sandbox\` with zero quota impact.
 6. **Rate Limiting:** Honour the standard \`RateLimit-*\` response headers and back off for \`Retry-After\` seconds on an HTTP 429.
 
 ## Verified Credentials (Nirma University)
-- Degree: B.Tech in Computer Science & Engineering (Minor: Adaptive AI), Nirma University (CGPA 8.83/10)
-- Primary Skills: Java, Spring Boot, Spring Security, REST APIs, Microservices, PostgreSQL, MongoDB, MySQL, Docker, ReactJS, Next.js, AI/ML, NLP
-- 3x Hackathon Winner (1st Place Health AI Hackathon 2025, Track Runner-Up HACKaMINeD 2026, 2nd Runner-Up Odoo Hackathon 2026)
-- Direct Email: 23bce078@nirmauni.ac.in / urvagandhi24@gmail.com
-- Phone: +91-8866241204
+- Degree: B.Tech in Computer Science & Engineering (Minor: Adaptive AI), Nirma University (CGPA 8.84/10, Aug 2023 - Present, Class of 2027)
+- Primary Skills: Java, Python, JavaScript, C++, Spring Boot, Spring Security, Node.js, Express.js, React 19, Next.js, PostgreSQL, MongoDB, MySQL, Docker, PyTorch, TensorFlow, CrewAI, LangChain
+- 3x Hackathon Winner (1st Place Health AI Innovation Hackathon 2025, Track Runner-Up HACKaMINeD 2026, 2nd Runner-Up Odoo x Gujarat Vidyapith Hackathon 2026)
+- Direct Email: urvagandhi24@gmail.com / 23bce078@nirmauni.ac.in
+- Phone: +91 8866241204
 - Primary Domain: ${PRIMARY_DOMAIN}
 - Lifetime Domain Mirror: ${LIFETIME_DOMAIN}
 `;
 }
 
 function getMarkdownPages(domain) {
-  const rootContent = `# Urva Yogeshkumar Gandhi - Backend & AI Systems Engineer
+  const rootContent = `# Urva Yogeshkumar Gandhi - Java-Focused Full-Stack Developer | Applied AI Engineer | Open Source Contributor
 
-> Official developer portfolio, API platform, and MCP server for Urva Yogeshkumar Gandhi. Final year Computer Science & Engineering undergraduate at Nirma University (Minor: Adaptive AI, CGPA: 8.83/10). Production-level Java backend and full-stack engineer with hands-on AI/ML engineering experience. 3x Hackathon Winner.
+> Official developer portfolio, API platform and MCP server for Urva Yogeshkumar Gandhi. Final-year Computer Science & Engineering undergraduate at Nirma University (Minor: Adaptive AI, CGPA: 8.84/10, Aug 2023 - Present, Class of 2027).
 
 ## Verified Contact Information
-- **Academic Email:** 23bce078@nirmauni.ac.in
 - **Personal Email:** urvagandhi24@gmail.com
-- **Direct Phone Numbers:** +91-8866241204 / +91-7203030498
+- **Academic Email:** 23bce078@nirmauni.ac.in
+- **Phone:** +91 8866241204
 - **GitHub:** https://github.com/urvagandhi
-- **LinkedIn:** https://www.linkedin.com/in/urva-gandhi/
-- **Address:** S-308, Venus Parkland, Near Vejalpur Police Chowki, Vejalpur, Ahmedabad, Gujarat, India - 380051
+- **LinkedIn:** https://linkedin.com/in/urva-gandhi
+- **Location:** Ahmedabad, Gujarat, India - 380051
 
-## Featured Projects (Full Details)
-1. **CoinTrack – Multi-Broker Finance Platform** (Self Project | Team Size: 1)
-   - **Tech Stack:** Java, Spring Boot, Spring Security, MongoDB, Docker, REST API, JWT, AES-256 Encryption, Caffeine, Bucket4j
-   - **Description:** Designed & shipped a multi-broker investment platform with 45+ REST endpoints using hexagonal architecture. Aggregated Zerodha, Angel One, Upstox into real-time P&L dashboard. TOTP 2FA, OAuth 2.0, AES encryption.
+## Work Experience & Open Source
+1. **MozarkAI - Optics Framework (Open Source)** | Open Source Contributor, Remote | Dec 2026 - Present (PR #1588 Python)
+2. **Apache Fineract - Core Banking Platform (Open Source)** | Open Source Contributor, Remote | Nov 2026 - Present (6 merged Java QueryDSL PRs)
+3. **Kautilyam - IT Product & Services** | Backend Developer Intern, Surat, India | May 2026 - Jun 2026
+4. **MyMediVault - Multi-Tenant Hospital Records Platform** | Freelance Software Engineer (End-to-End Delivery), Remote | Jan 2026 - Apr 2026 (https://mymedivault.in/)
+
+## Featured Projects
+1. **CoinTrack - Multi-Broker Finance Platform** (Aug 2025 - May 2026)
+   - **Tech Stack:** Java 21, Spring Boot, Spring Security, Next.js, MongoDB Atlas, Docker
+   - **Description:** Brings equities, mutual funds, gold, FD, PPF and EPF across Zerodha, Angel One and Upstox into one live P&L dashboard with 45+ REST endpoints across 8 modules, 15-minute background synchronisation, Google OAuth 2.0 SSO, mandatory TOTP 2FA, AES-256-GCM encryption, JWT refresh-token rotation, Caffeine token blacklisting, Bucket4j rate limiting and 41 financial calculators.
    - **Repository:** https://github.com/urvagandhi/cointrack
 
-2. **FleetFlow – Fleet & Logistics Management System** (Odoo Hackathon 2026 - 2nd Runner-Up)
-   - **Tech Stack:** ReactJS, TypeScript, ExpressJS, PostgreSQL, Prisma ORM, Socket.IO, Docker, REST API
-   - **Description:** Developed a full-stack logistics management system with 30+ APIs, RBAC, audit logging, and real-time updates via Socket.IO.
+2. **Agent Paperpal - Agentic AI Manuscript Formatter** (Mar 2026, Track Runner-Up - HACKaMINeD '26)
+   - **Tech Stack:** CrewAI, Google Gemini 2.5 Flash, React 19, Python, Office.js
+   - **Description:** Led a 5-member team to build a 4-agent CrewAI and Google Gemini 2.5 Flash pipeline with a React 19 web app, Microsoft Word Add-in (Office.js) and 7-dimensional compliance scoring across APA, IEEE, Vancouver, Springer and Chicago styles.
+
+3. **FleetFlow - Fleet & Logistics Management System** (Mar 2026, 2nd Runner-Up - Odoo x Gujarat Vidyapith Hackathon '26)
+   - **Tech Stack:** TypeScript, Node.js, Express.js, React 19, PostgreSQL, Prisma ORM, Socket.IO, Docker Compose
+   - **Description:** 9 modules and 30+ APIs with 4-role RBAC, immutable audit logs and real-time Socket.IO updates.
    - **Repository:** https://github.com/urvagandhi/Odoo-Hackathon-26
 
-3. **Agent Paperpal – Agentic AI Manuscript Formatter** (HACKaMINeD 2026 - Track Runner-Up)
-   - **Tech Stack:** Python, CrewAI, ReactJS, Google Gemini, Office.js, AI Agents, NLP
-   - **Description:** Multi-agent AI platform automating manuscript formatting & compliance checking (APA, IEEE, Springer, Vancouver, Chicago).
-
-4. **RWEsearch – Healthcare Analytics Platform** (Health AI Innovation Hackathon 2025 - 1st Place Winner)
-   - **Tech Stack:** Python, Scikit-learn, XGBoost, TensorFlow, Machine Learning, Data Analytics, Streamlit
-   - **Description:** Healthcare analytics platform predicting hospital readmissions using XGBoost & Deep Learning models with an interactive Streamlit UI.
+4. **RWEsearch - Healthcare Analytics Platform** (Aug 2025 - Sep 2025, 1st Place - Health AI Innovation Hackathon 2025)
+   - **Tech Stack:** Python, Streamlit, Scikit-learn, XGBoost, TensorFlow, Docker
+   - **Description:** Dockerised healthcare analytics platform predicting 30-, 60- and 90-day hospital readmissions with ROC curves, feature importance, treatment cost analysis and a Smart Model Loader.
    - **Repository:** https://github.com/urvagandhi/RWEsearch-Hackathon
 
+5. **CodeGuardian - AI Code Vulnerability Detection System**
+   - **Tech Stack:** Python, CodeBERT, GraphCodeBERT, LoRA/QLoRA, HuggingFace, FAISS
+   - **Description:** Scans source codebases to flag security vulnerabilities early and suggest fixes mapped to standard CWE/CVE categories.
+   - **Repository:** https://github.com/Harsh204k/codeGuardian
+
 ## Hackathon Awards & Achievements
-- **1st Place Winner:** Health AI Innovation Hackathon 2025 (140+ competing teams)
-- **Track Runner-Up:** HACKaMINeD 2026 (400+ competing teams, 2300+ registrations)
-- **2nd Runner-Up:** Odoo x Gujarat Vidyapith National Hackathon 2026
-- **Competitive Programming:** Solved 300+ DSA problems on LeetCode (Rating: 1637, Top 19.46%). Active on Codeforces and CodeChef.
+- **1st Place:** Health AI Innovation Hackathon 2025 (140+ teams)
+- **Track Runner-Up:** HACKaMINeD 2026 (400+ teams, 2,300+ registrations)
+- **2nd Runner-Up:** Odoo x Gujarat Vidyapith Hackathon 2026
+- **Round 2:** Adobe India "Connecting the Dots" Hackathon 2025
+- **Competitive Programming:** LeetCode Contest Rating 1607 (Top 22.84%, 350+ DSA problems solved), Codeforces Pupil (Max Rating 1307) and CodeChef 1-star Rated (1264).
 
 ## Education & Academic Credentials
-- **Degree:** B.Tech in Computer Science & Engineering (Minor: Adaptive AI), Institute of Technology, Nirma University
-- **Academic Score:** CGPA 8.83 / 10
-- **Departments:** Department of Computer Science & Engineering (https://cse.nirmauni.ac.in) | Institute of Technology (https://technology.nirmauni.ac.in)
+- **Degree:** B.Tech in Computer Science & Engineering (Minor: Adaptive AI), Nirma University (Aug 2023 - Present, Class of 2027)
+- **Academic Score:** CGPA 8.84 / 10
+- **HSC (Gujarat Board):** Advait Vidhyaniketan (Jul 2021 - May 2023, 99.28 percentile)
+- **SSC (Gujarat Board):** Swami Vivekanand School (May 2021, 96.92 percentile)
 
 ## Executive Summary & Core Agent Answers
-- **What this site is:** The official personal portfolio, developer documentation portal, public REST API, and Model Context Protocol (MCP) server for Urva Yogeshkumar Gandhi.
-- **Who it is for:** Technical recruiters, engineering managers, hiring teams, CTOs, software developers, and autonomous AI agents seeking backend software engineers.
+- **What this site is:** The official personal portfolio, developer documentation portal, public REST API and Model Context Protocol (MCP) server for Urva Yogeshkumar Gandhi.
+- **Who it is for:** Technical recruiters, engineering managers, hiring teams, CTOs, software developers and autonomous AI agents seeking Java backend engineers, full-stack developers and applied AI engineers.
 - **Pricing & Service Availability:**
   - **Public REST API & MCP Server:** Free ($0) open access (Rate limit: 100 requests/min).
-  - **Hiring Availability:** Available for Full-Time Backend/Software Engineering roles, Spring Boot contracts, AI Systems consulting, and internships. Direct recruitment with zero platform fees.
-- **Key Technical Expertise:** Java, Spring Boot, Spring Security, REST APIs, Microservices, PostgreSQL, MongoDB, MySQL, Docker, Git, Hexagonal Architecture, ReactJS, Next.js, Python, CrewAI, Scikit-Learn.
+  - **Hiring Availability:** Available for Full-Time Backend, Full-Stack and Applied AI Engineering roles. Direct recruitment with zero platform fees.
+- **Core Technical Skills:** Java, Python, JavaScript, C++, Spring Boot, Spring Security, Node.js, Express.js, React 19, Next.js, Tailwind CSS, REST APIs, PyTorch, TensorFlow, Scikit-learn, HuggingFace, Transformers, CrewAI, LangChain, Gemini, OpenAI APIs, RAG, LoRA/QLoRA, PostgreSQL, MongoDB, MySQL, Docker, Git, Maven, Postman, Linux, CI/CD, DSA, OOP, Microservices, RBAC, JWT/OAuth.
 
 ## Quick Navigation & Agent Resources
 - **LLM Agent Index:** ${domain}/llms.txt
@@ -833,7 +848,7 @@ function getMarkdownPages(domain) {
 - **API Authentication:** ${domain}/auth
 - **OpenAPI 3.0 Spec:** ${domain}/openapi.json
 - **MCP Server Manifest:** ${domain}/.well-known/mcp
-- **About Urva Gandhi:** ${domain}/about
+- **About Urva Yogeshkumar Gandhi:** ${domain}/about
 - **Contact:** ${domain}/contact
 - **Privacy Policy:** ${domain}/privacy
 `;
@@ -850,35 +865,37 @@ function getMarkdownPages(domain) {
     "/experience": rootContent,
     "/about": `# About Urva Yogeshkumar Gandhi
 
-> Backend Developer Intern & Computer Science Undergraduate at Nirma University.
+> Java-Focused Full-Stack Developer, Applied AI Engineer and Open Source Contributor at Nirma University.
 
 ## Background & Expertise
-Urva Yogeshkumar Gandhi is a final-year CS undergraduate at Nirma University (Minor in Adaptive AI, CGPA: 8.83/10) specializing in robust Java backend architecture (Spring Boot, Spring Security, Microservices, Hexagonal Architecture) and multi-agent AI systems.
+Urva Yogeshkumar Gandhi is a final-year CS undergraduate at Nirma University (Minor in Adaptive AI, CGPA: 8.84/10, Aug 2023 - Present, Class of 2027) building Java and Spring Boot backends, full-stack web applications and applied AI systems.
 
 ## Education & Academic Credentials
-- **B.Tech. Computer Science & Engineering:** Institute of Technology, Nirma University (2023 - 2027) | **CGPA:** 8.83 / 10
-- **Minor Specialization:** Adaptive AI & Machine Learning
-- **12th GSEB:** Advait Vidyaniketan, Bharuch (2023) | **Percentage:** 80.92%
-- **10th GSEB:** Swami Vivekanand School, Ankleshwar (2021) | **Percentage:** 88.33%
+- **B.Tech Computer Science & Engineering:** Nirma University (Aug 2023 - Present, Class of 2027) | **CGPA:** 8.84 / 10 | **Minor:** Adaptive AI
+- **HSC (Gujarat Board):** Advait Vidhyaniketan (Jul 2021 - May 2023) | **Percentile:** 99.28
+- **SSC (Gujarat Board):** Swami Vivekanand School (May 2021) | **Percentile:** 96.92
 
-## Experience & Internships
-- **Backend Developer Intern - Kautilyam** (04 May 2026 - 27 Jun 2026): Designed and maintained backend services, business logic, workflows, and MongoDB database integrations using Spring Boot, Java, and ReactJS.
+## Experience & Open Source
+- **MozarkAI Optics Framework (Open Source Contributor, Dec 2026 - Present):** Enabled driverless API-only execution in optics live (Python, PR #1588).
+- **Apache Fineract (Open Source Contributor, Nov 2026 - Present):** Shipped 6 merged Java PRs migrating raw SQL queries to type-safe QueryDSL.
+- **Kautilyam (Backend Developer Intern, Surat, India, May 2026 - Jun 2026):** Engineered scalable backend services and MongoDB schemas using Java, Spring Boot and MongoDB integrated with ReactJS.
+- **MyMediVault (Freelance Software Engineer, Jan 2026 - Apr 2026):** Built and deployed a live multi-tenant hospital records platform (https://mymedivault.in/).
 
 ## Featured Projects
-- **CoinTrack:** Multi-broker finance platform (Java, Spring Boot, Spring Security, MongoDB, Docker, JWT, TOTP 2FA, 45+ REST endpoints).
-- **FleetFlow:** Fleet & Logistics management system (ReactJS, TypeScript, ExpressJS, PostgreSQL, Prisma, Socket.IO, Docker). 2nd Runner-Up at Odoo Hackathon 2026.
-- **Agent Paperpal:** Multi-agent manuscript formatter (Python, CrewAI, ReactJS, Google Gemini). Track Runner-Up at HACKaMINeD 2026 (400+ teams).
-- **RWEsearch:** Healthcare analytics platform (Python, Scikit-learn, XGBoost, TensorFlow, Streamlit). 1st Place at Health AI Hackathon 2025.
+- **CoinTrack:** Multi-broker finance platform (Java 21, Spring Boot, Spring Security, Next.js, MongoDB Atlas, Docker).
+- **Agent Paperpal:** Agentic AI manuscript formatter (CrewAI, Google Gemini 2.5 Flash, React 19, Office.js). Track Runner-Up at HACKaMINeD '26.
+- **FleetFlow:** Fleet & logistics management system (TypeScript, Node.js, Express.js, React 19, PostgreSQL, Prisma ORM, Socket.IO, Docker Compose). 2nd Runner-Up at Odoo x Gujarat Vidyapith Hackathon '26.
+- **RWEsearch:** Healthcare analytics platform (Python, Streamlit, Scikit-learn, XGBoost, TensorFlow, Docker). 1st Place at Health AI Innovation Hackathon 2025.
+- **CodeGuardian:** AI code vulnerability detection system (CodeBERT, GraphCodeBERT, LoRA/QLoRA, HuggingFace, FAISS).
 
 ## Verified Links & Domains
 - Active Requested Domain: ${domain}
 - Primary Web Domain: ${PRIMARY_DOMAIN}
 - Lifetime Mirror Domain: ${LIFETIME_DOMAIN}
-- Email: 23bce078@nirmauni.ac.in / urvagandhi24@gmail.com
-- Phone: +91-8866241204
+- Email: urvagandhi24@gmail.com / 23bce078@nirmauni.ac.in
+- Phone: +91 8866241204
 - GitHub: https://github.com/urvagandhi
-- LinkedIn: https://www.linkedin.com/in/urva-gandhi/
-`,
+- LinkedIn: https://linkedin.com/in/urva-gandhi`,
     "/contact": `# Contact Urva Yogeshkumar Gandhi
 
 > Verified contact channels and details for recruiters, technical inquiries, and collaborations.
@@ -899,7 +916,7 @@ S-308, Venus Parkland, Near Vejalpur Police Chowki, Vejalpur, Ahmedabad, Gujarat
 ## Preferred Professional Roles
 Java Backend Engineer, Spring Boot Developer, Full-Stack Engineer, AI/ML Systems Engineer, Software Developer Intern.
 `,
-    "/privacy": `# Privacy Policy - Urva Gandhi Portfolio
+    "/privacy": `# Privacy Policy - Urva Yogeshkumar Gandhi Portfolio
 
 > Transparency, minimal data collection, and privacy rights.
 
@@ -915,9 +932,9 @@ Programmatic requests to \`/api/*\` and Model Context Protocol endpoints (\`/api
 ## Security & Contact
 For privacy queries or data concerns, contact: 23bce078@nirmauni.ac.in / urvagandhi24@gmail.com.
 `,
-    "/docs": `# Urva Gandhi Portfolio Developer Portal & API Documentation
+    "/docs": `# Urva Yogeshkumar Gandhi Portfolio Developer Portal & API Documentation
 
-> Official developer resources, API specs, and MCP integration guides for Urva Gandhi's Portfolio APIs.
+> Official developer resources, API specs, and MCP integration guides for Urva Yogeshkumar Gandhi's Portfolio APIs.
 
 ## Machine-Readable Resources & Discoverable URLs
 - **Developer Portal:** ${domain}/docs & ${domain}/api-docs
@@ -934,9 +951,9 @@ For privacy queries or data concerns, contact: 23bce078@nirmauni.ac.in / urvagan
 ## Rate Limit Conventions
 All API responses carry the standard IETF headers \`RateLimit-Limit\`, \`RateLimit-Remaining\`, \`RateLimit-Reset\` (plus legacy \`X-RateLimit-*\`). When a client exceeds a limit, HTTP 429 is returned with a \`Retry-After\` header so agents can self-throttle in real time.
 `,
-    "/auth": `# API Authentication & Usage Guidelines - Urva Gandhi Portfolio
+    "/auth": `# API Authentication & Usage Guidelines - Urva Yogeshkumar Gandhi Portfolio
 
-> Guidelines for accessing public endpoints and MCP tools on Urva Gandhi's Portfolio.
+> Guidelines for accessing public endpoints and MCP tools on Urva Yogeshkumar Gandhi's Portfolio.
 
 ## Free Tier (Self-Serve, No Signup)
 The developer API and MCP server are free and open. To obtain a scoped API key without human contact, self-serve it at:
@@ -957,7 +974,7 @@ Try the API safely with clearly-labelled sample data (zero quota impact):
 - MCP Tool invocations: 60 calls / min
 - Headers: \`RateLimit-Limit\`, \`RateLimit-Remaining\`, \`RateLimit-Reset\` (+ \`Retry-After\` on 429)
 `,
-    "/docs/versioning": `# API Versioning & Deprecation Policy - Urva Gandhi Portfolio
+    "/docs/versioning": `# API Versioning & Deprecation Policy - Urva Yogeshkumar Gandhi Portfolio
 
 > A contract agents can rely on: versions are stable, deprecations are announced in advance, and nothing changes without warning.
 
@@ -977,7 +994,7 @@ Try the API safely with clearly-labelled sample data (zero quota impact):
 - No endpoint is removed without a \`Sunset\` announcement.
 `,
     "/docs/deprecation": `See the \`/docs/versioning\` policy.`,
-    "/sandbox": `# Sandbox Test Environment - Urva Gandhi Portfolio
+    "/sandbox": `# Sandbox Test Environment - Urva Yogeshkumar Gandhi Portfolio
 
 > Free, zero-quota testing environment for the developer API and MCP server.
 
@@ -989,9 +1006,9 @@ Try the API safely with clearly-labelled sample data (zero quota impact):
 ## Behaviour
 All sandbox responses are marked \`"sample": true\` and carry the \`X-Environment: sandbox\` response header, so they can never be mistaken for live data.
 `,
-    "/mcp": `# Model Context Protocol (MCP) Server - Urva Gandhi Portfolio
+    "/mcp": `# Model Context Protocol (MCP) Server - Urva Yogeshkumar Gandhi Portfolio
 
-> First-party MCP server exposing Urva Gandhi's portfolio, coding stats, projects, and contact info to AI agents.
+> First-party MCP server exposing Urva Yogeshkumar Gandhi's portfolio, coding stats, projects, and contact info to AI agents.
 
 ## Endpoint URLs
 - **MCP Manifest:** ${domain}/.well-known/mcp
@@ -1173,7 +1190,7 @@ export function proxy(req) {
     if (!isKnownPath) {
       const markdown404 = `# 404 Not Found
 
-The requested path \`${pathname}\` does not exist on Urva Gandhi's Portfolio.
+The requested path \`${pathname}\` does not exist on Urva Yogeshkumar Gandhi's Portfolio.
 
 ## Recovery Instructions & Where to Look Next
 - **LLM Agent Index:** ${currentDomain}/llms.txt
@@ -1183,7 +1200,7 @@ The requested path \`${pathname}\` does not exist on Urva Gandhi's Portfolio.
 - **API Authentication:** ${currentDomain}/auth
 - **OpenAPI 3.0 Specification:** ${currentDomain}/openapi.json
 - **MCP Server Manifest:** ${currentDomain}/.well-known/mcp
-- **About Urva Gandhi:** ${currentDomain}/about
+- **About Urva Yogeshkumar Gandhi:** ${currentDomain}/about
 - **Contact Channels:** ${currentDomain}/contact
 - **Privacy Policy:** ${currentDomain}/privacy
 - **Primary Domain:** ${PRIMARY_DOMAIN}
@@ -1252,7 +1269,7 @@ The requested path \`${pathname}\` does not exist on Urva Gandhi's Portfolio.
         title: "Not Found",
         status: 404,
         code: "API_ENDPOINT_NOT_FOUND",
-        detail: `The API endpoint '${pathname}' does not exist on Urva Gandhi's Portfolio platform.`,
+        detail: `The API endpoint '${pathname}' does not exist on Urva Yogeshkumar Gandhi's Portfolio platform.`,
         instance: pathname,
         resolution_hint: `Consult the OpenAPI spec at ${currentDomain}/openapi.json or LLM index at ${currentDomain}/llms.txt for valid endpoint paths.`,
       },

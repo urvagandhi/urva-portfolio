@@ -243,7 +243,7 @@ import ProjectsShowcase from "@/components/sections/ProjectsShowcase.js";
 
 export default function Home() {
   const [mode] = useThemeSwitcher();
-  const [leetcodeSolvedCount, setLeetcodeSolvedCount] = useState(270);
+  const [leetcodeSolvedCount, setLeetcodeSolvedCount] = useState(350);
   const [topLanguage, setTopLanguage] = useState("Java");
   const router = useRouter();
   const { openContactModal } = useContactModal();
@@ -263,8 +263,8 @@ export default function Home() {
           const topLang =
             data.languages?.length > 0
               ? [...data.languages].sort(
-                  (a, b) => b.problemsSolved - a.problemsSolved,
-                )[0]?.languageName
+                (a, b) => b.problemsSolved - a.problemsSolved,
+              )[0]?.languageName
               : null;
           if (topLang) {
             setTopLanguage(topLang);
@@ -294,18 +294,18 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Urva Gandhi | Software Developer Portfolio</title>
+        <title>Urva Yogeshkumar Gandhi | Java Full-Stack Developer &amp; Applied AI Engineer</title>
         <meta
           name="description"
-          content="Urva Gandhi — CSE undergraduate at Nirma University, full-stack developer and 3x hackathon winner in React.js, Spring Boot, and ML."
+          content="Urva Yogeshkumar Gandhi, final-year CSE undergraduate at Nirma University (CGPA 8.84). Java-focused full-stack developer, applied AI engineer and open source contributor."
         />
 
         {/* SEO meta tags */}
         <meta
           name="keywords"
-          content="Urva Gandhi, Urva Gandhi portfolio, full-stack developer, software engineer, Nirma University, React developer, Spring Boot developer, machine learning engineer, hackathon winner, Java developer, Python developer, web developer portfolio, computer science student"
+          content="Urva Yogeshkumar Gandhi, Urva Yogeshkumar Gandhi portfolio, Java full-stack developer, applied AI engineer, open source contributor, Apache Fineract, MozarkAI, Nirma University, Spring Boot developer, React developer, machine learning engineer, hackathon winner"
         />
-        <meta name="author" content="Urva Gandhi" />
+        <meta name="author" content="Urva Yogeshkumar Gandhi" />
         <meta
           name="robots"
           content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
@@ -315,14 +315,14 @@ export default function Home() {
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://urvagandhi.tech/" />
-        <meta property="og:site_name" content="Urva Gandhi Portfolio" />
+        <meta property="og:site_name" content="Urva Yogeshkumar Gandhi Portfolio" />
         <meta
           property="og:title"
-          content="Urva Gandhi | Software Developer Portfolio"
+          content="Urva Yogeshkumar Gandhi | Java Full-Stack Developer &amp; Applied AI Engineer"
         />
         <meta
           property="og:description"
-          content="Software developer specializing in Java, Spring Boot, and Machine Learning. 3x Hackathon Winner across 500+ teams. View projects, skills, and experience."
+          content="Java-focused full-stack developer, applied AI engineer and open source contributor (Apache Fineract, MozarkAI Optics Framework). 3x Hackathon Winner."
         />
         <meta
           property="og:image"
@@ -332,7 +332,7 @@ export default function Home() {
         <meta property="og:image:height" content="630" />
         <meta
           property="og:image:alt"
-          content="Urva Gandhi — Full-Stack Developer"
+          content="Urva Yogeshkumar Gandhi, Java Full-Stack Developer and Applied AI Engineer"
         />
         <meta property="og:locale" content="en_US" />
 
@@ -340,11 +340,11 @@ export default function Home() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Urva Gandhi | Software Developer Portfolio"
+          content="Urva Yogeshkumar Gandhi | Java Full-Stack Developer &amp; Applied AI Engineer"
         />
         <meta
           name="twitter:description"
-          content="Full-stack developer specializing in React.js, Spring Boot, and Machine Learning. Explore projects and experience."
+          content="Java-focused full-stack developer, applied AI engineer and open source contributor. Explore projects, open source work and experience."
         />
         <meta
           name="twitter:image"
@@ -352,7 +352,7 @@ export default function Home() {
         />
         <meta
           name="twitter:image:alt"
-          content="Urva Gandhi — Full-Stack Developer"
+          content="Urva Yogeshkumar Gandhi, Java Full-Stack Developer and Applied AI Engineer"
         />
 
         {/* JSON-LD Structured Data for Google Knowledge Graph */}
@@ -365,17 +365,17 @@ export default function Home() {
                 {
                   "@type": "WebSite",
                   "@id": "https://urvagandhi.tech/#website",
-                  name: "Urva Gandhi Portfolio",
+                  name: "Urva Yogeshkumar Gandhi Portfolio",
                   url: "https://urvagandhi.tech",
                   description:
-                    "Portfolio of Urva Gandhi — Full-Stack Developer & ML Engineer",
+                    "Portfolio of Urva Yogeshkumar Gandhi, Java-Focused Full-Stack Developer, Applied AI Engineer and Open Source Contributor",
                   inLanguage: "en-US",
                 },
                 {
                   "@type": "WebPage",
                   "@id": "https://urvagandhi.tech/#webpage",
                   url: "https://urvagandhi.tech/",
-                  name: "Urva Gandhi | Software Developer Portfolio",
+                  name: "Urva Yogeshkumar Gandhi | Java Full-Stack Developer & Applied AI Engineer",
                   isPartOf: {
                     "@id": "https://urvagandhi.tech/#website",
                   },
@@ -383,18 +383,19 @@ export default function Home() {
                     "@id": "https://urvagandhi.tech/#person",
                   },
                   description:
-                    "Portfolio showcasing projects, skills, and experience of Urva Gandhi — a full-stack developer and ML engineer.",
+                    "Portfolio showcasing projects, open source contributions, skills and experience of Urva Yogeshkumar Gandhi.",
                   inLanguage: "en-US",
                 },
                 {
                   "@type": "Person",
                   "@id": "https://urvagandhi.tech/#person",
-                  name: "Urva Gandhi",
+                  name: "Urva Yogeshkumar Gandhi",
                   url: "https://urvagandhi.tech",
                   image: "https://urvagandhi.tech/images/profile/urva.png",
-                  jobTitle: "Full-Stack Developer",
+                  jobTitle:
+                    "Java-Focused Full-Stack Developer | Applied AI Engineer | Open Source Contributor",
                   description:
-                    "Computer Science undergraduate at Nirma University. Full-stack developer with expertise in React.js, Spring Boot, and Machine Learning.",
+                    "Final-year Computer Science undergraduate at Nirma University (Minor: Adaptive AI, CGPA: 8.84/10) and Open Source Contributor at Apache Fineract and MozarkAI Optics Framework.",
                   alumniOf: {
                     "@type": "CollegeOrUniversity",
                     name: "Nirma University",
@@ -440,7 +441,7 @@ export default function Home() {
               <div className="w-[80%] max-w-[400px] lg:w-full lg:max-w-full lg:flex lg:justify-center">
                 <Image
                   src={profilePic}
-                  alt="Urva Gandhi"
+                  alt="Urva Yogeshkumar Gandhi"
                   className="h-auto w-full rounded-2xl"
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 400px"
                   priority
@@ -449,13 +450,14 @@ export default function Home() {
             </div>
             <div className="flex w-1/2 flex-col items-center self-center lg:w-full lg:text-center">
               <TypewriterText
-                text="Building Intelligent Systems & Transforming Ideas into Production Code."
-                className="!text-left !text-6xl xl:!text-5xl lg:!text-center lg:!text-6xl md:!text-5xl sm:!text-3xl"
+                text="Java-Focused Full-Stack Developer, Applied AI Engineer and Open Source Contributor."
+                className="!text-left !text-5xl xl:!text-4xl lg:!text-center lg:!text-5xl md:!text-4xl sm:!text-3xl"
               />
               <p className="my-4 text-base font-medium md:text-sm sm:!text-xs">
-                I don&apos;t just write code — I architect solutions. Full-stack
-                developer × ML enthusiast × Hackathon winner. Obsessed with
-                building systems that actually matter.
+                Final-year Computer Science undergraduate at Nirma University
+                (Minor in Adaptive AI, CGPA 8.84). Contributing to Apache
+                Fineract and MozarkAI Optics Framework while building Java
+                backends, full-stack products and applied AI systems.
               </p>
               <div className="mt-2 flex items-center self-start lg:self-center">
                 <AnimatedDownloadButton href="/urva-gandhi_resume.pdf" />
@@ -492,35 +494,35 @@ export default function Home() {
                 Biography
               </h2>
               <p className="font-medium">
-                Hi, I&apos;m <strong>Urva Gandhi</strong>, a Computer Science
-                undergraduate at Nirma University. I&apos;m a{" "}
-                <strong>passionate software engineer</strong> who thrives at the
-                intersection of
-                <strong> backend architecture</strong> and{" "}
-                <strong>artificial intelligence</strong>. My journey involves
-                transforming complex ideas into elegant, production-ready
-                solutions.
+                I&apos;m <strong>Urva Yogeshkumar Gandhi</strong>, a final-year B.Tech CSE
+                undergraduate at Nirma University (Minor in Adaptive AI, CGPA
+                8.84/10). I build Java and Spring Boot backends, full-stack web
+                applications and applied AI systems.
               </p>
               <p className="my-4 font-medium">
-                Currently, I&apos;m building <strong>CoinTrack</strong> (Unified
-                financial analytics) and
-                <strong> CodeGuardian</strong> (AI-powered secure code
-                analysis). I&apos;m deep diving into Data Structures &
-                Algorithms mastery, LLM Application Development & RAG systems,
-                and High-Performance Backend & System Design.
+                I contribute to open source projects including{" "}
+                <strong>Apache Fineract</strong> (6 merged Java PRs migrating
+                raw SQL to QueryDSL) and{" "}
+                <strong>MozarkAI Optics Framework</strong> (driverless API-only
+                execution in Python). I also shipped{" "}
+                <strong>MyMediVault</strong>, a live multi-tenant hospital
+                records platform for a clinical client, and interned as a
+                Backend Developer at <strong>Kautilyam</strong> in Surat.
               </p>
               <p className="font-medium">
-                Open to collaborating on real-time financial data pipelines, ML
-                deployment workflows & MLOps, and turning Hackathon prototypes
-                into Production systems. I&apos;ve solved{" "}
+                Outside work and open source, I have built{" "}
+                <strong>CoinTrack</strong>, <strong>Agent Paperpal</strong>,{" "}
+                <strong>FleetFlow</strong>, <strong>RWEsearch</strong> and{" "}
+                <strong>CodeGuardian</strong>, won 3 national hackathons and
+                solved{" "}
                 <Link
                   href="https://leetcode.com/u/urva_gandhi"
                   target="_blank"
                   className="underline underline-offset-2 text-primary dark:text-primaryDark"
                 >
                   {leetcodeSolvedCount}+ DSA problems in {topLanguage}
-                </Link>{" "}
-                and completed 4+ major projects.
+                </Link>
+                .
               </p>
             </div>
 
@@ -535,7 +537,7 @@ export default function Home() {
               />
               <Image
                 src={profilePic2}
-                alt="Urva Gandhi"
+                alt="Urva Yogeshkumar Gandhi"
                 className="h-auto w-full rounded-2xl"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               />
@@ -557,7 +559,7 @@ export default function Home() {
 
               <div className="flex flex-col items-end justify-center xl:items-center">
                 <span className="inline-block text-7xl font-bold md:text-6xl sm:text-5xl xs:text-4xl">
-                  <AnimatedNumbers value={4} />+
+                  <AnimatedNumbers value={5} />+
                 </span>
                 <h2 className="mb-4 text-xl font-medium capitalize text-dark/75 dark:text-light/75 xl:text-center md:text-lg sm:text-base xs:text-sm">
                   projects completed
@@ -619,22 +621,25 @@ export default function Home() {
       {/* Semantic HTML Fallback Container for Non-JS Crawlers & AI Agent Discovery */}
       <section
         className="sr-only"
-        aria-label="Urva Gandhi Developer & Agent Summary"
+        aria-label="Urva Yogeshkumar Gandhi Developer & Agent Summary"
       >
-        <h2>Urva Yogeshkumar Gandhi - Backend &amp; AI Systems Engineer</h2>
+        <h2>
+          Urva Yogeshkumar Gandhi: Java-Focused Full-Stack Developer, Applied AI
+          Engineer and Open Source Contributor
+        </h2>
         <p>
-          Urva Gandhi is a final-year Computer Science &amp; Engineering
+          Urva Yogeshkumar Gandhi is a final-year Computer Science &amp; Engineering
           undergraduate at Nirma University (Minor in Adaptive AI, CGPA:
-          8.83/10). He is a production-level Java backend developer and 3x
-          Hackathon Winner specializing in Spring Boot, Microservices, Hexagonal
-          Architecture, and Multi-Agent AI systems.
+          8.84/10). He is a Java backend and full-stack developer, applied AI
+          engineer, open source contributor (Apache Fineract, MozarkAI Optics
+          Framework) and 3x Hackathon Winner.
         </p>
 
         <h2>Who This Site Is For</h2>
         <p>
-          Technical recruiters, software engineering leads, hiring managers, and
+          Technical recruiters, software engineering leads, hiring managers and
           autonomous AI agents seeking backend software engineers, Spring Boot
-          developers, and AI systems consultants.
+          developers and applied AI engineers.
         </p>
 
         <h2>Pricing, Rates &amp; Availability</h2>
@@ -643,7 +648,7 @@ export default function Home() {
           <li>
             Open for Spring Boot &amp; Microservices contract development.
           </li>
-          <li>Open for AI Systems consulting &amp; software internships.</li>
+          <li>Open for Applied AI consulting &amp; software internships.</li>
           <li>
             Public REST API &amp; MCP Server endpoints: Free ($0) open access
             with standard 100 req/min rate limit. Zero recruitment platform fee.
@@ -653,29 +658,39 @@ export default function Home() {
         <h2>Key Differentiation</h2>
         <ul>
           <li>
-            Academic Record: CGPA 8.83 / 10 in B.Tech CSE (Minor: Adaptive AI)
-            at Institute of Technology, Nirma University.
+            Academic Record: CGPA 8.84 / 10 in B.Tech CSE (Minor: Adaptive AI)
+            at Institute of Technology, Nirma University (Aug 2023 – Present).
           </li>
           <li>
-            3x Hackathon Winner: 1st Place Health AI Hackathon 2025 (140+
-            teams), Track Runner-Up HACKaMINeD 2026 (400+ teams), 2nd Runner-Up
-            Odoo Hackathon 2026.
+            Open Source &amp; Experience: MozarkAI Optics Framework (Python PR
+            #1588), Apache Fineract (6 merged Java QueryDSL PRs), Kautilyam
+            (Backend Developer Intern, Surat) and MyMediVault (live multi-tenant
+            hospital records platform).
           </li>
           <li>
-            Verified DSA Stats: Solved 300+ LeetCode problems (Rating 1637, Top
-            19.46%). Active on Codeforces and CodeChef.
+            3x Hackathon Winner: 1st Place Health AI Innovation Hackathon 2025
+            (140+ teams), Track Runner-Up HACKaMINeD 2026 (400+ teams, 2,300+
+            registrations) and 2nd Runner-Up Odoo × Gujarat Vidyapith Hackathon
+            2026.
           </li>
           <li>
-            Featured Projects: CoinTrack (Java Spring Boot Hexagonal
-            Architecture), FleetFlow (Prisma/PostgreSQL), Agent Paperpal (CrewAI
-            multi-agent formatter), RWEsearch (Healthcare analytics).
+            Verified DSA Stats: Solved 350+ LeetCode problems (Contest Rating
+            1607, Top 22.84%). Codeforces Pupil (Max Rating 1307) and CodeChef
+            1-star (1264).
+          </li>
+          <li>
+            Featured Projects: CoinTrack (Java 21, Spring Boot, Next.js), Agent
+            Paperpal (CrewAI, Gemini 2.5 Flash, React 19), FleetFlow
+            (TypeScript, Express.js, PostgreSQL, Prisma), RWEsearch (Python,
+            Streamlit, XGBoost) and CodeGuardian (CodeBERT, GraphCodeBERT,
+            FAISS).
           </li>
         </ul>
 
         <h2>Contact Information</h2>
         <p>
-          Email: 23bce078@nirmauni.ac.in | urvagandhi24@gmail.com | Phone:
-          +91-8866241204
+          Email: urvagandhi24@gmail.com | 23bce078@nirmauni.ac.in | Phone:
+          +91 8866241204
         </p>
       </section>
     </>

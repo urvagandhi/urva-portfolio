@@ -7,9 +7,9 @@ const SAMPLE_DATA = {
     platform: "leetcode",
     totalActiveDays: 138,
     streak: 0,
-    solved: 300,
-    rating: 1637,
-    topPercentage: "19.46%",
+    solved: 350,
+    rating: 1607,
+    topPercentage: "22.84%",
   },
   codeforces: {
     platform: "codeforces",
@@ -39,20 +39,26 @@ const SAMPLE_DATA = {
   },
   profile: {
     platform: "profile",
-    name: "Urva Gandhi",
+    name: "Urva Yogeshkumar Gandhi",
     degree: "B.Tech CSE (Minor: Adaptive AI), Nirma University",
-    cgpa: "8.83/10",
+    cgpa: "8.84/10",
     primaryStack: [
       "Java",
       "Spring Boot",
       "Microservices",
       "REST APIs",
-      "AI/ML",
+      "Applied AI",
     ],
   },
   projects: {
     platform: "projects",
-    projects: ["CoinTrack", "FleetFlow", "Agent Paperpal", "RWEsearch"],
+    projects: [
+      "CoinTrack",
+      "Agent Paperpal",
+      "FleetFlow",
+      "RWEsearch",
+      "CodeGuardian",
+    ],
   },
   contact: {
     platform: "contact",

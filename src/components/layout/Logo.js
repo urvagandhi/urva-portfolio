@@ -8,7 +8,7 @@ const Logo = () => {
     <div className="flex flex-col items-center justify-center">
       <MotionLink
         href="/"
-        aria-label="Urva Gandhi - Home"
+        aria-label="Urva Yogeshkumar Gandhi - Home"
         className="relative flex items-center justify-center rounded-full w-16 h-16 overflow-hidden group"
         whileHover={{ scale: 1.15 }}
         whileTap={{ scale: 0.92 }}

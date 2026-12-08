@@ -73,7 +73,7 @@ function formatLocation(city, country, clientClass, ip = '', asNumber = '', via 
   let cleanCity = city || '';
   try {
     cleanCity = decodeURIComponent(cleanCity);
-  } catch (_) {}
+  } catch (_) { }
   const text = [cleanCity, country].filter(Boolean).join(', ') || 'Direct / Unknown';
   return {
     text,
@@ -341,11 +341,10 @@ function PaginationBar({
                 key={p}
                 type="button"
                 onClick={() => onPageChange(p)}
-                className={`w-7 h-7 rounded font-mono text-xs flex items-center justify-center transition-colors cursor-pointer tabular-nums ${
-                  isActive
+                className={`w-7 h-7 rounded font-mono text-xs flex items-center justify-center transition-colors cursor-pointer tabular-nums ${isActive
                     ? 'bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 font-semibold shadow-2xs'
                     : 'text-zinc-600 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-800'
-                }`}
+                  }`}
               >
                 {p}
               </button>
@@ -412,7 +411,7 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
         setCopiedEmail(email);
         setTimeout(() => setCopiedEmail(''), 2000);
       }
-    } catch (_) {}
+    } catch (_) { }
   };
 
   const handleCompanyFilterChange = (filter) => {
@@ -548,7 +547,7 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ action: 'logout' })
       });
-    } catch (_) {}
+    } catch (_) { }
     setIsAuthenticated(false);
     setStats(null);
   };
@@ -558,7 +557,7 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
     return (
       <>
         <Head>
-          <title>Outreach Telemetry Gateway | Urva Gandhi</title>
+          <title>Outreach Telemetry Gateway | Urva Yogeshkumar Gandhi</title>
           <meta name="robots" content="noindex, nofollow, noarchive" />
         </Head>
         <TransitionEffect />
@@ -654,10 +653,10 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
   const displayedCompaniesBase = companyFilter === 'opened'
     ? openedCompanies
     : companyFilter === 'prefetched'
-    ? prefetchedCompanies
-    : companyFilter === 'unopened'
-    ? unopenedCompanies
-    : companyRollups;
+      ? prefetchedCompanies
+      : companyFilter === 'unopened'
+        ? unopenedCompanies
+        : companyRollups;
 
   // Real-time search filter
   const displayedCompanies = useMemo(() => {
@@ -695,13 +694,13 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
   return (
     <>
       <Head>
-        <title>Outreach Telemetry | Urva Gandhi</title>
+        <title>Outreach Telemetry | Urva Yogeshkumar Gandhi</title>
         <meta name="robots" content="noindex, nofollow, noarchive" />
       </Head>
       <TransitionEffect />
       <main className="w-full min-h-screen text-zinc-900 dark:text-zinc-100 pb-20 pt-32 sm:pt-28 bg-[#f8f9fa] dark:bg-[#0a0a0c]">
         <div className="max-w-[1400px] w-full mx-auto px-6 sm:px-4">
-          
+
           {/* Console Header Bar */}
           <div className="flex items-end justify-between md:flex-col md:items-start gap-4 pb-6 mb-6 border-b border-zinc-200/80 dark:border-zinc-800/80">
             <div>
@@ -743,9 +742,8 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                 title="Refresh metrics"
               >
                 <RefreshCw
-                  className={`w-3.5 h-3.5 transition-transform ${
-                    isManualRefreshing || loadingStats ? 'animate-spin' : ''
-                  }`}
+                  className={`w-3.5 h-3.5 transition-transform ${isManualRefreshing || loadingStats ? 'animate-spin' : ''
+                    }`}
                 />
                 <span>{isManualRefreshing ? 'Refreshing' : 'Refresh'}</span>
               </button>
@@ -774,7 +772,7 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
 
           {/* 4 Top KPI Metric Cards in Desktop-First 4-Column Grid */}
           <div className="grid grid-cols-4 lg:grid-cols-2 sm:grid-cols-1 gap-4 w-full mb-6">
-            
+
             {/* Card 1: Total Companies Outreach */}
             <div className="p-5 rounded-xl border border-zinc-200/90 dark:border-zinc-800/90 bg-white dark:bg-[#121316] flex flex-col justify-between shadow-[0_1px_3px_rgba(0,0,0,0.04)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] hover:border-zinc-300 dark:hover:border-zinc-700 transition-colors">
               <div>
@@ -956,7 +954,7 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
 
           {/* Recruiter Engagement Hub Table Container */}
           <div className="rounded-xl border border-zinc-200/90 dark:border-zinc-800/90 bg-white dark:bg-[#121316] overflow-hidden shadow-[0_1px_3px_rgba(0,0,0,0.04)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
-            
+
             {/* Header: Title + Primary View Switcher */}
             <div className="p-4 sm:p-5 border-b border-zinc-200/80 dark:border-zinc-800/80 flex items-center justify-between lg:flex-col lg:items-start gap-4">
               <div>
@@ -970,8 +968,8 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                   {feedViewMode === 'company'
                     ? `${displayedCompanies.length} of ${companyRollups.length} organisations · ${recentEvents.length} interaction events`
                     : feedViewMode === 'flat'
-                    ? `${recentEvents.length} chronological interaction events`
-                    : `${blockedCompaniesList.length} quarantined addresses (${summary.total_blocked || 0} blocked · ${summary.total_bounced || 0} bounced)`
+                      ? `${recentEvents.length} chronological interaction events`
+                      : `${blockedCompaniesList.length} quarantined addresses (${summary.total_blocked || 0} blocked · ${summary.total_bounced || 0} bounced)`
                   }
                 </p>
               </div>
@@ -981,11 +979,10 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                 <button
                   type="button"
                   onClick={() => setFeedViewMode('company')}
-                  className={`px-3 py-1.5 rounded-md transition-colors flex items-center gap-1.5 cursor-pointer ${
-                    feedViewMode === 'company'
+                  className={`px-3 py-1.5 rounded-md transition-colors flex items-center gap-1.5 cursor-pointer ${feedViewMode === 'company'
                       ? 'bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 font-semibold shadow-2xs'
                       : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100'
-                  }`}
+                    }`}
                 >
                   <Building2 className="w-3.5 h-3.5" />
                   <span>Company View</span>
@@ -994,11 +991,10 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                 <button
                   type="button"
                   onClick={() => setFeedViewMode('flat')}
-                  className={`px-3 py-1.5 rounded-md transition-colors flex items-center gap-1.5 cursor-pointer ${
-                    feedViewMode === 'flat'
+                  className={`px-3 py-1.5 rounded-md transition-colors flex items-center gap-1.5 cursor-pointer ${feedViewMode === 'flat'
                       ? 'bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 font-semibold shadow-2xs'
                       : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100'
-                  }`}
+                    }`}
                 >
                   <Activity className="w-3.5 h-3.5" />
                   <span>All Events</span>
@@ -1007,11 +1003,10 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                 <button
                   type="button"
                   onClick={() => setFeedViewMode('blocked')}
-                  className={`px-3 py-1.5 rounded-md transition-colors flex items-center gap-1.5 cursor-pointer ${
-                    feedViewMode === 'blocked'
+                  className={`px-3 py-1.5 rounded-md transition-colors flex items-center gap-1.5 cursor-pointer ${feedViewMode === 'blocked'
                       ? 'bg-white dark:bg-zinc-900 text-red-600 dark:text-red-400 font-semibold shadow-2xs'
                       : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100'
-                  }`}
+                    }`}
                   title="View blocked domains and bounced email addresses"
                 >
                   <ShieldAlert className="w-3.5 h-3.5" />
@@ -1026,17 +1021,16 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
             {/* Sub-Filters & Real-Time Search Bar (for Company View) */}
             {feedViewMode === 'company' && (
               <div className="p-3.5 sm:p-3 bg-zinc-50/70 dark:bg-zinc-900/40 border-b border-zinc-200/80 dark:border-zinc-800/80 flex items-center justify-between lg:flex-col lg:items-stretch gap-3 text-xs">
-                
+
                 {/* Segmented Filter Control */}
                 <div className="inline-flex rounded-lg p-0.5 bg-zinc-200/60 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700/60 font-medium">
                   <button
                     type="button"
                     onClick={() => handleCompanyFilterChange('all')}
-                    className={`px-3 py-1.5 rounded-md transition-colors cursor-pointer flex items-center gap-1.5 ${
-                      companyFilter === 'all'
+                    className={`px-3 py-1.5 rounded-md transition-colors cursor-pointer flex items-center gap-1.5 ${companyFilter === 'all'
                         ? 'bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 font-semibold shadow-2xs'
                         : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100'
-                    }`}
+                      }`}
                   >
                     <span>All</span>
                     <span className="font-mono text-[11px] tabular-nums text-zinc-400">{companyRollups.length}</span>
@@ -1045,11 +1039,10 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                   <button
                     type="button"
                     onClick={() => handleCompanyFilterChange('opened')}
-                    className={`px-3 py-1.5 rounded-md transition-colors cursor-pointer flex items-center gap-1.5 ${
-                      companyFilter === 'opened'
+                    className={`px-3 py-1.5 rounded-md transition-colors cursor-pointer flex items-center gap-1.5 ${companyFilter === 'opened'
                         ? 'bg-white dark:bg-zinc-900 text-emerald-700 dark:text-emerald-400 font-semibold shadow-2xs'
                         : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100'
-                    }`}
+                      }`}
                     title="Verified human reads, clicks and resume views"
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
@@ -1060,11 +1053,10 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                   <button
                     type="button"
                     onClick={() => handleCompanyFilterChange('prefetched')}
-                    className={`px-3 py-1.5 rounded-md transition-colors cursor-pointer flex items-center gap-1.5 ${
-                      companyFilter === 'prefetched'
+                    className={`px-3 py-1.5 rounded-md transition-colors cursor-pointer flex items-center gap-1.5 ${companyFilter === 'prefetched'
                         ? 'bg-white dark:bg-zinc-900 text-blue-700 dark:text-blue-400 font-semibold shadow-2xs'
                         : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100'
-                    }`}
+                      }`}
                     title="Automated scanner or image proxy prefetch upon delivery"
                   >
                     <Cpu className="w-3.5 h-3.5 text-blue-500" />
@@ -1075,11 +1067,10 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                   <button
                     type="button"
                     onClick={() => handleCompanyFilterChange('unopened')}
-                    className={`px-3 py-1.5 rounded-md transition-colors cursor-pointer flex items-center gap-1.5 ${
-                      companyFilter === 'unopened'
+                    className={`px-3 py-1.5 rounded-md transition-colors cursor-pointer flex items-center gap-1.5 ${companyFilter === 'unopened'
                         ? 'bg-white dark:bg-zinc-900 text-zinc-800 dark:text-zinc-200 font-semibold shadow-2xs'
                         : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100'
-                    }`}
+                      }`}
                     title="Delivered to inbox, pending recruiter opening"
                   >
                     <span>Unopened</span>
@@ -1145,15 +1136,15 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                 {searchTerm
                   ? `No organisations matching "${searchTerm}"`
                   : companyFilter === 'opened'
-                  ? 'No human recruiter engagement recorded yet'
-                  : companyFilter === 'prefetched'
-                  ? 'No automated machine prefetches recorded'
-                  : companyFilter === 'unopened'
-                  ? 'All outreach emails have been engaged'
-                  : 'No company outreach registered yet'}
+                    ? 'No human recruiter engagement recorded yet'
+                    : companyFilter === 'prefetched'
+                      ? 'No automated machine prefetches recorded'
+                      : companyFilter === 'unopened'
+                        ? 'All outreach emails have been engaged'
+                        : 'No company outreach registered yet'}
               </div>
             ) : feedViewMode === 'company' ? (
-              
+
               /* Grouped Company Rollup Table with Dedicated Status Column */
               <div className="overflow-x-auto">
                 <table className="w-full text-left text-xs min-w-[840px]">
@@ -1174,8 +1165,8 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                       const compEvents = (Array.isArray(c.events) && c.events.length > 0)
                         ? c.events
                         : recentEvents.filter(
-                            (e) => (e.company || 'Unknown Organisation') === c.company
-                          );
+                          (e) => (e.company || 'Unknown Organisation') === c.company
+                        );
 
                       return (
                         <React.Fragment key={c.company}>
@@ -1366,21 +1357,19 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                                           return (
                                             <div
                                               key={`${att.token}-${attIdx}`}
-                                              className={`p-2.5 rounded border transition-colors ${
-                                                att.is_active
+                                              className={`p-2.5 rounded border transition-colors ${att.is_active
                                                   ? 'bg-emerald-500/[0.04] border-emerald-500/20'
                                                   : 'bg-white dark:bg-zinc-900/60 border-zinc-200 dark:border-zinc-800'
-                                              }`}
+                                                }`}
                                             >
                                               <div className="flex items-start justify-between sm:flex-col gap-2">
                                                 <div className="min-w-0 flex-1">
                                                   <div className="flex items-center gap-2 flex-wrap">
                                                     <span
-                                                      className={`w-4 h-4 rounded text-[9px] font-semibold font-mono flex items-center justify-center shrink-0 ${
-                                                        att.is_active
+                                                      className={`w-4 h-4 rounded text-[9px] font-semibold font-mono flex items-center justify-center shrink-0 ${att.is_active
                                                           ? 'bg-emerald-500 text-white'
                                                           : 'bg-red-500/15 text-red-600 dark:text-red-400 border border-red-500/30'
-                                                      }`}
+                                                        }`}
                                                     >
                                                       {att.is_active ? '✓' : att.step}
                                                     </span>
@@ -1412,15 +1401,14 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                                                     )}
 
                                                     <span
-                                                      className={`text-[9px] px-1.5 py-0.2 rounded font-medium ${
-                                                        att.is_active
+                                                      className={`text-[9px] px-1.5 py-0.2 rounded font-medium ${att.is_active
                                                           ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-400'
                                                           : isBlock
-                                                          ? 'bg-red-500/10 text-red-700 dark:text-red-400'
-                                                          : isVoid
-                                                          ? 'bg-purple-500/10 text-purple-700 dark:text-purple-400'
-                                                          : 'bg-amber-500/10 text-amber-700 dark:text-amber-400'
-                                                      }`}
+                                                            ? 'bg-red-500/10 text-red-700 dark:text-red-400'
+                                                            : isVoid
+                                                              ? 'bg-purple-500/10 text-purple-700 dark:text-purple-400'
+                                                              : 'bg-amber-500/10 text-amber-700 dark:text-amber-400'
+                                                        }`}
                                                     >
                                                       {att.is_active ? 'Active' : isBlock ? 'Blocked' : isVoid ? 'Voided' : 'Bounced'}
                                                     </span>
@@ -1617,7 +1605,7 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                 />
               </div>
             ) : feedViewMode === 'blocked' ? (
-              
+
               /* View Mode 3: Blocked & Bounced Quarantine Feed */
               <div className="overflow-x-auto">
                 <div className="p-4 bg-zinc-50/60 dark:bg-zinc-900/30 border-b border-zinc-200 dark:border-zinc-800 flex items-center justify-between sm:flex-col sm:items-start gap-3">
@@ -1727,19 +1715,18 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
 
                                 <td className="py-3.5 px-3 whitespace-nowrap">
                                   <span
-                                    className={`inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-medium border ${
-                                      item.status === 'blocked'
+                                    className={`inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-medium border ${item.status === 'blocked'
                                         ? 'bg-red-500/10 border-red-500/20 text-red-700 dark:text-red-400'
                                         : item.status === 'voided'
-                                        ? 'bg-purple-500/10 border-purple-500/20 text-purple-700 dark:text-purple-400'
-                                        : 'bg-amber-500/10 border-amber-500/20 text-amber-700 dark:text-amber-400'
-                                    }`}
+                                          ? 'bg-purple-500/10 border-purple-500/20 text-purple-700 dark:text-purple-400'
+                                          : 'bg-amber-500/10 border-amber-500/20 text-amber-700 dark:text-amber-400'
+                                      }`}
                                   >
                                     {item.status === 'blocked'
                                       ? 'Domain Block'
                                       : item.status === 'voided'
-                                      ? 'Voided for Retry'
-                                      : 'Address Bounce'}
+                                        ? 'Voided for Retry'
+                                        : 'Address Bounce'}
                                   </span>
                                 </td>
 
@@ -1810,7 +1797,7 @@ export default function OutreachTelemetry({ initialAuth, requirePasskey = false 
                 )}
               </div>
             ) : (
-              
+
               /* Flat Chronological Feed View */
               <div className="overflow-x-auto">
                 <table className="w-full text-left text-xs">

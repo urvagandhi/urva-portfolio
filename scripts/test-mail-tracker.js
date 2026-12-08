@@ -1079,7 +1079,7 @@ async function main() {
   const isIntegrationOnly = args.includes('--integration');
 
   console.log(`${BOLD}====================================================${RESET}`);
-  console.log(`${BOLD}    Urva Gandhi Portfolio — Mail Tracker Test Suite  ${RESET}`);
+  console.log(`${BOLD}    Urva Yogeshkumar Gandhi Portfolio — Mail Tracker Test Suite  ${RESET}`);
   console.log(`${BOLD}====================================================${RESET}`);
 
   const startTime = Date.now();

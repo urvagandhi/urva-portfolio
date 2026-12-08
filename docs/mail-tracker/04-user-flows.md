@@ -167,7 +167,7 @@ sequenceDiagram
 
     Doc->>Beacon: POST /api/mail/beacon (event: resume_view)
     Beacon->>Redis: HINCRBY mail:m:token resume_views 1
-    Beacon->>Telegram: POST /sendMessage (Resume Viewed: Urva Gandhi)
+    Beacon->>Telegram: POST /sendMessage (Resume Viewed: Urva Yogeshkumar Gandhi)
 
     opt Dwell Time Measurement
         Recruiter->>Recruiter: Reads resume in active browser tab

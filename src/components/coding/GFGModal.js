@@ -160,7 +160,7 @@ export const GFGModal = ({ show, onClose, data }) => {
                 <div className="flex-1">
                   <div className="flex items-center gap-3 flex-wrap">
                     <h4 className="text-3xl xs:text-xl font-extrabold tracking-tight">
-                      {userInfo.name || "Urva Gandhi"}
+                      {userInfo.name || "Urva Yogeshkumar Gandhi"}
                     </h4>
                     <span className="flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-solid border-emerald-500/20">
                       <Award className="w-3.5 h-3.5" /> GeeksforGeeks
@@ -234,11 +234,10 @@ export const GFGModal = ({ show, onClose, data }) => {
                     <button
                       key={tab.id}
                       onClick={() => setActiveTab(tab.id)}
-                      className={`relative pb-3 xs:pb-2 px-4 xs:px-3 text-sm xs:text-xs font-bold flex items-center gap-2 transition-colors duration-200 whitespace-nowrap ${
-                        isActive
+                      className={`relative pb-3 xs:pb-2 px-4 xs:px-3 text-sm xs:text-xs font-bold flex items-center gap-2 transition-colors duration-200 whitespace-nowrap ${isActive
                           ? "text-emerald-600 dark:text-emerald-400"
                           : "text-dark/60 dark:text-light/60 hover:text-dark dark:hover:text-light"
-                      }`}
+                        }`}
                     >
                       <Icon className="w-4 h-4" />
                       {tab.label}

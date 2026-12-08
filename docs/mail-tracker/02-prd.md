@@ -16,7 +16,7 @@ The Mail Tracker is a private, self-hosted recruitment engagement analytics engi
 
 | Persona ID | Role | Profile | Core Motivations & Needs | Experience Boundaries |
 |---|---|---|---|---|
-| **P-1** | **Urva Gandhi (Sender & Operator)** | Final-year CS student actively seeking software engineering positions | Needs immediate notification when a recruiter opens an email, clicks project demos or reads the resume. Requires clear signal on recruiter interest to guide timely follow-ups | Sole user of administrative features: receives mobile push alerts, logs into the private analytics portal, inspects engagement metrics |
+| **P-1** | **Urva Yogeshkumar Gandhi (Sender & Operator)** | Final-year CS student actively seeking software engineering positions | Needs immediate notification when a recruiter opens an email, clicks project demos or reads the resume. Requires clear signal on recruiter interest to guide timely follow-ups | Sole user of administrative features: receives mobile push alerts, logs into the private analytics portal, inspects engagement metrics |
 | **P-2** | **Technical Recruiter / Hiring Lead** | Engineering recruiter or hiring manager receiving outreach | Evaluates candidate viability quickly on desktop or mobile. Reads emails, clicks portfolio links, inspects code repositories and reviews resume PDFs | Passive subject. Must experience zero friction, zero page loading delays, zero tracking watermarks and preserved attachment fidelity |
 
 ## 3. Goals and Non-Goals

@@ -7,10 +7,10 @@ export default function NotFound() {
   return (
     <>
       <Head>
-        <title>Page Not Found | Urva Gandhi Portfolio</title>
+        <title>Page Not Found | Urva Yogeshkumar Gandhi Portfolio</title>
         <meta
           name="description"
-          content="The page you requested does not exist on Urva Gandhi's Portfolio. Use our sitemap, developer portal, or homepage to find what you are looking for."
+          content="The page you requested does not exist on Urva Yogeshkumar Gandhi's Portfolio. Use our sitemap, developer portal, or homepage to find what you are looking for."
         />
         <meta name="robots" content="noindex, nofollow" />
       </Head>

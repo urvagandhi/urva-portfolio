@@ -68,7 +68,7 @@ async function runAudit(baseUrl) {
     assertTest(
       "Agent-friendly 404 markdown body contains sitemap/llms recovery links",
       res404Md.body.includes("llms.txt") &&
-        res404Md.body.includes("sitemap.xml"),
+      res404Md.body.includes("sitemap.xml"),
       `(Body snippet: ${res404Md.body.slice(0, 100)})`,
     );
 
@@ -79,7 +79,7 @@ async function runAudit(baseUrl) {
     assertTest(
       "Markdown Content Negotiation served markdown for Accept: text/markdown",
       resAboutMd.statusCode === 200 &&
-        (resAboutMd.headers["content-type"] || "").includes("text/markdown"),
+      (resAboutMd.headers["content-type"] || "").includes("text/markdown"),
       `(Status: ${resAboutMd.statusCode}, Content-Type: ${resAboutMd.headers["content-type"]})`,
     );
     const varyHeaderMd = resAboutMd.headers["vary"] || "";
@@ -109,7 +109,7 @@ async function runAudit(baseUrl) {
     assertTest(
       "/.well-known/mcp has Mcp-Version header",
       resMcp.headers["mcp-version"] === "1.0" ||
-        (resMcp.body && resMcp.body.includes("schema_version")),
+      (resMcp.body && resMcp.body.includes("schema_version")),
       `(Got Mcp-Version: ${resMcp.headers["mcp-version"]})`,
     );
 
@@ -124,7 +124,7 @@ async function runAudit(baseUrl) {
     const resDocs = await makeRequest(`${baseUrl}/docs`);
     assertTest(
       "/docs developer portal exists",
-      resDocs.statusCode === 200 && resDocs.body.includes("Urva Gandhi"),
+      resDocs.statusCode === 200 && resDocs.body.includes("Urva Yogeshkumar Gandhi"),
       `(Status: ${resDocs.statusCode})`,
     );
 
@@ -141,7 +141,7 @@ async function runAudit(baseUrl) {
     assertTest(
       "/.well-known/agent-instructions exists",
       resAgentInstructions.statusCode === 200 &&
-        resAgentInstructions.body.includes("When to Use This"),
+      resAgentInstructions.body.includes("When to Use This"),
       `(Status: ${resAgentInstructions.statusCode})`,
     );
 

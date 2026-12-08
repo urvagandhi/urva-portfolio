@@ -55,23 +55,23 @@ const Education = () => {
         <ul className="w-full flex flex-col items-start justify-between ml-4 xs:ml-2">
           <Details
             type="B.Tech in Computer Science & Engineering"
-            time="August 2023 - Present"
-            place="Nirma University"
-            info="Minor in Adaptive AI. CGPA: 8.83. Relevant Coursework: Machine Learning, Deep Learning. Active participant in hackathons and coding competitions."
+            time="Aug 2023 – Present (Class of 2027)"
+            place="Nirma University, Ahmedabad, Gujarat, India"
+            info="Minor in Adaptive AI. CGPA: 8.84 / 10."
           />
 
           <Details
-            type="HSC - Gujarat Board (GSHSEB)"
-            time="July 2021 - May 2023"
+            type="HSC (Gujarat Board)"
+            time="Jul 2021 – May 2023"
             place="Advait Vidhyaniketan"
-            info="Percentile: 99.28. Focused on Science stream with Mathematics and Computer Science."
+            info="99.28 percentile."
           />
 
           <Details
-            type="SSC - Gujarat Board (GSHSEB)"
+            type="SSC (Gujarat Board)"
             time="May 2021"
             place="Swami Vivekanand School"
-            info="Percentile: 96.92. Strong foundation in Mathematics and Science."
+            info="96.92 percentile."
           />
         </ul>
       </div>

@@ -271,7 +271,7 @@ export default async function handler(req, res) {
     <div class="wrapper">
       <div class="container">
         <div class="header">
-          <div class="sub-head">Urva Gandhi Portfolio</div>
+          <div class="sub-head">Urva Yogeshkumar Gandhi Portfolio</div>
           <h1 class="title">New Inquiry: ${safeSubject}</h1>
         </div>
 
@@ -333,8 +333,8 @@ export default async function handler(req, res) {
           "api-key": brevoApiKey,
         },
         body: JSON.stringify({
-          sender: { name: "Urva Gandhi Portfolio", email: senderEmail },
-          to: [{ email: targetEmail, name: "Urva Gandhi" }],
+          sender: { name: "Urva Yogeshkumar Gandhi Portfolio", email: senderEmail },
+          to: [{ email: targetEmail, name: "Urva Yogeshkumar Gandhi" }],
           replyTo: { email: email, name: name },
           subject: `[Portfolio Inquiry] ${inquirySubject} - ${name}`,
           htmlContent: htmlContent,

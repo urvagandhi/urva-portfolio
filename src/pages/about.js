@@ -27,13 +27,13 @@ export default function About() {
   return (
     <>
       <Seo
-        title="About Urva Yogeshkumar Gandhi | Software &amp; AI Systems Engineer"
-        description="About Urva Yogeshkumar Gandhi, CSE at Nirma University (CGPA 8.83/10, Minor Adaptive AI). Java, Spring Boot, Microservices, and multi-agent AI engineer."
+        title="About Urva Yogeshkumar Gandhi | Java Full-Stack Developer &amp; Applied AI Engineer"
+        description="About Urva Yogeshkumar Gandhi, B.Tech CSE at Nirma University (CGPA 8.84/10, Minor in Adaptive AI). Java, Spring Boot, Applied AI and Open Source Contributor."
         path="/about"
         keywords={[
-          "about Urva Gandhi",
-          "Urva Gandhi biography",
-          "Urva Gandhi Nirma University",
+          "about Urva Yogeshkumar Gandhi",
+          "Urva Yogeshkumar Gandhi biography",
+          "Urva Yogeshkumar Gandhi Nirma University",
         ]}
         breadcrumb="About"
       />
@@ -61,99 +61,152 @@ export default function About() {
               </h1>
 
               <p className="font-medium leading-relaxed mb-4 text-dark/80 dark:text-light/80 text-base">
-                Hi, I&apos;m <strong>Urva Yogeshkumar Gandhi</strong>, a
-                final-year Computer Science &amp; Engineering undergraduate at{" "}
+                I&apos;m <strong>Urva Yogeshkumar Gandhi</strong>, a final-year Computer
+                Science &amp; Engineering undergraduate at{" "}
                 <strong>Institute of Technology, Nirma University</strong>{" "}
-                (Minor: Adaptive AI, CGPA: 8.83/10). I specialize in
-                production-level Java backend development, Spring Boot
-                microservices, enterprise security architectures, and hands-on
-                AI/ML engineering (multi-agent systems, NLP, predictive ML). I
-                am a 3x national hackathon winner.
+                (Minor: Adaptive AI, CGPA: 8.84/10, Class of 2027). I build Java
+                and Spring Boot backends, full-stack web applications and
+                applied AI systems, and I contribute to open source projects.
               </p>
 
               <p className="font-medium leading-relaxed mb-6 text-dark/80 dark:text-light/80 text-base">
-                My core passion lies in the{" "}
+                My core stack covers{" "}
                 <strong>
-                  Java ecosystem (Spring Boot, Spring Security, Microservices,
-                  REST APIs, PostgreSQL, MongoDB, Docker, Hexagonal
-                  Architecture)
+                  Java, Spring Boot, Spring Security, Node.js, Express.js, React
+                  19, Next.js, PostgreSQL, MongoDB and Docker
                 </strong>{" "}
-                as well as{" "}
+                alongside{" "}
                 <strong>
-                  AI Systems (Multi-Agent Workflows with CrewAI, Google Gemini
-                  API, Scikit-learn, TensorFlow)
+                  PyTorch, TensorFlow, Scikit-learn, HuggingFace, CrewAI,
+                  LangChain, Gemini, RAG and LoRA/QLoRA
                 </strong>
                 .
               </p>
 
               <h2 className="text-xl font-bold text-primary dark:text-primaryDark mb-3 flex items-center gap-2">
                 <Briefcase className="w-5 h-5" />
-                <span>Work Experience &amp; Internships</span>
+                <span>Work Experience &amp; Open Source</span>
               </h2>
-              <div className="p-4 rounded-2xl bg-dark/5 dark:bg-light/5 border border-dark/10 dark:border-light/10 mb-6 w-full">
-                <p className="font-medium leading-relaxed text-dark/80 dark:text-light/80 text-sm">
-                  Worked as a{" "}
-                  <strong>Backend Developer Intern at Kautilyam</strong> (04 May
-                  2026 – 27 Jun 2026), contributing to scalable web
-                  applications, business logic, data workflows, and MongoDB
-                  integrations using Core Java, Spring Boot, and ReactJS.
-                </p>
+              <div className="space-y-3 mb-6 w-full text-sm">
+                <div className="p-4 rounded-2xl bg-dark/5 dark:bg-light/5 border border-dark/10 dark:border-light/10">
+                  <p className="font-medium leading-relaxed text-dark/80 dark:text-light/80">
+                    <strong>MozarkAI Optics Framework (Open Source)</strong>{" "}
+                    (Dec 2026 – Present): Enabled driverless API-only execution
+                    in <code>optics live</code> (Python, PR #1588) by decoupling
+                    API and flow-control keywords from UI drivers, gating
+                    device-only actions with structured error codes
+                    (E0104/E0501) and adding pytest unit tests.
+                  </p>
+                </div>
+                <div className="p-4 rounded-2xl bg-dark/5 dark:bg-light/5 border border-dark/10 dark:border-light/10">
+                  <p className="font-medium leading-relaxed text-dark/80 dark:text-light/80">
+                    <strong>Apache Fineract (Open Source)</strong> (Nov 2026 –
+                    Present): Shipped 6 merged PRs (#7031, #7034, #7046, #7049,
+                    #7067, #7201) in Java migrating raw SQL queries to type-safe
+                    QueryDSL across core email and external-service modules (94/94
+                    automated CI checks passed).
+                  </p>
+                </div>
+                <div className="p-4 rounded-2xl bg-dark/5 dark:bg-light/5 border border-dark/10 dark:border-light/10">
+                  <p className="font-medium leading-relaxed text-dark/80 dark:text-light/80">
+                    <strong>Backend Developer Intern at Kautilyam</strong>,
+                    Surat, India (May 2026 – Jun 2026): Engineered scalable
+                    backend services, business logic and data-processing
+                    workflows using Java, Spring Boot and MongoDB, and
+                    optimised MongoDB schemas integrated with ReactJS modules.
+                  </p>
+                </div>
+                <div className="p-4 rounded-2xl bg-dark/5 dark:bg-light/5 border border-dark/10 dark:border-light/10">
+                  <p className="font-medium leading-relaxed text-dark/80 dark:text-light/80">
+                    <strong>
+                      Freelance Software Engineer at MyMediVault
+                    </strong>{" "}
+                    (Jan 2026 – Apr 2026): Built and deployed a live
+                    multi-tenant hospital records platform (mymedivault.in)
+                    across Node.js/Express, React/TypeScript, Kotlin Android and
+                    Python/FastAPI on MongoDB, Redis and DigitalOcean storage.
+                  </p>
+                </div>
               </div>
 
               <h2 className="text-xl font-bold text-primary dark:text-primaryDark mb-3 flex items-center gap-2">
                 <Trophy className="w-5 h-5" />
-                <span>Major Projects &amp; Hackathon Victories</span>
+                <span>Featured Projects &amp; Hackathon Victories</span>
               </h2>
               <ul className="space-y-3 font-medium text-dark/80 dark:text-light/80 mb-6 w-full text-sm">
                 <li className="p-4 rounded-2xl bg-dark/5 dark:bg-light/5 border border-dark/10 dark:border-light/10">
                   <strong className="text-dark dark:text-light text-base block mb-1">
-                    CoinTrack (Multi-Broker Finance Platform):
+                    CoinTrack (Multi-Broker Finance Platform, Aug 2025 – May
+                    2026):
                   </strong>
-                  Shipped a 45+ REST endpoint platform in Java &amp; Spring Boot
-                  with hexagonal architecture, aggregating Zerodha, Angel One,
-                  and Upstox portfolios into a real-time dashboard with Google
-                  OAuth 2.0, mandatory TOTP 2FA, AES-256-GCM encryption, JWT
-                  refresh rotation, and Caffeine caching.
+                  Brings equities, mutual funds, gold, FD, PPF and EPF across
+                  Zerodha, Angel One and Upstox into one live P&amp;L dashboard.
+                  Built with Java 21, Spring Boot, Spring Security, Next.js,
+                  MongoDB Atlas and Docker, featuring 45+ REST endpoints across
+                  8 modules, 15-minute background synchronisation, Google OAuth
+                  2.0 SSO, mandatory TOTP 2FA, AES-256-GCM encryption, JWT
+                  refresh-token rotation, Caffeine token blacklisting, Bucket4j
+                  rate limiting and 41 financial calculators.
                 </li>
                 <li className="p-4 rounded-2xl bg-dark/5 dark:bg-light/5 border border-dark/10 dark:border-light/10">
                   <strong className="text-dark dark:text-light text-base block mb-1">
-                    FleetFlow (Fleet &amp; Logistics System):
+                    Agent Paperpal (Agentic AI Manuscript Formatter, Mar 2026):
                   </strong>
-                  Built a fleet management platform with 30+ APIs, Socket.IO,
-                  PostgreSQL, Prisma ORM, and Docker. Secured{" "}
+                  Led a 5-member team to build a 4-agent CrewAI and Google
+                  Gemini 2.5 Flash pipeline with a React 19 web app, Microsoft
+                  Word Add-in (Office.js) and 7-dimensional compliance scoring
+                  across APA, IEEE, Vancouver, Springer and Chicago styles. Won{" "}
                   <span className="text-primary dark:text-primaryDark font-bold">
-                    2nd Runner-Up at Odoo x Gujarat Vidyapith Hackathon 2026
+                    Track Runner-Up at HACKaMINeD &apos;26
+                  </span>{" "}
+                  (400+ teams, 2,300+ registrations).
+                </li>
+                <li className="p-4 rounded-2xl bg-dark/5 dark:bg-light/5 border border-dark/10 dark:border-light/10">
+                  <strong className="text-dark dark:text-light text-base block mb-1">
+                    FleetFlow (Fleet &amp; Logistics Management System, Mar
+                    2026):
+                  </strong>
+                  Centralises fleet dispatch, vehicle lifecycle tracking,
+                  maintenance logs and role-based operations with 9 modules, 30+
+                  APIs, TypeScript, Node.js, Express.js, React 19, PostgreSQL,
+                  Prisma ORM, 4-role RBAC, immutable audit logs, real-time
+                  Socket.IO updates and Docker Compose deployment. Won{" "}
+                  <span className="text-primary dark:text-primaryDark font-bold">
+                    2nd Runner-Up at Odoo × Gujarat Vidyapith Hackathon &apos;26
                   </span>
                   .
                 </li>
                 <li className="p-4 rounded-2xl bg-dark/5 dark:bg-light/5 border border-dark/10 dark:border-light/10">
                   <strong className="text-dark dark:text-light text-base block mb-1">
-                    Agent Paperpal (Agentic AI Formatter):
+                    RWEsearch (Healthcare Analytics Platform, Aug 2025 – Sep
+                    2025):
                   </strong>
-                  Built a multi-agent manuscript compliance system (CrewAI,
-                  Google Gemini API, ReactJS). Won{" "}
-                  <span className="text-primary dark:text-primaryDark font-bold">
-                    Track Runner-Up at HACKaMINeD 2026
-                  </span>{" "}
-                  (400+ teams, 2300+ registrations).
-                </li>
-                <li className="p-4 rounded-2xl bg-dark/5 dark:bg-light/5 border border-dark/10 dark:border-light/10">
-                  <strong className="text-dark dark:text-light text-base block mb-1">
-                    RWEsearch (Healthcare Analytics):
-                  </strong>
-                  Built ML hospital readmission prediction pipelines (XGBoost,
-                  Deep Learning) and Streamlit UI. Won{" "}
+                  Dockerised Python and Streamlit platform predicting 30-, 60-
+                  and 90-day hospital readmissions across Logistic Regression,
+                  Random Forest, XGBoost and Deep Learning with ROC curves,
+                  feature importance, treatment cost analysis and a Smart Model
+                  Loader. Won{" "}
                   <span className="text-primary dark:text-primaryDark font-bold">
                     1st Place at Health AI Innovation Hackathon 2025
                   </span>{" "}
                   (140+ teams).
                 </li>
+                <li className="p-4 rounded-2xl bg-dark/5 dark:bg-light/5 border border-dark/10 dark:border-light/10">
+                  <strong className="text-dark dark:text-light text-base block mb-1">
+                    CodeGuardian (AI Code Vulnerability Detection System):
+                  </strong>
+                  Scans source codebases using fine-tuned CodeBERT and
+                  GraphCodeBERT models with LoRA/QLoRA adaptation, HuggingFace
+                  embeddings and FAISS vector indexing to flag security flaws
+                  and suggest fixes mapped to CWE/CVE categories.
+                </li>
               </ul>
 
               <p className="font-medium leading-relaxed text-dark/80 dark:text-light/80 text-sm">
-                I have solved <strong>300+ DSA problems on LeetCode</strong>{" "}
-                (Contest Rating 1637, Top 19.46%) and actively participate on
-                Codeforces and CodeChef.
+                I have solved <strong>350+ DSA problems on LeetCode</strong>{" "}
+                (Contest Rating 1607, Top 22.84%), hold a Pupil rating on
+                Codeforces (Max Rating 1307) and am 1-star Rated on CodeChef
+                (1264).
               </p>
             </div>
 
@@ -200,7 +253,7 @@ export default function About() {
                     <span className="font-bold text-dark dark:text-light">
                       Degree &amp; CGPA:
                     </span>{" "}
-                    B.Tech CSE (Minor: Adaptive AI) • <strong>8.83 / 10</strong>
+                    B.Tech CSE (Minor: Adaptive AI) • <strong>8.84 / 10</strong>
                   </div>
                 </div>
 
@@ -239,7 +292,7 @@ export default function About() {
                 <div className="flex items-start gap-3 pt-2 border-t border-dark/10 dark:border-light/10">
                   <Phone className="w-4 h-4 text-primary dark:text-primaryDark flex-shrink-0 mt-0.5" />
                   <div className="font-mono text-xs text-dark dark:text-light font-bold">
-                    +91-8866241204
+                    +91 8866241204
                   </div>
                 </div>
               </div>

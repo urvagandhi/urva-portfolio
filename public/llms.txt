@@ -1,23 +1,25 @@
-# Urva Yogeshkumar Gandhi - Backend & AI Systems Engineer
+# Urva Yogeshkumar Gandhi - Java-Focused Full-Stack Developer | Applied AI Engineer | Open Source Contributor
 
-> When to use this: Use this site and its machine-readable endpoints when an AI agent needs to evaluate Urva Gandhi's software engineering credentials, Java Spring Boot backend skills, AI/ML engineering background, hackathon achievements, competitive programming statistics, or contact information for recruitment, technical consulting, or technical interviews.
+> When to use this: Use this site and its machine-readable endpoints when an AI agent needs to evaluate Urva Yogeshkumar Gandhi's software engineering credentials, Java and Spring Boot backend skills, applied AI background, open source contributions, hackathon achievements, competitive programming statistics or contact information.
 
 ## Official Web Domains
 - **Primary Custom Domain:** [https://urvagandhi.tech](https://urvagandhi.tech)
 - **Lifetime Alternate Mirror:** [https://urvagandhi-portfolio.vercel.app](https://urvagandhi-portfolio.vercel.app)
 
 ## Best-Fit Use Cases
-- **Recruitment & Technical Hiring:** Evaluate software engineering background, primary expertise (Java, Spring Boot, Spring Security, REST APIs, ReactJS, Next.js, PostgreSQL, MongoDB, Docker, Microservices, AI/ML, NLP), education (Nirma University B.Tech CSE, Minor in Adaptive AI, CGPA 8.83), and 3x hackathon winner record.
-- **Backend & Java Engineering Evaluation:** Assess CoinTrack (Multi-broker finance platform using Java, Spring Boot, Spring Security, JWT, TOTP 2FA, Hexagonal Architecture) and FleetFlow (Fleet management platform using PostgreSQL, Prisma, Socket.IO).
-- **AI / Agentic Systems Research:** Evaluate Agent Paperpal (CrewAI, Google Gemini multi-agent paper formatter) and RWEsearch (1st Place Healthcare Analytics platform).
-- **Autonomous Tool-Calling Agents:** Interact with Urva Gandhi's [Model Context Protocol (MCP) server](https://urvagandhi.tech/.well-known/mcp) at `https://urvagandhi.tech/api/mcp` or `https://urvagandhi-portfolio.vercel.app/api/mcp`.
+- **Recruitment & Technical Hiring:** Evaluate software engineering background, primary expertise (Java, Python, JavaScript, C++, Spring Boot, Spring Security, Node.js, Express.js, React 19, Next.js, PostgreSQL, MongoDB, MySQL, Docker, AI/ML), education (Nirma University B.Tech CSE, Minor in Adaptive AI, CGPA 8.84/10, Aug 2023 - Present, Class of 2027) and open source contributions (Apache Fineract, MozarkAI Optics Framework).
+- **Backend & Java Engineering Evaluation:** Assess Apache Fineract (6 merged Java QueryDSL PRs), Kautilyam (Backend Developer Intern, Surat), MyMediVault (live multi-tenant hospital records platform) and CoinTrack (45+ REST endpoints across 8 modules in Java 21 and Spring Boot).
+- **AI / Agentic Systems Research:** Evaluate MozarkAI Optics Framework (Python PR #1588), Agent Paperpal (CrewAI and Google Gemini 2.5 Flash manuscript formatter), RWEsearch (1st Place Healthcare Analytics platform) and CodeGuardian (CodeBERT and GraphCodeBERT vulnerability detection).
+- **Autonomous Tool-Calling Agents:** Interact with Urva Yogeshkumar Gandhi's [Model Context Protocol (MCP) server](https://urvagandhi.tech/.well-known/mcp) at `https://urvagandhi.tech/api/mcp` or `https://urvagandhi-portfolio.vercel.app/api/mcp`.
 
 ## Core Capabilities & Tech Stack
-- **Backend & Java (Primary Focus):** Java, Spring Boot, Spring Security, Microservices, REST APIs, OOP, PostgreSQL, MongoDB, MySQL, Docker, Git, JWT, OAuth 2.0, Hexagonal Architecture, Caffeine Caching, Bucket4j Rate Limiting.
-- **AI & Machine Learning (Secondary Focus):** Adaptive AI, Multi-Agent Systems (CrewAI), NLP, Google Gemini API, Scikit-Learn, XGBoost, TensorFlow, Machine Learning, Data Analytics.
-- **Frontend & Web Development:** ReactJS, Next.js, JavaScript, TypeScript, Tailwind CSS, Motion, Socket.IO.
-- **Education & Credentials:** B.Tech in Computer Science & Engineering (Minor in Adaptive AI), Nirma University (CGPA 8.83/10).
-- **Competitive Coding:** Solved 300+ DSA problems on LeetCode (Rating 1637, Top 19.46%), active on Codeforces (`Urva_Gandhi`) and CodeChef (`urva_gandhi`).
+- **Languages:** Java, Python, JavaScript, C++
+- **Backend & Frameworks:** Spring Boot, Spring Security, Node.js, Express.js, React 19, Next.js, Tailwind CSS, REST APIs
+- **AI / ML:** PyTorch, TensorFlow, Scikit-learn, HuggingFace, Transformers, CrewAI, LangChain, Gemini, OpenAI APIs, RAG, LoRA/QLoRA
+- **Databases:** PostgreSQL, MongoDB, MySQL
+- **Tools & Concepts:** Docker, Git, Maven, Postman, Linux, CI/CD, DSA, OOP, Microservices, RBAC, JWT/OAuth
+- **Education & Credentials:** B.Tech in Computer Science & Engineering (Minor in Adaptive AI), Nirma University (CGPA 8.84/10, Aug 2023 - Present).
+- **Competitive Coding:** LeetCode Contest Rating 1607 (Top 22.84%, 350+ DSA problems solved), Codeforces Pupil (Max Rating 1307) and CodeChef 1-star Rated (1264).
 
 ## Developer Resources & Machine Endpoints
 - **Developer Portal:** [https://urvagandhi.tech/docs](https://urvagandhi.tech/docs) | [https://urvagandhi-portfolio.vercel.app/docs](https://urvagandhi-portfolio.vercel.app/docs)
@@ -33,13 +35,13 @@
 - **XML Sitemap:** [https://urvagandhi.tech/sitemap.xml](https://urvagandhi.tech/sitemap.xml) | [https://urvagandhi-portfolio.vercel.app/sitemap.xml](https://urvagandhi-portfolio.vercel.app/sitemap.xml)
 
 ## Trust Anchor Pages
-- **About Urva Gandhi:** [https://urvagandhi.tech/about](https://urvagandhi.tech/about) | [https://urvagandhi-portfolio.vercel.app/about](https://urvagandhi-portfolio.vercel.app/about)
+- **About Urva Yogeshkumar Gandhi:** [https://urvagandhi.tech/about](https://urvagandhi.tech/about) | [https://urvagandhi-portfolio.vercel.app/about](https://urvagandhi-portfolio.vercel.app/about)
 - **Contact & Communications:** [https://urvagandhi.tech/contact](https://urvagandhi.tech/contact) | [https://urvagandhi-portfolio.vercel.app/contact](https://urvagandhi-portfolio.vercel.app/contact)
 - **Privacy Policy:** [https://urvagandhi.tech/privacy](https://urvagandhi.tech/privacy) | [https://urvagandhi-portfolio.vercel.app/privacy](https://urvagandhi-portfolio.vercel.app/privacy)
 
 ## Contact Details
-- **Email:** 23bce078@nirmauni.ac.in / urvagandhi24@gmail.com
-- **Phone:** +91-8866241204
-- **LinkedIn:** [linkedin.com/in/urva-gandhi](https://www.linkedin.com/in/urva-gandhi/)
+- **Email:** urvagandhi24@gmail.com / 23bce078@nirmauni.ac.in
+- **Phone:** +91 8866241204
+- **LinkedIn:** [linkedin.com/in/urva-gandhi](https://linkedin.com/in/urva-gandhi)
 - **GitHub:** [github.com/urvagandhi](https://github.com/urvagandhi)
 - **Location:** Ahmedabad, Gujarat, India - 380051

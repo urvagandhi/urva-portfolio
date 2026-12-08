@@ -42,14 +42,14 @@ export default function Contact() {
   return (
     <>
       <Seo
-        title="Contact Urva Yogeshkumar Gandhi | Software &amp; AI Engineer"
-        description="Contact Software & AI Engineer Urva Gandhi. Email urvagandhi24@gmail.com, phone +91-8866241204. Open to full-time roles and AI/backend projects."
+        title="Contact Urva Yogeshkumar Gandhi | Java-Focused Full-Stack Developer &amp; Applied AI Engineer"
+        description="Contact Urva Yogeshkumar Gandhi. Email urvagandhi24@gmail.com, phone +91 8866241204. Open to full-time backend, full-stack and applied AI roles."
         path="/contact"
         keywords={[
-          "contact Urva Gandhi",
-          "hire Urva Gandhi",
-          "Urva Gandhi email",
-          "Urva Gandhi phone",
+          "contact Urva Yogeshkumar Gandhi",
+          "hire Urva Yogeshkumar Gandhi",
+          "Urva Yogeshkumar Gandhi email",
+          "Urva Yogeshkumar Gandhi phone",
         ]}
         breadcrumb="Contact"
       />
@@ -71,10 +71,10 @@ export default function Contact() {
 
           <div className="max-w-4xl mx-auto w-full">
             <p className="text-lg text-dark/75 dark:text-light/75 text-center mb-12 max-w-2xl mx-auto leading-relaxed">
-              If you are a recruiter, engineering manager, or collaborator
-              looking for strong{" "}
-              <strong>Java / Spring Boot backend development</strong>,
-              microservices, or <strong>AI systems engineering</strong> skills,
+              If you are a recruiter, engineering manager or collaborator
+              looking for{" "}
+              <strong>Java and Spring Boot backend development</strong>,
+              full-stack engineering or <strong>applied AI systems</strong>,
               reach out directly below.
             </p>
 
@@ -226,7 +226,7 @@ export default function Contact() {
                       <div className="flex items-center gap-3">
                         <Phone className="w-4 h-4 text-primary dark:text-primaryDark flex-shrink-0" />
                         <span className="font-mono text-sm font-bold text-dark dark:text-light">
-                          +91-8866241204 / +91-7203030498
+                          +91 8866241204
                         </span>
                       </div>
                     </div>
@@ -277,8 +277,8 @@ export default function Contact() {
                   <div className="p-3 rounded-2xl bg-primary/10 dark:bg-primaryDark/10 text-xs text-center font-medium text-dark/80 dark:text-light/80 border border-primary/20 flex items-center justify-center gap-1.5">
                     <Zap className="w-3.5 h-3.5 text-primary dark:text-primaryDark flex-shrink-0" />
                     <span>
-                      Available for Full-Time Backend / Software Engineering
-                      Roles &amp; Internships
+                      Available for Full-Time Backend, Full-Stack and Applied AI
+                      Engineering Roles
                     </span>
                   </div>
                 </div>
@@ -312,8 +312,8 @@ export default function Contact() {
                       Preferred Roles
                     </h3>
                     <p className="text-sm text-dark/75 dark:text-light/75 leading-relaxed">
-                      Java Backend Engineer, Spring Boot Developer, Full-Stack
-                      Engineer, AI/ML Systems Engineer
+                      Java-Focused Full-Stack Developer, Java Backend Engineer,
+                      Applied AI Engineer
                     </p>
                   </div>
                 </div>

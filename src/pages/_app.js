@@ -82,10 +82,13 @@ export default function App({ Component, pageProps }) {
           href="/images/profile/urva-circular.png"
         />
 
-        <title>Urva Gandhi | Software Developer Portfolio</title>
+        <title>
+          Urva Yogeshkumar Gandhi | Java-Focused Full-Stack Developer &amp; Applied AI
+          Engineer
+        </title>
         <meta
           name="description"
-          content="Urva Gandhi — Full-stack developer, ML enthusiast, and hackathon winner. Explore projects, skills, and experience."
+          content="Urva Yogeshkumar Gandhi: Java-focused full-stack developer, applied AI engineer and open source contributor. Explore projects, open source work and experience."
         />
         <script
           type="application/ld+json"
@@ -97,8 +100,9 @@ export default function App({ Component, pageProps }) {
                   "@type": "Person",
                   "@id": "https://urvagandhi.tech/#person",
                   name: "Urva Yogeshkumar Gandhi",
-                  alternateName: "Urva Gandhi",
-                  jobTitle: "Software & AI Systems Engineer",
+                  alternateName: "Urva Yogeshkumar Gandhi",
+                  jobTitle:
+                    "Java-Focused Full-Stack Developer | Applied AI Engineer | Open Source Contributor",
                   worksFor: {
                     "@type": "Organization",
                     name: "Kautilyam",
@@ -139,7 +143,7 @@ export default function App({ Component, pageProps }) {
                 {
                   "@type": "Organization",
                   "@id": "https://urvagandhi.tech/#organization",
-                  name: "Urva Gandhi Portfolio & Developer Platform",
+                  name: "Urva Yogeshkumar Gandhi Portfolio & Developer Platform",
                   url: "https://urvagandhi.tech",
                   logo: "https://urvagandhi.tech/images/profile/urva-circular.png",
                   contactPoint: {

@@ -12,35 +12,32 @@ const PROJECTS = [
   {
     id: "cointrack",
     title: "CoinTrack",
-    subtitle: "Enterprise Multi-Broker & Alternative Asset Investment Platform",
-    type: "Flagship Production Platform",
+    subtitle: "Multi-Broker Finance Platform (Aug 2025 - May 2026)",
+    type: "Full-Stack & FinTech",
     category: "Full-Stack & Web",
-    badge: "⭐ Flagship Project | Live",
+    badge: "Flagship Project | Live",
     stats: [
       { label: "Broker Sync", val: "Zerodha / Angel / Upstox" },
-      { label: "Architecture", val: "45+ REST APIs / 8 Modules" },
-      { label: "Security Stack", val: "Google OAuth 2.0 & TOTP 2FA" },
+      { label: "API Surface", val: "45+ REST APIs / 8 Modules" },
+      { label: "Calculators", val: "41 Financial Tools" },
     ],
     summary:
-      "Production-level investment aggregation platform integrating Zerodha, Angel One, and Upstox broker accounts with complete alternative asset management (Mutual Funds, SIP, Lumpsum, Redemptions, Gold/Silver, Fixed Deposits with Premature Withdrawals, PPF, EPF) into a single real-time P&L analytics dashboard.",
+      "Brings equities, mutual funds, gold, FD, PPF and EPF across multiple Indian brokers into one live P&L dashboard with automated NAV tracking.",
     description:
-      "Architected using Hexagonal Architecture & Clean Microservices principles with Spring Boot 3 & Java 21. Features 45+ REST endpoints across 8 modular domain engines, 15-minute background sync, market-holiday web scraping for accurate live NAV calculations, Google OAuth 2.0 SSO, mandatory TOTP 2FA, AES-256-GCM encryption, JWT refresh-token rotation, Caffeine-based token blacklisting, and Bucket4j rate limiting.",
+      "Java 21, Spring Boot, Spring Security, Next.js, MongoDB Atlas and Docker. Features 45+ REST endpoints across 8 modules unifying Zerodha, Angel One and Upstox with 15-minute background synchronisation, market-holiday web scraping, Google OAuth 2.0 SSO, mandatory TOTP 2FA, AES-256-GCM encryption, JWT refresh-token rotation, Caffeine token blacklisting, Bucket4j rate limiting and 41 financial calculators.",
     tech: [
-      "Spring Boot 3 (Java 21)",
-      "Zerodha / Angel / Upstox APIs",
-      "Mutual Funds (SIP & Lumpsum)",
-      "FD (Premature Withdrawal)",
-      "PPF & EPF Engine",
-      "Gold & Silver Live NAV",
-      "MongoDB",
-      "Hexagonal Architecture",
-      "Next.js 14",
-      "Google OAuth 2.0 & TOTP 2FA",
+      "Java 21",
+      "Spring Boot",
+      "Spring Security",
+      "Next.js",
+      "MongoDB Atlas",
+      "Docker",
+      "Google OAuth 2.0",
+      "TOTP 2FA",
       "AES-256-GCM",
       "Caffeine & Bucket4j",
-      "Docker",
     ],
-    img: "/images/projects/coinTrack.png",
+    img: "/images/projects/coinTrack.jpg",
     link: "https://cointrack-finance.vercel.app/",
     github: "https://github.com/urvagandhi/cointrack",
     featured: true,
@@ -49,53 +46,60 @@ const PROJECTS = [
   {
     id: "agent-paperpal",
     title: "Agent Paperpal",
-    subtitle: "Agentic AI Manuscript Formatter",
+    subtitle: "Agentic AI Manuscript Formatter (Mar 2026)",
     type: "AI & Multi-Agent Workflow",
     category: "AI / ML & Security",
-    badge: "🥈 Track Runner-Up",
+    badge: "Track Runner-Up - HACKaMINeD '26",
     stats: [
-      { label: "Hackathon", val: "HACKaMINeD '26" },
-      { label: "Multi-Agent", val: "CrewAI & Gemini 2.5" },
-      { label: "Integration", val: "Word Add-in & Web" },
+      { label: "Hackathon", val: "400+ Teams / 2,300+ Reg." },
+      { label: "Pipeline", val: "4-Agent CrewAI & Gemini" },
+      { label: "Clients", val: "React 19 & Word Add-in" },
     ],
     summary:
-      "Built an agentic AI manuscript formatting platform using CrewAI, React 19, Python, and Microsoft Office.js automating compliance checks across APA, IEEE, and Springer standards.",
+      "Helps researchers prepare submission-ready manuscripts by automating journal formatting and compliance checks across APA, IEEE, Vancouver, Springer and Chicago styles.",
     description:
-      "Developed a 4-agent AI workflow with a 7-dimensional compliance scoring system to streamline academic manuscript submission readiness for researchers.",
-    tech: ["CrewAI", "Google Gemini 2.5", "React 19", "Python", "Office.js"],
-    img: "/images/projects/agentPaperpal.png",
+      "Led a 5-member team to build a 4-agent CrewAI and Google Gemini 2.5 Flash pipeline with a React 19 web app, Microsoft Word Add-in (Office.js) and 7-dimensional compliance scoring.",
+    tech: [
+      "CrewAI",
+      "Google Gemini 2.5 Flash",
+      "React 19",
+      "Python",
+      "Office.js",
+    ],
+    img: "/images/projects/agentPaperpal.jpg",
     link: "https://paper-pal-gules.vercel.app/",
-    github: "https://github.com/urvagandhi/Agent-Paperpal",
+    github: "https://github.com/urvagandhi/TBD",
     featured: false,
     gradient: "from-purple-500/20 via-blue-500/10 to-transparent",
   },
   {
     id: "fleetflow",
     title: "FleetFlow",
-    subtitle: "Fleet & Logistics Management System",
+    subtitle: "Fleet & Logistics Management System (Mar 2026)",
     type: "Full-Stack & Logistics",
     category: "Full-Stack & Web",
-    badge: "🥉 2nd Runner-Up",
+    badge: "2nd Runner-Up - Odoo x GVP '26",
     stats: [
-      { label: "Hackathon", val: "Odoo x GV '26" },
-      { label: "Architecture", val: "TypeScript & Prisma" },
-      { label: "Real-Time", val: "Socket.IO & Audit Logs" },
+      { label: "Backend", val: "9 Modules / 30+ APIs" },
+      { label: "Stack", val: "TypeScript & Prisma ORM" },
+      { label: "Real-Time", val: "Socket.IO & 4-Role RBAC" },
     ],
     summary:
-      "Full-stack fleet management platform with 9 modules, 30+ APIs, 4-role RBAC, immutable audit logs, real-time Socket.IO updates, and Docker Compose deployment.",
+      "Centralises fleet dispatch, vehicle lifecycle tracking, maintenance logs and role-based operations for logistics teams in real time.",
     description:
-      "Engineered scalable backend services with Express.js, TypeScript, PostgreSQL, and Prisma ORM alongside a dynamic React 19 operational dashboard.",
+      "9 modules and 30+ APIs built with TypeScript, Node.js, Express.js, React 19, PostgreSQL, Prisma ORM, 4-role RBAC, immutable audit logs, real-time Socket.IO updates and Docker Compose deployment.",
     tech: [
       "TypeScript",
+      "Node.js",
       "Express.js",
       "React 19",
       "PostgreSQL",
-      "Prisma",
+      "Prisma ORM",
       "Socket.IO",
-      "Docker",
+      "Docker Compose",
     ],
-    img: "/images/projects/fleetFlow.png",
-    link: "https://github.com/urvagandhi/Odoo-Hackathon-26",
+    img: "/images/projects/fleetFlow.jpg",
+    link: "https://fleet-flow-jade.vercel.app/",
     github: "https://github.com/urvagandhi/Odoo-Hackathon-26",
     featured: false,
     gradient: "from-cyan-500/20 via-teal-500/10 to-transparent",
@@ -103,20 +107,27 @@ const PROJECTS = [
   {
     id: "rwesearch",
     title: "RWEsearch",
-    subtitle: "Healthcare Readmission Analytics Engine",
-    type: "Full-Stack & ML",
+    subtitle: "Healthcare Analytics Platform (Aug 2025 - Sep 2025)",
+    type: "Healthcare & Predictive ML",
     category: "AI / ML & Security",
-    badge: "🏆 1st Place Winner",
+    badge: "1st Place - Health AI Hackathon '25",
     stats: [
-      { label: "Hackathon", val: "1st / 500+ Teams" },
-      { label: "Models", val: "XGBoost & Scikit" },
-      { label: "Deployment", val: "Docker Container" },
+      { label: "Hackathon", val: "1st / 140+ Teams" },
+      { label: "Horizons", val: "30 / 60 / 90-Day Risk" },
+      { label: "Models", val: "XGBoost & Deep Learning" },
     ],
     summary:
-      "Built a high-performance clinical analytics platform predicting hospital readmissions (30/60/90 days) with Smart Model Loader for instant evaluation.",
+      "Gives clinicians and researchers instant hospital readmission risk predictions, risk-factor breakdowns and treatment cost estimates from real-world evidence data.",
     description:
-      "Award-winning solution featuring interactive clinical risk visualization dashboards and automated ML model execution.",
-    tech: ["Python", "Streamlit", "Scikit-learn", "XGBoost", "Docker"],
+      "Dockerised Python and Streamlit platform predicting 30-, 60- and 90-day readmissions across Logistic Regression, Random Forest, XGBoost and Deep Learning with ROC curves, feature importance, treatment cost analysis and auto-discovered model persistence via a Smart Model Loader.",
+    tech: [
+      "Python",
+      "Streamlit",
+      "Scikit-learn",
+      "XGBoost",
+      "TensorFlow",
+      "Docker",
+    ],
     img: "/images/projects/RWEsearch.png",
     link: "https://github.com/urvagandhi/RWEsearch-Hackathon",
     github: "https://github.com/urvagandhi/RWEsearch-Hackathon",
@@ -124,45 +135,29 @@ const PROJECTS = [
     gradient: "from-amber-500/20 via-purple-500/10 to-transparent",
   },
   {
-    id: "adobe-pdf",
-    title: "Connecting the Dots",
-    subtitle: "Adobe PDF Intelligence Engine",
-    type: "AI & Document Intelligence",
-    category: "AI / ML & Security",
-    badge: "Adobe Hackathon",
-    stats: [
-      { label: "Processing", val: "100% Offline" },
-      { label: "Parser", val: "PyMuPDF NLP" },
-      { label: "Feature", val: "Persona Adapt" },
-    ],
-    summary:
-      "Offline PDF analysis engine featuring hierarchical outline extraction and persona-driven document intelligence.",
-    description:
-      "Parses complex PDF structures locally without external APIs, adapting document insights based on technical vs non-technical user personas.",
-    tech: ["Python", "PyMuPDF", "Docker", "NLP Engine"],
-    img: "/images/projects/Adobe_PDF.png",
-    link: "https://github.com/urvagandhi/CTRL_ALT_Adobe-PS_1A",
-    github: "https://github.com/urvagandhi/CTRL_ALT_Adobe-PS_1B",
-    featured: false,
-    gradient: "from-purple-500/20 via-pink-500/10 to-transparent",
-  },
-  {
     id: "codeguardian",
     title: "CodeGuardian",
-    subtitle: "AI Vulnerability Detection Engine",
+    subtitle: "AI Code Vulnerability Detection System",
     type: "AI Security & Static Analysis",
     category: "AI / ML & Security",
     badge: "AI Security System",
     stats: [
-      { label: "AI Model", val: "Graph Transformers" },
-      { label: "Mapping", val: "CWE / CVE DB" },
-      { label: "Tuning", val: "LoRA / QLoRA" },
+      { label: "Models", val: "CodeBERT & GraphCodeBERT" },
+      { label: "Adaptation", val: "LoRA / QLoRA" },
+      { label: "Retrieval", val: "HuggingFace & FAISS" },
     ],
     summary:
-      "AI-driven multi-language vulnerability detection engine using graph-aware transformers to auto-scan code, map flaws to CWE/CVE, and generate explainable security fixes.",
+      "Scans source codebases to flag security vulnerabilities early and suggest fixes mapped to standard CWE/CVE categories.",
     description:
-      "Combines abstract syntax trees with fine-tuned LLMs to deliver deep vulnerability detection and automated remediation.",
-    tech: ["Python", "PyTorch", "Transformers", "LoRA/QLoRA", "Graph AI"],
+      "Fine-tuned CodeBERT and GraphCodeBERT models with LoRA/QLoRA adaptation, HuggingFace embeddings and FAISS vector indexing for cross-language vulnerability retrieval.",
+    tech: [
+      "Python",
+      "CodeBERT",
+      "GraphCodeBERT",
+      "LoRA/QLoRA",
+      "HuggingFace",
+      "FAISS",
+    ],
     img: "/images/projects/codeGuardian.jpeg",
     link: "https://github.com/Harsh204k/codeGuardian",
     github: "https://github.com/Harsh204k/codeGuardian",
@@ -361,66 +356,69 @@ export default function InnovativeProjectsShowcase() {
               className="w-full grid grid-cols-12 gap-8 lg:gap-6"
             >
               <AnimatePresence mode="popLayout">
-                {filteredProjects.map((project) => (
-                  <motion.div
-                    key={project.id}
-                    layout
-                    initial={{ opacity: 0, y: 20, scale: 0.97 }}
-                    animate={{ opacity: 1, y: 0, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0.95 }}
-                    transition={{ duration: 0.35 }}
-                    className={
-                      project.featured
-                        ? "col-span-12"
-                        : "col-span-6 lg:col-span-12"
-                    }
-                  >
-                    <article
-                      className={`relative flex w-full flex-col justify-between rounded-3xl border border-dark/15 bg-gradient-to-br ${project.gradient} bg-light/95 dark:border-light/15 dark:bg-dark/95 backdrop-blur-xl p-8 lg:p-6 shadow-xl hover:shadow-2xl hover:border-primary/50 dark:hover:border-primaryDark/50 transition-all duration-500 group overflow-hidden`}
-                    >
-                      <BorderBeam
-                        size={250}
-                        duration={12}
-                        delay={5}
-                        colorFrom="#58E6D9"
-                        colorTo="#8B5CF6"
-                      />
-                      <div
-                        className={`flex w-full ${
-                          project.featured
-                            ? "flex-row lg:flex-col gap-8"
-                            : "flex-col gap-6"
-                        }`}
-                      >
-                        {/* Image Canvas Container */}
-                        <Link
-                          href={project.link}
-                          target="_blank"
-                          className={`${
-                            project.featured ? "w-1/2 lg:w-full" : "w-full"
-                          } relative block overflow-hidden rounded-2xl border border-dark/10 dark:border-light/10 shadow-lg group/img max-h-60 sm:max-h-48`}
-                        >
-                          <FramerImage
-                            src={project.img}
-                            alt={project.title}
-                            className="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover/img:scale-105"
-                            width={1280}
-                            height={720}
-                          />
-                          <div className="absolute inset-0 bg-dark/40 opacity-0 group-hover/img:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
-                            <span className="px-5 py-2.5 text-xs font-extrabold text-light bg-dark/90 rounded-full border border-light/20 backdrop-blur-md shadow-2xl tracking-wide flex items-center gap-1.5">
-                              <span>Explore Live Project</span>
-                              <span>↗</span>
-                            </span>
-                          </div>
-                        </Link>
+                {filteredProjects.map((project, index) => {
+                  const isWide =
+                    filteredProjects.length === 1 ||
+                    (filteredProjects.length % 2 === 1 && index === 0);
 
-                        {/* Content & Specs */}
+                  return (
+                    <motion.div
+                      key={project.id}
+                      layout
+                      initial={{ opacity: 0, y: 20, scale: 0.97 }}
+                      animate={{ opacity: 1, y: 0, scale: 1 }}
+                      exit={{ opacity: 0, scale: 0.95 }}
+                      transition={{ duration: 0.35 }}
+                      className={`h-full ${
+                        isWide ? "col-span-12" : "col-span-6 lg:col-span-12"
+                      }`}
+                    >
+                      <article
+                        className={`relative flex h-full w-full flex-col justify-between rounded-3xl border border-dark/15 bg-gradient-to-br ${project.gradient} bg-light/95 dark:border-light/15 dark:bg-dark/95 backdrop-blur-xl p-8 lg:p-6 shadow-xl hover:shadow-2xl hover:border-primary/50 dark:hover:border-primaryDark/50 transition-all duration-500 group overflow-hidden`}
+                      >
+                        <BorderBeam
+                          size={250}
+                          duration={12}
+                          delay={5}
+                          colorFrom="#58E6D9"
+                          colorTo="#8B5CF6"
+                        />
                         <div
-                          className={`flex flex-col justify-between ${
-                            project.featured ? "w-1/2 lg:w-full" : "w-full"
+                          className={`flex h-full w-full ${
+                            isWide
+                              ? "flex-row lg:flex-col gap-8 items-center"
+                              : "flex-col gap-6"
                           }`}
                         >
+                          {/* Image Canvas Container */}
+                          <Link
+                            href={project.link}
+                            target="_blank"
+                            className={`${
+                              isWide ? "w-1/2 lg:w-full self-center" : "w-full"
+                            } relative block overflow-hidden rounded-2xl border border-dark/10 dark:border-light/10 shadow-lg group/img bg-dark/5 dark:bg-light/5`}
+                          >
+                            <FramerImage
+                              src={project.img}
+                              alt={project.title}
+                              className="h-auto w-full object-contain transition-transform duration-700 ease-out group-hover/img:scale-[1.02]"
+                              width={1280}
+                              height={800}
+                            />
+                            <div className="absolute inset-0 bg-dark/40 opacity-0 group-hover/img:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+                              <span className="px-5 py-2.5 text-xs font-extrabold text-light bg-dark/90 rounded-full border border-light/20 backdrop-blur-md shadow-2xl tracking-wide flex items-center gap-1.5">
+                                <span>Explore Live Project</span>
+                                <span>↗</span>
+                              </span>
+                            </div>
+                          </Link>
+
+                          {/* Content & Specs */}
+                          <div
+                            className={`flex flex-1 flex-col justify-between ${
+                              isWide ? "w-1/2 lg:w-full" : "w-full"
+                            }`}
+                          >
                           <div>
                             <div className="flex items-center justify-between gap-2 mb-3">
                               <span className="inline-block rounded-full bg-primary/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-primary dark:bg-primaryDark/20 dark:text-primaryDark border border-primary/20 dark:border-primaryDark/30">
@@ -443,9 +441,14 @@ export default function InnovativeProjectsShowcase() {
                               )}
                             </Link>
 
-                            <p className="text-xs leading-relaxed font-medium text-dark/75 dark:text-light/75 mb-4">
+                            <p className="text-xs leading-relaxed font-medium text-dark/75 dark:text-light/75 mb-2">
                               {project.summary}
                             </p>
+                            {project.description && (
+                              <p className="text-[11px] leading-relaxed font-medium text-dark/60 dark:text-light/60 mb-4">
+                                {project.description}
+                              </p>
+                            )}
 
                             {/* Key Quick Stats */}
                             {project.stats && (
@@ -499,7 +502,8 @@ export default function InnovativeProjectsShowcase() {
                       </div>
                     </article>
                   </motion.div>
-                ))}
+                  );
+                })}
               </AnimatePresence>
             </motion.div>
           )}
@@ -544,13 +548,13 @@ export default function InnovativeProjectsShowcase() {
                   transition={{ type: "spring", stiffness: 260, damping: 30 }}
                   className="grid grid-cols-12 gap-8 lg:gap-4 items-center pt-2 relative z-20 lg:min-w-0"
                 >
-                  <div className="col-span-7 lg:col-span-12 relative overflow-hidden rounded-2xl border border-dark/10 dark:border-light/10 shadow-xl group max-h-[380px] lg:max-h-[200px]">
+                  <div className="col-span-7 lg:col-span-12 relative overflow-hidden rounded-2xl border border-dark/10 dark:border-light/10 shadow-xl group bg-dark/5 dark:bg-light/5">
                     <Image
                       src={activeShowcaseProj.img}
                       alt={activeShowcaseProj.title}
                       width={1280}
-                      height={720}
-                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                      height={800}
+                      className="w-full h-auto object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                     />
                   </div>
                   <div className="col-span-5 lg:col-span-12 flex flex-col justify-between">
@@ -566,10 +570,14 @@ export default function InnovativeProjectsShowcase() {
                           {activeShowcaseProj.subtitle}
                         </p>
                       )}
-                      <p className="text-xs font-medium text-dark/80 dark:text-light/80 leading-relaxed mb-4">
-                        {activeShowcaseProj.description ||
-                          activeShowcaseProj.summary}
+                      <p className="text-xs font-medium text-dark/80 dark:text-light/80 leading-relaxed mb-2">
+                        {activeShowcaseProj.summary}
                       </p>
+                      {activeShowcaseProj.description && (
+                        <p className="text-xs font-medium text-dark/65 dark:text-light/65 leading-relaxed mb-4">
+                          {activeShowcaseProj.description}
+                        </p>
+                      )}
 
                       {/* Stats Strip */}
                       {activeShowcaseProj.stats && (

@@ -22,8 +22,8 @@ export default function PrivacyPolicy() {
   return (
     <>
       <Seo
-        title="Privacy Policy | Urva Gandhi Portfolio"
-        description="Privacy policy and data protection guidelines for Urva Gandhi's developer portfolio website and public API services."
+        title="Privacy Policy | Urva Yogeshkumar Gandhi Portfolio"
+        description="Privacy policy and data protection guidelines for Urva Yogeshkumar Gandhi's developer portfolio website and public API services."
         path="/privacy"
         breadcrumb="Privacy Policy"
       />
@@ -46,7 +46,7 @@ export default function PrivacyPolicy() {
           <div className="text-lg text-dark/75 dark:text-light/75 text-center mb-4 max-w-2xl mx-auto leading-relaxed">
             Privacy and data protection guidelines for{" "}
             <strong>
-              Urva Gandhi&apos;s Developer Portfolio &amp; API Infrastructure
+              Urva Yogeshkumar Gandhi&apos;s Developer Portfolio &amp; API Infrastructure
             </strong>
             .
           </div>
@@ -80,7 +80,7 @@ export default function PrivacyPolicy() {
               </div>
 
               <div className="text-sm text-dark/80 dark:text-light/80 leading-relaxed font-medium">
-                Urva Gandhi (&quot;I&quot;, &quot;my&quot;, or &quot;the
+                Urva Yogeshkumar Gandhi (&quot;I&quot;, &quot;my&quot;, or &quot;the
                 owner&quot;) operates the developer portfolio hosted at{" "}
                 <code className="font-mono bg-dark/10 dark:bg-light/10 px-2 py-0.5 rounded text-xs font-bold text-primary dark:text-primaryDark">
                   https://urvagandhi.tech

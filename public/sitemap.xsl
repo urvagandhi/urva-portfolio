@@ -8,7 +8,7 @@
   <xsl:template match="/">
     <html lang="en">
       <head>
-        <title>XML Sitemap | Urva Gandhi Portfolio</title>
+        <title>XML Sitemap | Urva Yogeshkumar Gandhi Portfolio</title>
         <meta charset="utf-8"/>
         <meta name="viewport" content="width=device-width, initial-scale=1"/>
         <style>
@@ -107,7 +107,7 @@
       <body>
         <div class="container">
           <div class="header">
-            <h1>Urva Gandhi Portfolio XML Sitemap</h1>
+            <h1>Urva Yogeshkumar Gandhi Portfolio XML Sitemap</h1>
             <p>This is a machine-readable XML sitemap formatted with an XSLT 1.0 stylesheet. It lists indexable pages and machine resources on <strong>urvagandhi.tech</strong> and <strong>urvagandhi-portfolio.vercel.app</strong>.</p>
           </div>
           <table>

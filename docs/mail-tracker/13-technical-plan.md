@@ -11,7 +11,7 @@
 
 ## 1. System Architecture & Technical Constraints
 
-The Mail Tracker subsystem is an integrated, zero-dependency telemetry platform embedded directly inside Urva Gandhi's Next.js portfolio (`urva-portfolio`).
+The Mail Tracker subsystem is an integrated, zero-dependency telemetry platform embedded directly inside Urva Yogeshkumar Gandhi's Next.js portfolio (`urva-portfolio`).
 
 ### 1.1 Technical Stack & Decisions Summary
 - **Framework**: Next.js ^16.3.0 (Pages Router, `src/pages/`), React ^19, plain JavaScript (no TypeScript).

@@ -86,18 +86,18 @@ export default function CodingProfiles() {
   // LeetCode Card dynamic helper values (with fallbacks)
   const leetcodeRating = leetcodeData?.contestRanking?.rating
     ? Math.round(leetcodeData.contestRanking.rating).toString()
-    : "1604";
+    : "1607";
 
   const leetcodeHighestRating =
     leetcodeData?.contestHistory && leetcodeData.contestHistory.length > 0
       ? Math.round(
           Math.max(...leetcodeData.contestHistory.map((h) => h.rating)),
         ).toString()
-      : "1616";
+      : "1637";
 
   const leetcodeBadge = leetcodeData?.contestRanking?.topPercentage
     ? `Top ${leetcodeData.contestRanking.topPercentage}%`
-    : "Top 23.25%";
+    : "Top 22.84%";
 
   const topLanguage =
     leetcodeData?.languages?.length > 0
@@ -111,18 +111,18 @@ export default function CodingProfiles() {
       (q) => q.difficulty === "All",
     )?.count ||
     leetcodeData?.submitStats?.acSubmissionNum?.[0]?.count ||
-    298;
+    350;
 
-  const leetcodeSolved = `Solved ${totalSolvedCount} DSA problems in ${topLanguage}`;
+  const leetcodeSolved = `Solved ${totalSolvedCount}+ DSA problems in ${topLanguage}`;
 
   // Codeforces Card dynamic helper values (with fallbacks)
   const cfRating = cfData?.info?.rating
     ? cfData.info.rating.toString()
-    : "1394";
+    : "1307";
 
   const cfHighestRating = cfData?.info?.maxRating
     ? cfData.info.maxRating.toString()
-    : "1394";
+    : "1307";
 
   const cfRank = cfData?.info?.rank
     ? cfData.info.rank.charAt(0).toUpperCase() + cfData.info.rank.slice(1)
@@ -135,11 +135,11 @@ export default function CodingProfiles() {
   // CodeChef Card dynamic helper values (with fallbacks)
   const ccRating = ccData?.info?.rating
     ? ccData.info.rating.toString()
-    : "1240";
+    : "1264";
 
   const ccHighestRating = ccData?.info?.highestRating
     ? ccData.info.highestRating.toString()
-    : "1270";
+    : "1264";
 
   const ccStars = ccData?.info?.stars ? ccData.info.stars : "1★";
 

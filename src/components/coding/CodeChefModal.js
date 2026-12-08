@@ -354,7 +354,7 @@ export const CodeChefModal = ({ show, onClose, data }) => {
                 <div className="flex-1">
                   <div className="flex items-center gap-3 flex-wrap">
                     <h4 className="text-3xl xs:text-xl font-extrabold tracking-tight">
-                      {ccData?.info?.realName || "Urva Gandhi"}
+                      {ccData?.info?.realName || "Urva Yogeshkumar Gandhi"}
                     </h4>
                     {ccData?.info?.rating && (
                       <span className="flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold bg-red-500/10 text-red-600 dark:text-red-400 border border-solid border-red-500/20">
@@ -398,11 +398,10 @@ export const CodeChefModal = ({ show, onClose, data }) => {
                     <button
                       key={tab.id}
                       onClick={() => setCcActiveTab(tab.id)}
-                      className={`relative pb-3 xs:pb-2 px-4 xs:px-3 text-sm xs:text-xs font-bold flex items-center gap-2 transition-colors duration-200 whitespace-nowrap ${
-                        isActive
+                      className={`relative pb-3 xs:pb-2 px-4 xs:px-3 text-sm xs:text-xs font-bold flex items-center gap-2 transition-colors duration-200 whitespace-nowrap ${isActive
                           ? "text-red-600 dark:text-red-400"
                           : "text-dark/60 dark:text-light/60 hover:text-dark dark:hover:text-light"
-                      }`}
+                        }`}
                     >
                       <Icon className="w-4 h-4" />
                       {tab.label}
@@ -809,12 +808,12 @@ export const CodeChefModal = ({ show, onClose, data }) => {
                                     const x =
                                       padX +
                                       (i / (sortedCcHistory.length - 1 || 1)) *
-                                        (svgWidth - 2 * padX);
+                                      (svgWidth - 2 * padX);
                                     const y =
                                       svgHeight -
                                       padY -
                                       ((h.rating - minR) / rRange) *
-                                        (svgHeight - 2 * padY);
+                                      (svgHeight - 2 * padY);
                                     return { x, y, ...h };
                                   });
 
@@ -864,7 +863,7 @@ export const CodeChefModal = ({ show, onClose, data }) => {
                                           svgHeight -
                                           padY -
                                           ((rValue - minR) / rRange) *
-                                            (svgHeight - 2 * padY);
+                                          (svgHeight - 2 * padY);
                                         return (
                                           <g key={val}>
                                             <line
@@ -911,7 +910,7 @@ export const CodeChefModal = ({ show, onClose, data }) => {
                                       {points.map((p, idx) => {
                                         const isSelected =
                                           hoveredCcContest?.contestId ===
-                                            p.contestId ||
+                                          p.contestId ||
                                           (!hoveredCcContest &&
                                             idx === points.length - 1);
                                         return (
@@ -920,11 +919,10 @@ export const CodeChefModal = ({ show, onClose, data }) => {
                                               cx={p.x}
                                               cy={p.y}
                                               r={isSelected ? 6 : 4}
-                                              className={`fill-red-500 transition-all duration-150 cursor-pointer ${
-                                                isSelected
+                                              className={`fill-red-500 transition-all duration-150 cursor-pointer ${isSelected
                                                   ? "stroke-light dark:stroke-[#0d1117] stroke-2"
                                                   : "hover:scale-125"
-                                              }`}
+                                                }`}
                                               onMouseEnter={() =>
                                                 setHoveredCcContest(p)
                                               }

@@ -131,7 +131,7 @@ export default async function handler(req, res) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-  <title>Urva Gandhi — Curriculum Vitae</title>
+  <title>Urva Yogeshkumar Gandhi — Curriculum Vitae</title>
   <meta name="robots" content="noindex, nofollow, noarchive">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -157,7 +157,7 @@ export default async function handler(req, res) {
 <body>
   <header>
     <div class="brand">
-      <span class="brand-title">Urva Gandhi</span>
+      <span class="brand-title">Urva Yogeshkumar Gandhi</span>
       <span class="brand-sub">Verified Resume</span>
     </div>
     <div class="actions">
@@ -173,7 +173,7 @@ export default async function handler(req, res) {
   </header>
   <main>
     <object data="${pdfUrl}" type="application/pdf" width="100%" height="100%">
-      <iframe src="${pdfUrl}#toolbar=1" width="100%" height="100%" style="border:none; width:100%; height:100%; display:block;" title="Urva Gandhi Resume">
+      <iframe src="${pdfUrl}#toolbar=1" width="100%" height="100%" style="border:none; width:100%; height:100%; display:block;" title="Urva Yogeshkumar Gandhi Resume">
         <div class="fallback-container">
           <div class="fallback-card">
             <h2>Resume Preview</h2>

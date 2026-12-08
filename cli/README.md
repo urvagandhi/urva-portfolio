@@ -1,8 +1,8 @@
 # urvagandhi
 
-Official CLI for **Urva Gandhi** — developer portfolio, verified coding statistics, projects, contact channels, and Model Context Protocol (MCP) endpoints.
+Official CLI for **Urva Yogeshkumar Gandhi** — developer portfolio, verified coding statistics, projects, contact channels, and Model Context Protocol (MCP) endpoints.
 
-Query live, verified developer data of Urva Gandhi from your terminal or pipe it as JSON into your own tools.
+Query live, verified developer data of Urva Yogeshkumar Gandhi from your terminal or pipe it as JSON into your own tools.
 
 ## Install
 

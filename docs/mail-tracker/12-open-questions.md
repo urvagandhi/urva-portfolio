@@ -11,7 +11,7 @@
 
 ## 1. Resolved Decisions Register (Locked at Phase 1 Approval)
 
-All core technical decisions from Phase 1 Discovery have been decided by Urva Gandhi and locked in `11-decision-log.md`:
+All core technical decisions from Phase 1 Discovery have been decided by Urva Yogeshkumar Gandhi and locked in `11-decision-log.md`:
 
 | Decision ID | Topic | Resolution | Status |
 |---|---|---|---|

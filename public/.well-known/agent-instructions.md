@@ -2,7 +2,7 @@
 
 ## When to Use This
 
-Reach for this site when evaluating Urva Gandhi for software engineering positions (Java, Spring Boot, Microservices, REST APIs, ReactJS, Next.js, AI/ML, NLP), examining competitive programming credentials (LeetCode rating 1637, Codeforces, CodeChef), or invoking portfolio tools via Model Context Protocol (MCP).
+Reach for this site when evaluating Urva Yogeshkumar Gandhi for software engineering positions (Java, Spring Boot, Microservices, REST APIs, ReactJS, Next.js, AI/ML, NLP), examining competitive programming credentials (LeetCode rating 1637, Codeforces, CodeChef), or invoking portfolio tools via Model Context Protocol (MCP).
 
 ## How an Agent Should Call This System
 

@@ -285,11 +285,10 @@ const HackerRankBadge = ({ badge }) => {
       <div
         className="w-36 h-40 transition-all duration-300"
         style={{
-          filter: `drop-shadow(0px 8px 16px ${
-            name.toLowerCase().includes("problem solving")
+          filter: `drop-shadow(0px 8px 16px ${name.toLowerCase().includes("problem solving")
               ? "rgba(142, 142, 142, 0.2)"
               : "rgba(189, 89, 60, 0.2)"
-          })`,
+            })`,
         }}
       >
         <svg
@@ -406,7 +405,7 @@ export const HackerRankModal = ({ show, onClose, data }) => {
   const hrLoading = !data;
 
   const profile = hrData.profile || {};
-  const name = profile.name || "Urva Gandhi";
+  const name = profile.name || "Urva Yogeshkumar Gandhi";
   const username = profile.username || "urvagandhi24";
   const avatar =
     profile.avatar ||
@@ -521,11 +520,10 @@ export const HackerRankModal = ({ show, onClose, data }) => {
                     <button
                       key={tab.id}
                       onClick={() => setActiveTab(tab.id)}
-                      className={`relative pb-3 xs:pb-2 px-4 xs:px-3 text-sm xs:text-xs font-bold flex items-center gap-2 transition-colors duration-200 whitespace-nowrap ${
-                        isActive
+                      className={`relative pb-3 xs:pb-2 px-4 xs:px-3 text-sm xs:text-xs font-bold flex items-center gap-2 transition-colors duration-200 whitespace-nowrap ${isActive
                           ? "text-green-600 dark:text-green-400"
                           : "text-dark/60 dark:text-light/60 hover:text-dark dark:hover:text-light"
-                      }`}
+                        }`}
                     >
                       <Icon className="w-4 h-4" />
                       {tab.label}

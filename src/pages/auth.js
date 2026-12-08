@@ -23,13 +23,13 @@ export default function AuthDocsPage() {
   return (
     <>
       <Seo
-        title="Urva Gandhi | API Auth &amp; Usage Documentation"
-        description="Authentication, rate limits, CORS, and access guidelines for Urva Gandhi's Portfolio APIs and MCP server. Get a free self-serve API key."
+        title="Urva Yogeshkumar Gandhi | API Auth &amp; Usage Documentation"
+        description="Authentication, rate limits, CORS, and access guidelines for Urva Yogeshkumar Gandhi's Portfolio APIs and MCP server. Get a free self-serve API key."
         path="/auth"
         keywords={[
-          "Urva Gandhi API",
-          "Urva Gandhi API key",
-          "Urva Gandhi MCP auth",
+          "Urva Yogeshkumar Gandhi API",
+          "Urva Yogeshkumar Gandhi API key",
+          "Urva Yogeshkumar Gandhi MCP auth",
           "portfolio API docs",
         ]}
         breadcrumb="API Auth Docs"
@@ -53,7 +53,7 @@ export default function AuthDocsPage() {
           <div className="text-lg text-dark/75 dark:text-light/75 text-center mb-12 max-w-2xl mx-auto leading-relaxed">
             Complete authentication guidelines, rate limits, CORS policies, and
             security models for integrating with{" "}
-            <strong>Urva Gandhi&apos;s API infrastructure</strong>.
+            <strong>Urva Yogeshkumar Gandhi&apos;s API infrastructure</strong>.
           </div>
 
           <div className="space-y-8 w-full mb-16">

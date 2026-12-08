@@ -1,13 +1,13 @@
 import React from "react";
 import Head from "next/head";
 
-const SITE_NAME = "Urva Gandhi Portfolio";
+const SITE_NAME = "Urva Yogeshkumar Gandhi Portfolio";
 const DOMAIN = "https://urvagandhi.tech";
 const DEFAULT_IMAGE = `${DOMAIN}/images/profile/urva.png`;
 
 const BRAND_KEYWORDS = [
-  "Urva Gandhi",
-  "Urva Gandhi Portfolio",
+  "Urva Yogeshkumar Gandhi",
+  "Urva Yogeshkumar Gandhi Portfolio",
   "Urva Yogeshkumar Gandhi",
   "software engineer",
   "AI engineer",
@@ -45,24 +45,24 @@ const Seo = ({
       },
       ...(breadcrumb
         ? [
-            {
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                {
-                  "@type": "ListItem",
-                  position: 1,
-                  name: "Home",
-                  item: `${DOMAIN}/`,
-                },
-                {
-                  "@type": "ListItem",
-                  position: 2,
-                  name: breadcrumb,
-                  item: url,
-                },
-              ],
-            },
-          ]
+          {
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              {
+                "@type": "ListItem",
+                position: 1,
+                name: "Home",
+                item: `${DOMAIN}/`,
+              },
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: breadcrumb,
+                item: url,
+              },
+            ],
+          },
+        ]
         : []),
     ],
   };
@@ -96,7 +96,7 @@ const Seo = ({
           <meta property="og:image" content={image} />
           <meta
             property="og:image:alt"
-            content="Urva Gandhi — Software & AI Systems Engineer"
+            content="Urva Yogeshkumar Gandhi — Software & AI Systems Engineer"
           />
         </>
       )}

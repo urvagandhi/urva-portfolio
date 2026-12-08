@@ -159,22 +159,20 @@ const ContactModal = () => {
               <button
                 type="button"
                 onClick={() => setStep("bento")}
-                className={`px-4 py-2 sm:px-3.5 sm:py-1.5 rounded-lg text-sm sm:text-xs font-bold transition-all cursor-pointer ${
-                  step === "bento"
+                className={`px-4 py-2 sm:px-3.5 sm:py-1.5 rounded-lg text-sm sm:text-xs font-bold transition-all cursor-pointer ${step === "bento"
                     ? "bg-white dark:bg-dark text-primary dark:text-primaryDark shadow-sm"
                     : "text-dark/60 dark:text-light/60 hover:text-dark dark:hover:text-light"
-                }`}
+                  }`}
               >
                 Quick Connect
               </button>
               <button
                 type="button"
                 onClick={() => setStep("form")}
-                className={`px-4 py-2 sm:px-3.5 sm:py-1.5 rounded-lg text-sm sm:text-xs font-bold transition-all cursor-pointer ${
-                  step === "form"
+                className={`px-4 py-2 sm:px-3.5 sm:py-1.5 rounded-lg text-sm sm:text-xs font-bold transition-all cursor-pointer ${step === "form"
                     ? "bg-white dark:bg-dark text-primary dark:text-primaryDark shadow-sm"
                     : "text-dark/60 dark:text-light/60 hover:text-dark dark:hover:text-light"
-                }`}
+                  }`}
               >
                 Detailed Form
               </button>
@@ -200,7 +198,7 @@ const ContactModal = () => {
                   </span>
                 </div>
                 <h3 className="text-3xl sm:text-2xl font-extrabold text-dark dark:text-light tracking-tight">
-                  Reach Out to Urva Gandhi
+                  Reach Out to Urva Yogeshkumar Gandhi
                 </h3>
                 <p className="text-sm sm:text-xs text-dark/70 dark:text-light/70">
                   Select your preferred channel to connect regarding roles or
@@ -362,11 +360,10 @@ const ContactModal = () => {
                             subject: type.label,
                           }))
                         }
-                        className={`px-3 py-2 rounded-xl text-xs font-semibold border transition-all text-center truncate cursor-pointer ${
-                          formData.subject === type.label
+                        className={`px-3 py-2 rounded-xl text-xs font-semibold border transition-all text-center truncate cursor-pointer ${formData.subject === type.label
                             ? "border-primary dark:border-primaryDark bg-primary/10 dark:bg-primaryDark/20 text-primary dark:text-primaryDark font-extrabold shadow-sm ring-1 ring-primary/30"
                             : "border-dark/15 dark:border-light/15 bg-white dark:bg-dark/80 text-dark/70 dark:text-light/70 hover:border-primary/40"
-                        }`}
+                          }`}
                       >
                         {type.label}
                       </button>
@@ -444,7 +441,7 @@ const ContactModal = () => {
                   ) : (
                     <>
                       <Send className="w-4 h-4" />
-                      <span>Send Message to Urva Gandhi</span>
+                      <span>Send Message to Urva Yogeshkumar Gandhi</span>
                     </>
                   )}
                 </button>

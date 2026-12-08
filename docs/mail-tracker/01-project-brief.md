@@ -5,7 +5,7 @@
 | Document | 01-project-brief.md |
 | Version | 1.0 (Approved Baseline) |
 | Date | 15 Nov 2026 |
-| Owner | Urva Gandhi |
+| Owner | Urva Yogeshkumar Gandhi |
 | Host repository | https://github.com/urvagandhi/urva-portfolio (branch `feat/mail-tracker`) |
 | Status | Approved. Baseline established following Phase 1 approval. |
 
@@ -57,7 +57,7 @@ Construct a free, self-hosted email engagement tracker inside the existing Next.
 
 | Role | Actor | System Interaction |
 |---|---|---|
-| Sender / Operator | Urva Gandhi (STATED) | Executes outreach, receives real-time Telegram notifications, reviews engagement on the private dashboard |
+| Sender / Operator | Urva Yogeshkumar Gandhi (STATED) | Executes outreach, receives real-time Telegram notifications, reviews engagement on the private dashboard |
 | Recruiter / Tracked Subject | Recruiter or Hiring Manager (STATED) | Passive. Mail client or browser loads the pixel, redirect URLs or resume viewer. No authentication or login |
 | Cloud Infrastructure | Vercel & Upstash Redis | Hosts Pages Router API functions, serves static assets and persists telemetry records over HTTPS REST |
 | Notification Gateway | Telegram Bot API | Dispatches push alerts to the owner's authenticated chat ID |

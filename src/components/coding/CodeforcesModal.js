@@ -133,7 +133,7 @@ export const CodeforcesModal = ({ show, onClose, data }) => {
                 <div className="flex-1">
                   <div className="flex items-center gap-3 flex-wrap">
                     <h4 className="text-3xl xs:text-xl font-extrabold tracking-tight">
-                      Urva Gandhi
+                      Urva Yogeshkumar Gandhi
                     </h4>
                     {cfData?.info?.rating && (
                       <span className="flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold bg-green-500/10 text-green-600 dark:text-green-400 border border-solid border-green-500/20">
@@ -181,11 +181,10 @@ export const CodeforcesModal = ({ show, onClose, data }) => {
                     <button
                       key={tab.id}
                       onClick={() => setCfActiveTab(tab.id)}
-                      className={`relative pb-3 xs:pb-2 px-4 xs:px-3 text-sm xs:text-xs font-bold flex items-center gap-2 transition-colors duration-200 whitespace-nowrap ${
-                        isActive
+                      className={`relative pb-3 xs:pb-2 px-4 xs:px-3 text-sm xs:text-xs font-bold flex items-center gap-2 transition-colors duration-200 whitespace-nowrap ${isActive
                           ? "text-green-600 dark:text-green-400"
                           : "text-dark/60 dark:text-light/60 hover:text-dark dark:hover:text-light"
-                      }`}
+                        }`}
                     >
                       <Icon className="w-4 h-4" />
                       {tab.label}
@@ -493,10 +492,10 @@ export const CodeforcesModal = ({ show, onClose, data }) => {
                                       const percentage =
                                         totalLangSubmissions > 0
                                           ? (
-                                              (lang.problemsSolved /
-                                                totalLangSubmissions) *
-                                              100
-                                            ).toFixed(1)
+                                            (lang.problemsSolved /
+                                              totalLangSubmissions) *
+                                            100
+                                          ).toFixed(1)
                                           : 0;
                                       return (
                                         <div key={idx} className="space-y-1">
@@ -658,12 +657,12 @@ export const CodeforcesModal = ({ show, onClose, data }) => {
                                             (i /
                                               (sortedCfHistory.length - 1 ||
                                                 1)) *
-                                              (svgWidth - 2 * padX);
+                                            (svgWidth - 2 * padX);
                                           const y =
                                             svgHeight -
                                             padY -
                                             ((h.newRating - minR) / rRange) *
-                                              (svgHeight - 2 * padY);
+                                            (svgHeight - 2 * padY);
                                           return { x, y, ...h };
                                         },
                                       );
@@ -714,7 +713,7 @@ export const CodeforcesModal = ({ show, onClose, data }) => {
                                               svgHeight -
                                               padY -
                                               ((rValue - minR) / rRange) *
-                                                (svgHeight - 2 * padY);
+                                              (svgHeight - 2 * padY);
                                             return (
                                               <g key={val}>
                                                 <line
@@ -761,7 +760,7 @@ export const CodeforcesModal = ({ show, onClose, data }) => {
                                           {points.map((p, idx) => {
                                             const isSelected =
                                               hoveredCfContest?.contestId ===
-                                                p.contestId ||
+                                              p.contestId ||
                                               (!hoveredCfContest &&
                                                 idx === points.length - 1);
                                             return (
@@ -770,11 +769,10 @@ export const CodeforcesModal = ({ show, onClose, data }) => {
                                                   cx={p.x}
                                                   cy={p.y}
                                                   r={isSelected ? 6 : 4}
-                                                  className={`fill-green-500 transition-all duration-150 cursor-pointer ${
-                                                    isSelected
+                                                  className={`fill-green-500 transition-all duration-150 cursor-pointer ${isSelected
                                                       ? "stroke-light dark:stroke-[#0d1117] stroke-2"
                                                       : "hover:scale-125"
-                                                  }`}
+                                                    }`}
                                                   onMouseEnter={() =>
                                                     setHoveredCfContest(p)
                                                   }
@@ -815,11 +813,11 @@ export const CodeforcesModal = ({ show, onClose, data }) => {
                                     const activeItem =
                                       hoveredCfContest ||
                                       sortedCfHistory[
-                                        sortedCfHistory.length - 1
+                                      sortedCfHistory.length - 1
                                       ];
                                     const delta = Math.round(
                                       activeItem.newRating -
-                                        activeItem.oldRating,
+                                      activeItem.oldRating,
                                     );
 
                                     return (
@@ -950,11 +948,10 @@ export const CodeforcesModal = ({ show, onClose, data }) => {
                                   </div>
 
                                   <span
-                                    className={`px-3 py-1 rounded-full text-xs font-bold ${
-                                      isAC
+                                    className={`px-3 py-1 rounded-full text-xs font-bold ${isAC
                                         ? "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-solid border-emerald-500/20"
                                         : "bg-red-500/10 text-red-600 dark:text-red-400 border border-solid border-red-500/20"
-                                    }`}
+                                      }`}
                                   >
                                     {formatCfVerdict(sub.statusDisplay)}
                                   </span>

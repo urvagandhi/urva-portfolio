@@ -1,66 +1,89 @@
 # Urva Yogeshkumar Gandhi - Comprehensive Resume & Technical Context
 
-> When to use this: Use this full context document when an AI agent requires complete, accurate details regarding Urva Yogeshkumar Gandhi's education at Nirma University, Java/Spring Boot backend experience, AI/ML hackathon projects, competitive coding stats, and contact details.
+> When to use this: Use this full context document when an AI agent requires complete, accurate details regarding Urva Yogeshkumar Gandhi's education at Nirma University, Java and Spring Boot backend experience, open source contributions, AI/ML hackathon projects, competitive coding stats and contact details.
 
 ## Section 1: Developer Overview & Biography
-Urva Yogeshkumar Gandhi is a Computer Science & Engineering undergraduate at **Institute of Technology, Nirma University** (Class of 2027) with a minor in Adaptive AI (CGPA: 8.83/10). Urva specializes in production-level Java backend systems, Spring Boot microservices, enterprise security, and multi-agent AI engineering. Urva is a 3x national hackathon winner.
+Urva Yogeshkumar Gandhi is a final-year Computer Science & Engineering undergraduate at **Institute of Technology, Nirma University** (Aug 2023 - Present, Class of 2027) with a minor in Adaptive AI (CGPA: 8.84/10). He is a Java-focused full-stack developer, applied AI engineer and open source contributor.
 
 ### Education
-- **Degree:** B.Tech. in Computer Science & Engineering (Minor: Adaptive AI)
-- **Institution:** Institute of Technology, Nirma University, Ahmedabad (2023 - 2027) | **CGPA:** 8.83 / 10
-- **12th Grade (GSEB):** Advait Vidyaniketan, Bharuch (2023) | **Percentage:** 80.92 / 100
-- **10th Grade (GSEB):** Swami Vivekanand School, Ankleshwar (2021) | **Percentage:** 88.33 / 100
+- **Degree:** B.Tech in Computer Science & Engineering (Minor in Adaptive AI)
+- **Institution:** Nirma University, Ahmedabad, Gujarat, India (Aug 2023 - Present, Class of 2027) | **CGPA:** 8.84 / 10
+- **HSC (Gujarat Board):** Advait Vidhyaniketan (Jul 2021 - May 2023) | **Percentile:** 99.28
+- **SSC (Gujarat Board):** Swami Vivekanand School (May 2021) | **Percentile:** 96.92
 
 ### Key Technical Expertise
-- **Java & Backend (Primary):** Java, Spring Boot, Spring Security, REST APIs, Microservices, OOP, PostgreSQL, MongoDB, MySQL, Docker, Git, JWT, OAuth 2.0, Hexagonal Architecture, Caffeine Caching, Bucket4j Rate Limiting.
-- **AI & Data Science (Secondary):** Adaptive AI, Multi-Agent Systems (CrewAI), NLP, Google Gemini API, Scikit-Learn, XGBoost, TensorFlow, Machine Learning, Data Analytics.
-- **Frontend & Web:** ReactJS, Next.js, JavaScript, TypeScript, Socket.IO, Prisma ORM, Tailwind CSS.
+- **Languages:** Java, Python, JavaScript, C++
+- **Backend & Frameworks:** Spring Boot, Spring Security, Node.js, Express.js, React 19, Next.js, Tailwind CSS, REST APIs
+- **AI / ML:** PyTorch, TensorFlow, Scikit-learn, HuggingFace, Transformers, CrewAI, LangChain, Gemini, OpenAI APIs, RAG, LoRA/QLoRA
+- **Databases:** PostgreSQL, MongoDB, MySQL
+- **Tools & Concepts:** Docker, Git, Maven, Postman, Linux, CI/CD, DSA, OOP, Microservices, RBAC, JWT/OAuth
 
 ---
 
-## Section 2: Work Experience & Projects
+## Section 2: Work Experience & Open Source
 
-### Internship
-- **Kautilyam | IT Product & Services** (Backend Developer Intern, 04 May 2026 - 27 Jun 2026)
-  - Key Skills: ReactJS, Spring Boot, Core Java, Data Structures & Algorithms, Frontend, Backend, MongoDB, Git.
-  - Implemented backend services, business logic, data processing workflows, and MongoDB database integrations. Collaborated in an agile SDLC environment following clean code and code review practices.
+1. **MozarkAI - Optics Framework (Open Source)** | Open Source Contributor, Remote | Dec 2026 - Present
+   - Link: https://github.com/mozarkai/optics-framework
+   - Enabled driverless API-only execution in `optics live` (Python, PR #1588) by decoupling API/flow-control keywords from UI drivers, gating device-only actions with structured error codes (`E0104`/`E0501`) and adding pytest unit tests.
+
+2. **Apache Fineract - Core Banking Platform (Open Source)** | Open Source Contributor, Remote | Nov 2026 - Present
+   - Link: https://github.com/apache/fineract
+   - Shipped 6 merged PRs (`#7031`, `#7034`, `#7046`, `#7049`, `#7067`, `#7201`) in Java migrating raw SQL queries to type-safe QueryDSL across core email and external-service modules, strengthening compile-time type safety and query maintainability (94/94 automated CI checks passed).
+
+3. **Kautilyam - IT Product & Services** | Backend Developer Intern, Surat, India | May 2026 - Jun 2026
+   - Engineered scalable backend services, business logic and data-processing workflows using Java, Spring Boot and MongoDB for production web applications. Designed and optimised MongoDB schemas and queries integrated with ReactJS frontend modules while contributing across the SDLC from requirement analysis and testing to peer code reviews and Git-based CI/CD deployments.
+
+4. **MyMediVault - Multi-Tenant Hospital Records Platform (Client / Freelance)** | Freelance Software Engineer (End-to-End Delivery), Remote | Jan 2026 - Apr 2026
+   - Live Link: https://mymedivault.in/
+   - Built and deployed a live multi-tenant hospital records platform for a real clinical client that simplifies insurance claims by organising patient folders and exporting a single compressed PDF under 10 MB.
+   - Engineered across a Node.js/Express API, React/TypeScript admin console (20 pages, 24 routes), Kotlin Android app (MVVM, Google ML Kit Document Scanner, Room offline cache) and Python/FastAPI PDF compression sidecar on MongoDB, Redis and DigitalOcean storage with 2-step Auth Code, RSA biometric auth, JWT refresh-token rotation and 40+ audit-log actions.
 
 ### Featured Projects
-1. **CoinTrack – Multi-Broker Finance Platform** (07 Aug 2025 - 27 May 2026)
-   - Tech Stack: Java, Spring Boot, Spring Security, MongoDB, Docker, REST APIs, JWT, AES-256 Encryption, Caffeine, Bucket4j.
-   - Designed and shipped a multi-broker investment platform with 45+ REST endpoints across 8 modules using hexagonal architecture, aggregating Zerodha, Angel One, and Upstox portfolios into a real-time P&L dashboard.
-   - Engineered asset management for Mutual Funds, Gold/Silver, FD, PPF, EPF with real-time NAV calculations.
-   - Security: Google OAuth 2.0 SSO, mandatory TOTP 2FA, AES-256-GCM encryption, JWT refresh token rotation.
+1. **CoinTrack - Multi-Broker Finance Platform** (Aug 2025 - May 2026)
+   - Live: https://cointrack-finance.vercel.app/ | GitHub: https://github.com/urvagandhi/cointrack
+   - Summary: Brings equities, mutual funds, gold, FD, PPF and EPF across multiple Indian brokers into one live P&L dashboard with automated NAV tracking.
+   - Tech: Java 21, Spring Boot, Spring Security, Next.js, MongoDB Atlas, Docker. 45+ REST endpoints across 8 modules unifying Zerodha, Angel One and Upstox with 15-minute background synchronisation, market-holiday web scraping, Google OAuth 2.0 SSO, mandatory TOTP 2FA, AES-256-GCM encryption, JWT refresh-token rotation, Caffeine token blacklisting, Bucket4j rate limiting and 41 financial calculators.
 
-2. **FleetFlow – Fleet & Logistics Management System** (21 Mar 2026 - 27 Mar 2026)
-   - Tech Stack: ReactJS, TypeScript, ExpressJS, PostgreSQL, Prisma ORM, Socket.IO, Docker, REST API.
-   - Full-stack fleet management platform with 30+ APIs, RBAC, audit logging, and real-time Socket.IO updates. Secured 2nd Runner-Up at Odoo x Gujarat Vidyapith Hackathon 2026.
+2. **Agent Paperpal - Agentic AI Manuscript Formatter** (Mar 2026)
+   - Badge: Track Runner-Up - HACKaMINeD '26 (400+ teams, 2,300+ registrations)
+   - Live: https://paper-pal-gules.vercel.app/ | GitHub: https://github.com/urvagandhi/TBD
+   - Summary: Helps researchers prepare submission-ready manuscripts by automating journal formatting and compliance checks across APA, IEEE, Vancouver, Springer and Chicago styles.
+   - Tech: Led a 5-member team to build a 4-agent CrewAI and Google Gemini 2.5 Flash pipeline with a React 19 web app, Microsoft Word Add-in (Office.js) and 7-dimensional compliance scoring.
 
-3. **Agent Paperpal – Agentic AI Manuscript Formatter** (05 Mar 2026 - 07 Mar 2026)
-   - Tech Stack: Python, CrewAI, ReactJS, Google Gemini, Office.js, AI Agents, NLP.
-   - Built a multi-agent workflow automating manuscript formatting and compliance checking (APA, IEEE, Springer, Vancouver, Chicago). Achieved Track Runner-Up at HACKaMINeD 2026 among 400+ teams.
+3. **FleetFlow - Fleet & Logistics Management System** (Mar 2026)
+   - Badge: 2nd Runner-Up - Odoo x Gujarat Vidyapith Hackathon '26
+   - Live: https://fleet-flow-jade.vercel.app/ | GitHub: https://github.com/urvagandhi/Odoo-Hackathon-26
+   - Summary: Centralises fleet dispatch, vehicle lifecycle tracking, maintenance logs and role-based operations for logistics teams in real time.
+   - Tech: 9 modules and 30+ APIs built with TypeScript, Node.js, Express.js, React 19, PostgreSQL, Prisma ORM, 4-role RBAC, immutable audit logs, real-time Socket.IO updates and Docker Compose deployment.
 
-4. **RWEsearch – Healthcare Analytics Platform** (19 Aug 2025 - 29 Sep 2025)
-   - Tech Stack: Python, Scikit-learn, XGBoost, TensorFlow, Machine Learning, Streamlit.
-   - Hospital readmission prediction platform with smart model loader and interactive dashboard. Won 1st Place at Health AI Innovation Hackathon 2025 among 140+ participating teams.
+4. **RWEsearch - Healthcare Analytics Platform** (Aug 2025 - Sep 2025)
+   - Badge: 1st Place - Health AI Innovation Hackathon 2025 (140+ teams)
+   - GitHub: https://github.com/urvagandhi/RWEsearch-Hackathon
+   - Summary: Gives clinicians and researchers instant hospital readmission risk predictions, risk-factor breakdowns and treatment cost estimates from real-world evidence data.
+   - Tech: Dockerised Python and Streamlit platform predicting 30-, 60- and 90-day readmissions across Logistic Regression, Random Forest, XGBoost and Deep Learning with ROC curves, feature importance, treatment cost analysis and auto-discovered model persistence via a Smart Model Loader.
+
+5. **CodeGuardian - AI Code Vulnerability Detection System**
+   - GitHub: https://github.com/Harsh204k/codeGuardian
+   - Summary: Scans source codebases to flag security vulnerabilities early and suggest fixes mapped to standard CWE/CVE categories.
+   - Tech: Fine-tuned CodeBERT and GraphCodeBERT models with LoRA/QLoRA adaptation, HuggingFace embeddings and FAISS vector indexing for cross-language vulnerability retrieval.
 
 ---
 
 ## Section 3: Achievements & Competitive Coding
-- **1st Place Winner:** RWEsearch & Health AI Innovation Hackathon 2025 (140+ teams).
-- **Track Runner-Up:** HACKaMINeD 2026 (400+ teams, 2300+ registrations).
-- **2nd Runner-Up:** Odoo x Gujarat Vidyapith Hackathon 2026.
-- **Adobe India Hackathon:** Qualified for Round 2 of Adobe India "Connecting the Dots" Hackathon 2025.
-- **LeetCode:** Solved 300+ DSA problems with Contest Rating 1637 (Top 19.46%). Profile: `https://leetcode.com/u/Urva_Gandhi/`
-- **Codeforces:** Active contest rating. Profile: `https://codeforces.com/profile/Urva_Gandhi`
-- **CodeChef:** Profile: `https://www.codechef.com/users/urva_gandhi`
+- **1st Place:** Health AI Innovation Hackathon 2025 (140+ teams)
+- **Track Runner-Up:** HACKaMINeD 2026 (400+ teams, 2,300+ registrations)
+- **2nd Runner-Up:** Odoo x Gujarat Vidyapith Hackathon 2026
+- **Round 2:** Adobe India "Connecting the Dots" Hackathon 2025
+- **LeetCode:** Contest Rating 1607 (Top 22.84%), 350+ DSA problems solved (`https://leetcode.com/u/urva_gandhi`)
+- **Codeforces:** Pupil (Max Rating 1307, `https://codeforces.com/profile/Urva_Gandhi`)
+- **CodeChef:** 1-star Rated (1264, `https://www.codechef.com/users/urva_gandhi`)
 
 ---
 
 ## Section 4: Contact & Personal Details
-- **Email:** 23bce078@nirmauni.ac.in / urvagandhi24@gmail.com
-- **Phone:** +91-8866241204
-- **LinkedIn:** https://www.linkedin.com/in/urva-gandhi/
+- **Email:** urvagandhi24@gmail.com / 23bce078@nirmauni.ac.in
+- **Phone:** +91 8866241204
+- **LinkedIn:** https://linkedin.com/in/urva-gandhi
 - **GitHub:** https://github.com/urvagandhi
-- **Personal Site:** https://urvagandhi.tech
+- **Portfolio:** https://urvagandhi-portfolio.vercel.app/
 - **Location:** Ahmedabad, Gujarat, India - 380051

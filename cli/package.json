@@ -1,7 +1,7 @@
 {
   "name": "urvagandhi",
   "version": "1.0.2",
-  "description": "Official CLI for Urva Gandhi - developer portfolio, verified coding stats, projects, contact channels, and Model Context Protocol (MCP) endpoints.",
+  "description": "Official CLI for Urva Yogeshkumar Gandhi - developer portfolio, verified coding stats, projects, contact channels, and Model Context Protocol (MCP) endpoints.",
   "license": "MIT",
   "bin": {
     "urva": "bin/cli.js",

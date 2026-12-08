@@ -80,8 +80,8 @@ const Experience = () => {
     <div className="my-64">
       <div className="w-full flex justify-center mb-32 md:mb-16">
         <SectionHeading
-          title="Hackathons"
-          subTitle="ACHIEVEMENTS"
+          title="Achievements"
+          subTitle="HACKATHONS & COMPETITIVE PROGRAMMING"
           theme="rose"
         />
       </div>
@@ -95,42 +95,42 @@ const Experience = () => {
           <Details
             position="Track Runner-Up"
             company="HACKaMINeD 2026"
-            companyLink="https://github.com/urvagandhi"
-            time="2026"
-            address="Remote"
-            work="Developed 'Agent PaperPal', an advanced AI research assistant project. Secured Track Runner-Up out of 400+ teams and 2300+ registrations. Implemented agentic workflows to streamline academic paper analysis, semantic citation mapping, and interactive querying."
+            companyLink="https://paper-pal-gules.vercel.app/"
+            time="Mar 2026"
+            address="400+ teams, 2,300+ registrations"
+            work="Led a 5-member team to build Agent Paperpal, a 4-agent CrewAI and Google Gemini 2.5 Flash manuscript formatter with a React 19 web app, Microsoft Word Add-in (Office.js) and 7-dimensional compliance scoring across APA, IEEE, Vancouver, Springer and Chicago styles."
             certificate="/images/certifications/Urva_Gandhi_HACKaMINed_Winner.png"
             onViewCertificate={handleViewCertificate}
           />
 
           <Details
             position="2nd Runner-Up"
-            company="Odoo × Gujarat Vidyapith Hackathon 2026"
-            companyLink="https://github.com/urvagandhi"
-            time="2026"
+            company="Odoo x Gujarat Vidyapith Hackathon 2026"
+            companyLink="https://github.com/urvagandhi/Odoo-Hackathon-26"
+            time="Mar 2026"
             address="Gujarat, India"
-            work="Created a Product Lifecycle Management (PLM) solution integrated with Odoo. Won 2nd Runner-Up for demonstrating rapid backend development, ERP integration workflows, and clean database design."
+            work="Built FleetFlow, a real-time fleet and logistics management platform with 9 modules, 30+ APIs, TypeScript, Node.js, Express.js, React 19, PostgreSQL, Prisma ORM, 4-role RBAC, immutable audit logs and Socket.IO updates."
             certificate="/images/certifications/Urva_Gandhi_Second_Runners_Up_Odoo_x_GVP_26.png"
             onViewCertificate={handleViewCertificate}
           />
 
           <Details
             position="1st Place Winner"
-            company="RWEsearch & Health AI Innovation Hackathon 2025"
+            company="Health AI Innovation Hackathon 2025"
             companyLink="https://github.com/urvagandhi/RWEsearch-Hackathon"
-            time="August 2025 - September 2025"
-            address="Remote"
-            work="Developed a healthcare analytics platform predicting hospital readmissions (30/60/90 days) and delivering cost + clinical insights. Ranked 1st Place among 140+ competing teams. Designed a Smart Model Loader for instant evaluation of ML models (Logistic Regression, Random Forest, XGBoost, Deep Learning). Developed an interactive Streamlit dashboard."
+            time="Aug 2025 - Sep 2025"
+            address="140+ teams"
+            work="Built RWEsearch, a Dockerised Python and Streamlit healthcare analytics platform predicting 30-, 60- and 90-day hospital readmissions across Logistic Regression, Random Forest, XGBoost and Deep Learning with ROC curves, feature importance, treatment cost analysis and a Smart Model Loader."
             onViewCertificate={handleViewCertificate}
           />
 
           <Details
             position="Round 2 Qualifier"
             company="Adobe India 'Connecting the Dots' Hackathon 2025"
-            companyLink="https://github.com/urvagandhi/CTRL ALT Adobe-PS 1A"
-            time="July 2025"
+            companyLink="https://github.com/urvagandhi/CTRL_ALT_Adobe-PS_1A"
+            time="Jul 2025"
             address="Remote"
-            work="Participated in Adobe's 'Connecting the Dots' hackathon, qualifying for Round 2. Built an offline PDF Outline Extractor using heuristics on font size, boldness, and layout. Designed a persona-driven document intelligence pipeline with keyword filtering + semantic ranking. Optimized processing to <10s per 50-page PDF."
+            work="Qualified for Round 2 by building an offline PDF outline extractor using font-size, boldness and layout heuristics alongside a persona-driven document intelligence pipeline with keyword filtering and semantic ranking."
             certificate="/images/certifications/Urva_Gandhi_Adobe.png"
             onViewCertificate={handleViewCertificate}
           />
@@ -141,7 +141,7 @@ const Experience = () => {
             companyLink="https://www.sih.gov.in/"
             time="2024"
             address="India"
-            work="Participated with innovative AI-driven solutions for real-world problems. Gained experience in rapid prototyping and collaborative development under time constraints."
+            work="Developed AI-driven prototypes in a national team competition, gaining experience in rapid prototyping and collaborative delivery under tight deadlines."
             certificate="/images/certifications/Urva_Gandhi_SIH.png"
             onViewCertificate={handleViewCertificate}
           />

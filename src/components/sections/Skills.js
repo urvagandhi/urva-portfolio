@@ -163,7 +163,7 @@ const Skills = () => {
           color="language"
         />
         <Skill
-          name="SQL"
+          name="C++"
           x="0vw"
           y="12vw"
           md={{ x: "0vw", y: "12vw" }}
@@ -203,7 +203,7 @@ const Skills = () => {
 
         {/* Frontend - Outer Ring 2 */}
         <Skill
-          name="React.js"
+          name="React 19"
           x="0vw"
           y="-20vw"
           md={{ x: "0vw", y: "-18vw" }}
@@ -270,7 +270,7 @@ const Skills = () => {
           color="ml"
         />
         <Skill
-          name="XGBoost"
+          name="PyTorch"
           x="20vw"
           y="-20vw"
           md={{ x: "18vw", y: "-18vw" }}
@@ -298,6 +298,84 @@ const Skills = () => {
           xs={{ x: "-15vw", y: "35vw" }}
           color="devops"
         />
+      </div>
+
+      {/* Core Technical Skills Grid */}
+      <div className="w-full max-w-5xl mx-auto mb-32 grid grid-cols-2 lg:grid-cols-1 gap-5">
+        {[
+          {
+            category: "Languages",
+            items: ["Java", "Python", "JavaScript", "C++"],
+          },
+          {
+            category: "Backend & Frameworks",
+            items: [
+              "Spring Boot",
+              "Spring Security",
+              "Node.js",
+              "Express.js",
+              "React 19",
+              "Next.js",
+              "Tailwind CSS",
+              "REST APIs",
+            ],
+          },
+          {
+            category: "AI / ML",
+            items: [
+              "PyTorch",
+              "TensorFlow",
+              "Scikit-learn",
+              "HuggingFace",
+              "Transformers",
+              "CrewAI",
+              "LangChain",
+              "Gemini",
+              "OpenAI APIs",
+              "RAG",
+              "LoRA/QLoRA",
+            ],
+          },
+          {
+            category: "Databases",
+            items: ["PostgreSQL", "MongoDB", "MySQL"],
+          },
+          {
+            category: "Tools & Concepts",
+            items: [
+              "Docker",
+              "Git",
+              "Maven",
+              "Postman",
+              "Linux",
+              "CI/CD",
+              "DSA",
+              "OOP",
+              "Microservices",
+              "RBAC",
+              "JWT/OAuth",
+            ],
+          },
+        ].map((group) => (
+          <div
+            key={group.category}
+            className="p-6 rounded-2xl border border-dark/10 dark:border-light/10 bg-light/80 dark:bg-dark/80 backdrop-blur-md shadow-sm"
+          >
+            <h3 className="text-sm font-bold uppercase tracking-wider text-primary dark:text-primaryDark mb-3">
+              {group.category}
+            </h3>
+            <div className="flex flex-wrap gap-2">
+              {group.items.map((skill) => (
+                <span
+                  key={skill}
+                  className="rounded-lg bg-dark/5 dark:bg-light/10 px-3 py-1 text-xs font-semibold text-dark/85 dark:text-light/85 border border-dark/10 dark:border-light/10"
+                >
+                  {skill}
+                </span>
+              ))}
+            </div>
+          </div>
+        ))}
       </div>
     </>
   );

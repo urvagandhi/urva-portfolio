@@ -83,11 +83,10 @@ const SwaggerEndpoint = ({
 
   return (
     <div
-      className={`rounded-2xl border transition-all duration-300 overflow-hidden shadow-md ${
-        isGet
+      className={`rounded-2xl border transition-all duration-300 overflow-hidden shadow-md ${isGet
           ? "border-emerald-500/30 bg-emerald-500/5 dark:bg-emerald-950/10"
           : "border-blue-500/30 bg-blue-500/5 dark:bg-blue-950/10"
-      }`}
+        }`}
     >
       {/* Swagger Accordion Header */}
       <div
@@ -96,11 +95,10 @@ const SwaggerEndpoint = ({
       >
         <div className="flex items-center gap-3 min-w-0">
           <span
-            className={`px-3 py-1 rounded-md font-mono font-extrabold text-xs tracking-wider text-white shadow-sm flex-shrink-0 ${
-              isGet
+            className={`px-3 py-1 rounded-md font-mono font-extrabold text-xs tracking-wider text-white shadow-sm flex-shrink-0 ${isGet
                 ? "bg-emerald-600 dark:bg-emerald-500"
                 : "bg-blue-600 dark:bg-blue-500"
-            }`}
+              }`}
           >
             {method}
           </span>
@@ -252,11 +250,10 @@ const SwaggerEndpoint = ({
                     Server Response:
                   </span>
                   <span
-                    className={`px-2.5 py-0.5 rounded-md font-mono text-xs font-bold ${
-                      responseStatus === 200
+                    className={`px-2.5 py-0.5 rounded-md font-mono text-xs font-bold ${responseStatus === 200
                         ? "bg-emerald-500/20 text-emerald-600 dark:text-emerald-400"
                         : "bg-red-500/20 text-red-500"
-                    }`}
+                      }`}
                   >
                     {responseStatus} {responseStatus === 200 ? "OK" : "Error"}
                   </span>
@@ -303,13 +300,13 @@ export default function DocsPage() {
   return (
     <>
       <Seo
-        title="Urva Gandhi | Developer Portal &amp; API Documentation"
-        description="Developer docs for Urva Gandhi's portfolio: OpenAPI spec, MCP server, free API keys, rate limits, and the versioning & deprecation policy."
+        title="Urva Yogeshkumar Gandhi | Developer Portal &amp; API Documentation"
+        description="Developer docs for Urva Yogeshkumar Gandhi's portfolio: OpenAPI spec, MCP server, free API keys, rate limits, and the versioning & deprecation policy."
         path="/docs"
         keywords={[
-          "Urva Gandhi API docs",
-          "Urva Gandhi OpenAPI",
-          "Urva Gandhi MCP server",
+          "Urva Yogeshkumar Gandhi API docs",
+          "Urva Yogeshkumar Gandhi OpenAPI",
+          "Urva Yogeshkumar Gandhi MCP server",
           "portfolio developer portal",
         ]}
         breadcrumb="Developer Docs"
@@ -334,7 +331,7 @@ export default function DocsPage() {
             <div className="text-lg text-dark/75 dark:text-light/75 text-center mb-12 max-w-2xl mx-auto leading-relaxed">
               Welcome to{" "}
               <strong>
-                Urva Gandhi&apos;s Interactive Swagger API Explorer
+                Urva Yogeshkumar Gandhi&apos;s Interactive Swagger API Explorer
               </strong>
               . Click any endpoint below to view schema parameters, execute live
               requests, and inspect real-time JSON responses directly in your
@@ -604,7 +601,7 @@ export default function DocsPage() {
                   method="GET"
                   path="/api/leetcode"
                   title="LeetCode Statistics &amp; Problem Metrics"
-                  description="Fetches verified LeetCode problem-solving metrics, contest rating (1637, Top 19.46%), total solved count, and difficulty breakdown for Urva Gandhi."
+                  description="Fetches verified LeetCode problem-solving metrics, contest rating (1637, Top 19.46%), total solved count, and difficulty breakdown for Urva Yogeshkumar Gandhi."
                   defaultParamName="username"
                   defaultParamValue="Urva_Gandhi"
                 />
@@ -614,7 +611,7 @@ export default function DocsPage() {
                   method="GET"
                   path="/api/codeforces"
                   title="Codeforces Contest Rating &amp; Metrics"
-                  description="Fetches Codeforces contest rating, max rating, rank status, and submission metrics for Urva Gandhi."
+                  description="Fetches Codeforces contest rating, max rating, rank status, and submission metrics for Urva Yogeshkumar Gandhi."
                   defaultParamName="username"
                   defaultParamValue="Urva_Gandhi"
                 />
@@ -652,7 +649,7 @@ export default function DocsPage() {
 
               <div className="p-8 sm:p-6 xs:p-4 rounded-3xl border border-dark/10 bg-light/80 dark:border-light/10 dark:bg-dark/80 backdrop-blur-md shadow-xl">
                 <div className="text-base text-dark/80 dark:text-light/80 mb-6 leading-relaxed">
-                  Urva Gandhi&apos;s Portfolio features a native, first-party{" "}
+                  Urva Yogeshkumar Gandhi&apos;s Portfolio features a native, first-party{" "}
                   <strong>Model Context Protocol (MCP)</strong> server
                   implementation supporting JSON-RPC 2.0 and Streamable HTTP.
                   This enables Claude, ChatGPT, and AI agents to invoke tools

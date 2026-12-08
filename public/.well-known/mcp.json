@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "name": "urva-gandhi-portfolio-mcp",
-  "description": "First-party Model Context Protocol (MCP) server providing structured tool access to Urva Gandhi's software engineering portfolio, verified coding statistics, project repository metadata, and contact info.",
+  "description": "First-party Model Context Protocol (MCP) server providing structured tool access to Urva Yogeshkumar Gandhi's software engineering portfolio, verified coding statistics, project repository metadata, and contact info.",
   "version": "1.0.0",
-  "vendor": "Urva Gandhi",
+  "vendor": "Urva Yogeshkumar Gandhi",
   "homepage": "https://urvagandhi.tech",
   "alternate_homepage": "https://urvagandhi-portfolio.vercel.app",
   "endpoints": {
@@ -26,21 +26,21 @@
   "resources": [
     {
       "uri": "portfolio://developer-profile",
-      "name": "Urva Gandhi Developer Profile & Credentials",
+      "name": "Urva Yogeshkumar Gandhi Developer Profile & Credentials",
       "description": "Complete developer profile, Nirma University education, Java/Spring Boot & AI tech stack, and hackathon achievements.",
       "mimeType": "application/json"
     },
     {
       "uri": "portfolio://llms-summary",
       "name": "LLM Agent Portfolio Summary",
-      "description": "Machine-readable summary of Urva Gandhi for AI agents.",
+      "description": "Machine-readable summary of Urva Yogeshkumar Gandhi for AI agents.",
       "mimeType": "text/markdown"
     }
   ],
   "tools": [
     {
       "name": "get_developer_profile",
-      "description": "Returns Urva Gandhi's developer profile, Nirma University education, Java/Spring Boot & AI tech stack, and hackathon achievements.",
+      "description": "Returns Urva Yogeshkumar Gandhi's developer profile, Nirma University education, Java/Spring Boot & AI tech stack, and hackathon achievements.",
       "inputSchema": {
         "type": "object",
         "properties": {}

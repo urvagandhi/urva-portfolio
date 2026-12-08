@@ -209,7 +209,7 @@ export const LeetCodeModal = ({ show, onClose, data }) => {
                 <div className="flex-1">
                   <div className="flex items-center gap-3 flex-wrap">
                     <h4 className="text-3xl xs:text-xl font-extrabold tracking-tight">
-                      {profile.realName || "Urva Gandhi"}
+                      {profile.realName || "Urva Yogeshkumar Gandhi"}
                     </h4>
                     {contest.rating && (
                       <span className="flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-solid border-amber-500/20">
@@ -262,11 +262,10 @@ export const LeetCodeModal = ({ show, onClose, data }) => {
                     <button
                       key={tab.id}
                       onClick={() => setActiveTab(tab.id)}
-                      className={`relative pb-3 xs:pb-2 px-4 xs:px-3 text-sm xs:text-xs font-bold flex items-center gap-2 transition-colors duration-200 whitespace-nowrap ${
-                        isActive
+                      className={`relative pb-3 xs:pb-2 px-4 xs:px-3 text-sm xs:text-xs font-bold flex items-center gap-2 transition-colors duration-200 whitespace-nowrap ${isActive
                           ? "text-amber-600 dark:text-amber-400"
                           : "text-dark/60 dark:text-light/60 hover:text-dark dark:hover:text-light"
-                      }`}
+                        }`}
                     >
                       <TabIcon className="w-4 h-4" />
                       {tab.label}
@@ -382,7 +381,7 @@ export const LeetCodeModal = ({ show, onClose, data }) => {
                                       </div>
                                       {badge.hoverText &&
                                         badge.hoverText !==
-                                          badge.displayName && (
+                                        badge.displayName && (
                                           <div className="text-[10px] opacity-80 font-medium mb-1">
                                             {badge.hoverText}
                                           </div>
@@ -673,9 +672,9 @@ export const LeetCodeModal = ({ show, onClose, data }) => {
                                 const percentage =
                                   totalSolved > 0
                                     ? (
-                                        (lang.problemsSolved / totalSolved) *
-                                        100
-                                      ).toFixed(1)
+                                      (lang.problemsSolved / totalSolved) *
+                                      100
+                                    ).toFixed(1)
                                     : "0";
 
                                 // Color badges depending on language
@@ -831,12 +830,12 @@ export const LeetCodeModal = ({ show, onClose, data }) => {
                                             padX +
                                             (i /
                                               (sortedHistory.length - 1 || 1)) *
-                                              (svgWidth - 2 * padX);
+                                            (svgWidth - 2 * padX);
                                           const y =
                                             svgHeight -
                                             padY -
                                             ((h.rating - minR) / rRange) *
-                                              (svgHeight - 2 * padY);
+                                            (svgHeight - 2 * padY);
                                           return { x, y, ...h };
                                         },
                                       );
@@ -887,7 +886,7 @@ export const LeetCodeModal = ({ show, onClose, data }) => {
                                               svgHeight -
                                               padY -
                                               ((rValue - minR) / rRange) *
-                                                (svgHeight - 2 * padY);
+                                              (svgHeight - 2 * padY);
                                             return (
                                               <g key={val}>
                                                 <line
@@ -934,7 +933,7 @@ export const LeetCodeModal = ({ show, onClose, data }) => {
                                           {points.map((p, idx) => {
                                             const isSelected =
                                               hoveredContest?.contest?.title ===
-                                                p.contest.title ||
+                                              p.contest.title ||
                                               (!hoveredContest &&
                                                 idx === points.length - 1);
                                             return (
@@ -943,11 +942,10 @@ export const LeetCodeModal = ({ show, onClose, data }) => {
                                                   cx={p.x}
                                                   cy={p.y}
                                                   r={isSelected ? 6 : 4}
-                                                  className={`fill-amber-500 transition-all duration-150 cursor-pointer ${
-                                                    isSelected
+                                                  className={`fill-amber-500 transition-all duration-150 cursor-pointer ${isSelected
                                                       ? "stroke-light dark:stroke-[#0d1117] stroke-2"
                                                       : "hover:scale-125"
-                                                  }`}
+                                                    }`}
                                                   onMouseEnter={() =>
                                                     setHoveredContest(p)
                                                   }
@@ -1109,11 +1107,10 @@ export const LeetCodeModal = ({ show, onClose, data }) => {
                                   </div>
 
                                   <span
-                                    className={`px-3 py-1 rounded-full text-xs font-bold ${
-                                      isAC
+                                    className={`px-3 py-1 rounded-full text-xs font-bold ${isAC
                                         ? "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-solid border-emerald-500/20"
                                         : "bg-red-500/10 text-red-600 dark:text-red-400 border border-solid border-red-500/20"
-                                    }`}
+                                      }`}
                                   >
                                     {sub.statusDisplay}
                                   </span>

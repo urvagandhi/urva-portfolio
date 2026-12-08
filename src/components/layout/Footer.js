@@ -93,7 +93,7 @@ const Footer = () => {
               target="_blank"
               className="underline underline-offset-2 hover:text-primary dark:hover:text-primaryDark"
             >
-              Urva Gandhi
+              Urva Yogeshkumar Gandhi
             </Link>
           </div>
         </div>

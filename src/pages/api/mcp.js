@@ -103,59 +103,72 @@ export default async function handler(req, res) {
 
     const profileData = {
       name: "Urva Yogeshkumar Gandhi",
-      title: "Software & AI Systems Engineer",
+      title:
+        "Java-Focused Full-Stack Developer | Applied AI Engineer | Open Source Contributor",
       domains: {
         active: activeDomain,
         primary: PRIMARY_DOMAIN,
         lifetime: LIFETIME_DOMAIN,
       },
       university: "Institute of Technology, Nirma University",
-      degree: "B.Tech Computer Science & Engineering (Minor: Adaptive AI)",
-      cgpa: "8.83 / 10",
+      degree:
+        "B.Tech Computer Science & Engineering (Minor: Adaptive AI), Aug 2023 - Present (Class of 2027)",
+      cgpa: "8.84 / 10",
       primarySkills: [
         "Java",
+        "Python",
+        "JavaScript",
+        "C++",
         "Spring Boot",
         "Spring Security",
-        "REST APIs",
-        "ReactJS",
+        "Node.js",
+        "Express.js",
+        "React 19",
         "Next.js",
-        "JavaScript",
-        "TypeScript",
-        "Python",
-        "C++",
+        "Tailwind CSS",
+        "REST APIs",
+        "PyTorch",
+        "TensorFlow",
+        "Scikit-learn",
+        "HuggingFace",
+        "Transformers",
+        "CrewAI",
+        "LangChain",
+        "Gemini",
+        "OpenAI APIs",
+        "RAG",
+        "LoRA/QLoRA",
         "PostgreSQL",
         "MongoDB",
         "MySQL",
         "Docker",
         "Git",
-        "Data Structures & Algorithms",
-        "Full Stack Development",
-        "Backend Development",
-        "Software Engineering",
-        "Machine Learning",
-        "Artificial Intelligence",
-        "NLP",
-        "Microservices",
+        "Maven",
+        "Postman",
+        "Linux",
+        "CI/CD",
+        "DSA",
         "OOP",
-        "JWT",
-        "OAuth 2.0",
+        "Microservices",
+        "RBAC",
+        "JWT/OAuth",
       ],
       hackathons: [
-        "1st Place – Health AI Innovation Hackathon 2025 (140+ teams)",
-        "Track Runner-Up – HACKaMINeD 2026 (400+ teams)",
-        "2nd Runner-Up – Odoo x Gujarat Vidyapith Hackathon 2026",
+        "1st Place - Health AI Innovation Hackathon 2025 (140+ teams)",
+        "Track Runner-Up - HACKaMINeD 2026 (400+ teams, 2,300+ registrations)",
+        "2nd Runner-Up - Odoo x Gujarat Vidyapith Hackathon 2026",
+        "Round 2 - Adobe India Connecting the Dots Hackathon 2025",
       ],
-      location:
-        "S-308, Venus Parkland, Near Vejalpur Police Chowki, Vejalpur, Ahmedabad, Gujarat, India - 380051",
-      emails: ["23bce078@nirmauni.ac.in", "urvagandhi24@gmail.com"],
-      phone: "+91-8866241204",
+      location: "Ahmedabad, Gujarat, India - 380051",
+      emails: ["urvagandhi24@gmail.com", "23bce078@nirmauni.ac.in"],
+      phone: "+91 8866241204",
       github: "https://github.com/urvagandhi",
-      linkedin: "https://www.linkedin.com/in/urva-gandhi/",
+      linkedin: "https://linkedin.com/in/urva-gandhi",
     };
 
     const llmsSummaryText = `# Urva Yogeshkumar Gandhi - Developer & Agent Context
-Final year CSE undergraduate at Nirma University (CGPA 8.83/10, Minor in Adaptive AI).
-Backend Engineer specializing in Java, Spring Boot, Microservices, REST APIs, and AI Agentic systems.
+Final year CSE undergraduate at Nirma University (CGPA 8.84/10, Minor in Adaptive AI, Class of 2027).
+Java-Focused Full-Stack Developer, Applied AI Engineer and Open Source Contributor (Apache Fineract, MozarkAI Optics Framework).
 Primary Web Domain: ${PRIMARY_DOMAIN} | Alternate Mirror: ${LIFETIME_DOMAIN}`;
 
     // Handle MCP JSON-RPC 2.0 requests
@@ -187,7 +200,7 @@ Primary Web Domain: ${PRIMARY_DOMAIN} | Alternate Mirror: ${LIFETIME_DOMAIN}`;
             version: "1.0.0",
           },
           instructions:
-            "Urva Gandhi portfolio MCP server. Public read-only tools: get_developer_profile, get_coding_stats, get_projects, get_contact_info. Available resources: portfolio://developer-profile and portfolio://llms-summary.",
+            "Urva Yogeshkumar Gandhi portfolio MCP server. Public read-only tools: get_developer_profile, get_coding_stats, get_projects, get_contact_info. Available resources: portfolio://developer-profile and portfolio://llms-summary.",
         });
       }
 
@@ -206,7 +219,7 @@ Primary Web Domain: ${PRIMARY_DOMAIN} | Alternate Mirror: ${LIFETIME_DOMAIN}`;
           resources: [
             {
               uri: "portfolio://developer-profile",
-              name: "Urva Gandhi Developer Profile & Credentials",
+              name: "Urva Yogeshkumar Gandhi Developer Profile & Credentials",
               description:
                 "Complete developer profile, Nirma University education, Java/Spring Boot & AI tech stack, and hackathon achievements.",
               mimeType: "application/json",
@@ -215,7 +228,7 @@ Primary Web Domain: ${PRIMARY_DOMAIN} | Alternate Mirror: ${LIFETIME_DOMAIN}`;
               uri: "portfolio://llms-summary",
               name: "LLM Agent Portfolio Summary",
               description:
-                "Machine-readable summary of Urva Gandhi for AI agents.",
+                "Machine-readable summary of Urva Yogeshkumar Gandhi for AI agents.",
               mimeType: "text/markdown",
             },
           ],
@@ -270,18 +283,22 @@ Primary Web Domain: ${PRIMARY_DOMAIN} | Alternate Mirror: ${LIFETIME_DOMAIN}`;
             platform: args.platform || "all",
             platforms: {
               leetcode: {
-                username: "Urva_Gandhi",
-                solved: "300+ DSA Problems",
-                rating: 1637,
-                topPercentile: "Top 19.46%",
-                profile: "https://leetcode.com/u/Urva_Gandhi/",
+                username: "urva_gandhi",
+                solved: "350+ DSA Problems",
+                rating: 1607,
+                topPercentile: "Top 22.84%",
+                profile: "https://leetcode.com/u/urva_gandhi",
               },
               codeforces: {
                 username: "Urva_Gandhi",
+                rank: "Pupil",
+                maxRating: 1307,
                 profile: "https://codeforces.com/profile/Urva_Gandhi",
               },
               codechef: {
                 username: "urva_gandhi",
+                stars: "1-star",
+                rating: 1264,
                 profile: "https://www.codechef.com/users/urva_gandhi",
               },
               gfg: {
@@ -297,22 +314,18 @@ Primary Web Domain: ${PRIMARY_DOMAIN} | Alternate Mirror: ${LIFETIME_DOMAIN}`;
         } else if (name === "get_projects") {
           toolResult = [
             {
-              title: "CoinTrack – Multi-Broker Finance Platform",
-              role: "Self Project (Team Size: 1)",
+              title: "CoinTrack - Multi-Broker Finance Platform",
+              role: "Aug 2025 - May 2026",
               techStack: [
-                "Java",
+                "Java 21",
                 "Spring Boot",
                 "Spring Security",
-                "MongoDB",
+                "Next.js",
+                "MongoDB Atlas",
                 "Docker",
-                "REST API",
-                "JWT",
-                "AES-256 Encryption",
-                "Caffeine",
-                "Bucket4j",
               ],
               description:
-                "Designed & shipped a multi-broker investment platform with 45+ REST endpoints using hexagonal architecture. Aggregated Zerodha, Angel One, Upstox into real-time P&L dashboard. TOTP 2FA, OAuth 2.0, AES encryption.",
+                "Brings equities, mutual funds, gold, FD, PPF and EPF across Zerodha, Angel One and Upstox into one live P&L dashboard with 45+ REST endpoints across 8 modules, 15-minute background synchronisation, Google OAuth 2.0 SSO, mandatory TOTP 2FA, AES-256-GCM encryption, JWT refresh-token rotation, Caffeine token blacklisting, Bucket4j rate limiting and 41 financial calculators.",
               github: "https://github.com/urvagandhi/cointrack",
             },
             {

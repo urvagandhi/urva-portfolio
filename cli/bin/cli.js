@@ -38,9 +38,9 @@ function request(url, { method = "GET", body } = {}) {
           Accept: "application/json",
           ...(payload
             ? {
-                "Content-Type": "application/json",
-                "Content-Length": Buffer.byteLength(payload),
-              }
+              "Content-Type": "application/json",
+              "Content-Length": Buffer.byteLength(payload),
+            }
             : {}),
         },
       },
@@ -127,7 +127,7 @@ function out(value) {
 }
 
 function help() {
-  return `Urva Gandhi - Developer & AI Systems CLI v${VERSION}
+  return `Urva Yogeshkumar Gandhi - Developer & AI Systems CLI v${VERSION}
 
 Usage:
   urvagandhi <command> [args] [--json]

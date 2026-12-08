@@ -27,15 +27,15 @@ export default function Document() {
         />
 
         {/* Brand Discoverability & Meta Tags */}
-        <meta name="application-name" content="Urva Gandhi Portfolio" />
+        <meta name="application-name" content="Urva Yogeshkumar Gandhi Portfolio" />
         <meta
           name="apple-mobile-web-app-title"
-          content="Urva Gandhi Portfolio"
+          content="Urva Yogeshkumar Gandhi Portfolio"
         />
         <meta name="author" content="Urva Yogeshkumar Gandhi" />
         <meta
           name="keywords"
-          content="Urva Gandhi, Urva Gandhi Portfolio, Urva Yogeshkumar Gandhi, Nirma University, Java Spring Boot, AI Engineer, Full Stack Engineer, urvagandhi.tech, urvagandhi-portfolio.vercel.app"
+          content="Urva Yogeshkumar Gandhi, Urva Yogeshkumar Gandhi Portfolio, Urva Yogeshkumar Gandhi, Nirma University, Java Spring Boot, AI Engineer, Full Stack Engineer, urvagandhi.tech, urvagandhi-portfolio.vercel.app"
         />
 
         {/* Machine Resource Links for AI Agents */}
@@ -53,7 +53,7 @@ export default function Document() {
         />
 
         {/* OpenGraph & Twitter default metadata */}
-        <meta property="og:site_name" content="Urva Gandhi Portfolio" />
+        <meta property="og:site_name" content="Urva Yogeshkumar Gandhi Portfolio" />
         <meta property="og:type" content="website" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:creator" content="@urvagandhi" />
@@ -68,17 +68,17 @@ export default function Document() {
                 {
                   "@type": "Person",
                   "@id": "https://urvagandhi.tech/#person",
-                  name: "Urva Gandhi",
+                  name: "Urva Yogeshkumar Gandhi",
                   alternateName: [
                     "Urva Yogeshkumar Gandhi",
-                    "Urva Gandhi Portfolio",
-                    "Urva Gandhi Nirma University",
-                    "Urva Gandhi Developer",
+                    "Urva Yogeshkumar Gandhi Portfolio",
+                    "Urva Yogeshkumar Gandhi Nirma University",
+                    "Urva Yogeshkumar Gandhi Developer",
                   ],
                   url: "https://urvagandhi.tech",
                   image: "https://urvagandhi.tech/images/profile/urva.png",
-                  telephone: "+91-8866241204",
-                  email: "23bce078@nirmauni.ac.in",
+                  telephone: "+91 8866241204",
+                  email: "urvagandhi24@gmail.com",
                   address: {
                     "@type": "PostalAddress",
                     streetAddress:
@@ -93,17 +93,13 @@ export default function Document() {
                     name: "Institute of Technology, Nirma University",
                     url: "https://www.nirmauni.ac.in/",
                   },
-                  worksFor: {
-                    "@type": "Organization",
-                    name: "Kautilyam",
-                    jobTitle: "Backend Developer Intern",
-                  },
-                  jobTitle: "Software & AI Systems Engineer",
+                  jobTitle:
+                    "Java-Focused Full-Stack Developer | Applied AI Engineer | Open Source Contributor",
                   sameAs: [
                     "https://urvagandhi-portfolio.vercel.app",
                     "https://github.com/urvagandhi",
-                    "https://www.linkedin.com/in/urva-gandhi/",
-                    "https://leetcode.com/u/Urva_Gandhi/",
+                    "https://linkedin.com/in/urva-gandhi",
+                    "https://leetcode.com/u/urva_gandhi",
                     "https://codeforces.com/profile/Urva_Gandhi",
                     "https://www.codechef.com/users/urva_gandhi",
                   ],
@@ -112,11 +108,11 @@ export default function Document() {
                   "@type": "WebSite",
                   "@id": "https://urvagandhi.tech/#website",
                   url: "https://urvagandhi.tech",
-                  name: "Urva Gandhi Portfolio",
+                  name: "Urva Yogeshkumar Gandhi Portfolio",
                   alternateName: [
-                    "Urva Gandhi Developer Portfolio",
-                    "Urva Gandhi Personal Website",
-                    "Urva Gandhi Tech Portfolio",
+                    "Urva Yogeshkumar Gandhi Developer Portfolio",
+                    "Urva Yogeshkumar Gandhi Personal Website",
+                    "Urva Yogeshkumar Gandhi Tech Portfolio",
                   ],
                   publisher: {
                     "@id": "https://urvagandhi.tech/#person",
@@ -126,7 +122,7 @@ export default function Document() {
                   "@type": "ProfilePage",
                   "@id": "https://urvagandhi.tech/#profilepage",
                   url: "https://urvagandhi.tech",
-                  name: "Urva Gandhi Official Portfolio & Developer Profile",
+                  name: "Urva Yogeshkumar Gandhi Official Portfolio & Developer Profile",
                   mainEntity: {
                     "@id": "https://urvagandhi.tech/#person",
                   },
@@ -156,96 +152,114 @@ export default function Document() {
           }}
           aria-hidden="true"
         >
-          <h1>Urva Yogeshkumar Gandhi — Backend &amp; AI Systems Engineer</h1>
+          <h1>
+            Urva Yogeshkumar Gandhi | Java-Focused Full-Stack Developer, Applied AI Engineer
+            &amp; Open Source Contributor
+          </h1>
           <p>
-            Official developer portfolio, API platform, and MCP server for Urva
-            Yogeshkumar Gandhi. Final-year Computer Science &amp; Engineering
-            undergraduate at Nirma University (Minor: Adaptive AI, CGPA:
-            8.83/10). Production-level Java backend developer and 3x Hackathon
-            Winner specializing in Spring Boot, Microservices, Hexagonal
-            Architecture, and Multi-Agent AI systems.
+            Official developer portfolio, API platform and MCP server for Urva
+            Gandhi. Final-year Computer Science &amp; Engineering undergraduate
+            at Nirma University (Minor in Adaptive AI, CGPA 8.84/10, Aug 2023 -
+            Present, Class of 2027). Java-focused full-stack developer, applied
+            AI engineer and open source contributor (Apache Fineract, MozarkAI
+            Optics Framework).
           </p>
           <h2>What This Site Is</h2>
           <p>
             The official personal portfolio, developer documentation portal,
-            public REST API, and Model Context Protocol (MCP) server for Urva
-            Yogeshkumar Gandhi.
+            public REST API and Model Context Protocol (MCP) server for Urva
+            Gandhi.
           </p>
           <h2>Who This Site Is For</h2>
           <p>
             Technical recruiters, engineering managers, hiring teams, CTOs,
-            software developers, and autonomous AI agents seeking backend
-            software engineers, Spring Boot developers, and AI systems
-            consultants.
+            software developers and autonomous AI agents seeking Java backend
+            engineers, full-stack developers and applied AI engineers.
           </p>
           <h2>Contact Information</h2>
           <p>
-            Academic Email: 23bce078@nirmauni.ac.in | Personal Email:
-            urvagandhi24@gmail.com | Phone: +91-8866241204 / +91-7203030498 |
-            GitHub: https://github.com/urvagandhi | LinkedIn:
-            https://www.linkedin.com/in/urva-gandhi/ | Address: S-308, Venus
-            Parkland, Near Vejalpur Police Chowki, Vejalpur, Ahmedabad, Gujarat,
-            India — 380051
+            Email: urvagandhi24@gmail.com | Academic Email:
+            23bce078@nirmauni.ac.in | Phone: +91 8866241204 | GitHub:
+            https://github.com/urvagandhi | LinkedIn:
+            https://linkedin.com/in/urva-gandhi | Address: Ahmedabad, Gujarat,
+            India
           </p>
           <h2>Pricing &amp; Availability</h2>
           <p>
             Public REST API &amp; MCP Server: Free ($0) open access (Rate limit:
             100 requests/min). Hiring Availability: Open for Full-Time
-            Backend/Software Engineering roles, Spring Boot contracts, AI
-            Systems consulting, and internships. Direct recruitment with zero
-            platform fees.
+            Backend, Full-Stack and Applied AI Engineering roles.
           </p>
           <h2>Featured Projects</h2>
           <p>
-            1. CoinTrack — Multi-Broker Finance Platform: Java, Spring Boot,
-            Spring Security, MongoDB, Docker, 45+ REST endpoints, Hexagonal
-            Architecture, TOTP 2FA, OAuth 2.0, AES-256 encryption. Repository:
-            https://github.com/urvagandhi/cointrack
+            1. CoinTrack - Multi-Broker Finance Platform (Aug 2025 - May 2026):
+            Java 21, Spring Boot, Spring Security, Next.js, MongoDB Atlas,
+            Docker, 45+ REST endpoints across 8 modules, Google OAuth 2.0 SSO,
+            TOTP 2FA, AES-256-GCM encryption, JWT refresh-token rotation,
+            Caffeine token blacklisting, Bucket4j rate limiting and 41 financial
+            calculators. Repository: https://github.com/urvagandhi/cointrack
           </p>
           <p>
-            2. FleetFlow — Fleet &amp; Logistics Management System (Odoo
-            Hackathon 2026, 2nd Runner-Up): ReactJS, TypeScript, ExpressJS,
-            PostgreSQL, Prisma ORM, Socket.IO, Docker, 30+ APIs. Repository:
+            2. Agent Paperpal - Agentic AI Manuscript Formatter (Mar 2026, Track
+            Runner-Up HACKaMINeD &apos;26): 4-agent CrewAI and Google Gemini 2.5
+            Flash pipeline, React 19 web app, Microsoft Word Add-in (Office.js)
+            and 7-dimensional compliance scoring.
+          </p>
+          <p>
+            3. FleetFlow - Fleet &amp; Logistics Management System (Mar 2026,
+            2nd Runner-Up Odoo x Gujarat Vidyapith Hackathon &apos;26): 9
+            modules, 30+ APIs, TypeScript, Node.js, Express.js, React 19,
+            PostgreSQL, Prisma ORM, 4-role RBAC, immutable audit logs, Socket.IO
+            and Docker Compose. Repository:
             https://github.com/urvagandhi/Odoo-Hackathon-26
           </p>
           <p>
-            3. Agent Paperpal — Agentic AI Manuscript Formatter (HACKaMINeD
-            2026, Track Runner-Up): Python, CrewAI, ReactJS, Google Gemini,
-            Office.js, multi-agent AI formatting.
-          </p>
-          <p>
-            4. RWEsearch — Healthcare Analytics Platform (Health AI Hackathon
-            2025, 1st Place Winner): Python, Scikit-learn, XGBoost, TensorFlow,
-            Streamlit. Repository:
+            4. RWEsearch - Healthcare Analytics Platform (Aug 2025 - Sep 2025,
+            1st Place Health AI Innovation Hackathon 2025): Dockerised Python
+            and Streamlit platform predicting 30-, 60- and 90-day hospital
+            readmissions. Repository:
             https://github.com/urvagandhi/RWEsearch-Hackathon
           </p>
-          <h2>Hackathon Awards</h2>
           <p>
-            1st Place Winner: Health AI Innovation Hackathon 2025 (140+ teams).
-            Track Runner-Up: HACKaMINeD 2026 (400+ teams). 2nd Runner-Up: Odoo x
-            Gujarat Vidyapith National Hackathon 2026.
+            5. CodeGuardian - AI Code Vulnerability Detection System: Fine-tuned
+            CodeBERT and GraphCodeBERT with LoRA/QLoRA, HuggingFace embeddings
+            and FAISS vector indexing. Repository:
+            https://github.com/Harsh204k/codeGuardian
+          </p>
+          <h2>Hackathon Awards &amp; Competitive Programming</h2>
+          <p>
+            1st Place: Health AI Innovation Hackathon 2025 (140+ teams). Track
+            Runner-Up: HACKaMINeD 2026 (400+ teams, 2,300+ registrations). 2nd
+            Runner-Up: Odoo x Gujarat Vidyapith Hackathon 2026. Round 2: Adobe
+            India Connecting the Dots Hackathon 2025. LeetCode Contest Rating
+            1607 (Top 22.84%, 350+ DSA problems solved). Codeforces Pupil (Max
+            Rating 1307). CodeChef 1-star Rated (1264).
           </p>
           <h2>Education</h2>
           <p>
-            B.Tech Computer Science &amp; Engineering (Minor: Adaptive AI),
-            Institute of Technology, Nirma University, CGPA: 8.83/10. Department
-            of CSE: https://cse.nirmauni.ac.in | Institute:
-            https://technology.nirmauni.ac.in
+            B.Tech Computer Science &amp; Engineering (Minor in Adaptive AI),
+            Nirma University (Aug 2023 - Present, Class of 2027), CGPA: 8.84/10.
+            HSC: Advait Vidhyaniketan (Jul 2021 - May 2023, 99.28 percentile).
+            SSC: Swami Vivekanand School (May 2021, 96.92 percentile).
           </p>
           <h2>Technical Skills</h2>
           <p>
-            Java, Spring Boot, Spring Security, REST APIs, Microservices,
-            Hexagonal Architecture, PostgreSQL, MongoDB, MySQL, Docker, JWT,
-            OAuth 2.0, ReactJS, Next.js, TypeScript, Socket.IO, Prisma ORM,
-            Python, CrewAI, Scikit-learn, XGBoost, TensorFlow, Google Gemini
-            API. Competitive Programming: 300+ LeetCode problems (Rating: 1637,
-            Top 19.46%).
+            Languages: Java, Python, JavaScript, C++. Backend &amp; Frameworks:
+            Spring Boot, Spring Security, Node.js, Express.js, React 19,
+            Next.js, Tailwind CSS, REST APIs. AI / ML: PyTorch, TensorFlow,
+            Scikit-learn, HuggingFace, Transformers, CrewAI, LangChain, Gemini,
+            OpenAI APIs, RAG, LoRA/QLoRA. Databases: PostgreSQL, MongoDB, MySQL.
+            Tools &amp; Concepts: Docker, Git, Maven, Postman, Linux, CI/CD,
+            DSA, OOP, Microservices, RBAC, JWT/OAuth.
           </p>
-          <h2>Experience</h2>
+          <h2>Experience &amp; Open Source</h2>
           <p>
-            Backend Developer Intern — Kautilyam (04 May 2026 – 27 Jun 2026):
-            Spring Boot, Java, ReactJS backend services and MongoDB
-            integrations.
+            MozarkAI Optics Framework (Open Source Contributor, Dec 2026 -
+            Present, PR #1588 Python). Apache Fineract (Open Source Contributor,
+            Nov 2026 - Present, 6 merged Java QueryDSL PRs). Kautilyam (Backend
+            Developer Intern, Surat, India, May 2026 - Jun 2026). MyMediVault
+            (Freelance Software Engineer, End-to-End Delivery, Jan 2026 - Apr
+            2026, https://mymedivault.in/).
           </p>
           <h2>Navigation &amp; Agent Resources</h2>
           <p>
@@ -255,10 +269,9 @@ export default function Document() {
           </p>
           <h2>Key Differentiation</h2>
           <p>
-            Nirma University CSE (Minor in Adaptive AI), CGPA 8.83/10. 3x
-            Hackathon Winner across 700+ competing teams. Hexagonal
-            Architecture, Spring Boot Microservices, JWT/OAuth 2.0, Multi-Agent
-            Systems. 300+ LeetCode (Top 19.46%).
+            Nirma University CSE (Minor in Adaptive AI), CGPA 8.84/10. Open
+            source contributor at Apache Fineract and MozarkAI. 3x Hackathon
+            Winner. 350+ LeetCode problems solved (Rating 1607, Top 22.84%).
           </p>
         </article>
         <Main />

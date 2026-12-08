@@ -1,11 +1,11 @@
 {
   "openapi": "3.0.3",
   "info": {
-    "title": "Urva Gandhi Portfolio Developer API & MCP Server",
-    "description": "Public REST APIs, Model Context Protocol (MCP) server, and developer endpoints providing verified coding statistics, developer profile metadata, and interactive contact handling for Urva Gandhi.",
+    "title": "Urva Yogeshkumar Gandhi Portfolio Developer API & MCP Server",
+    "description": "Public REST APIs, Model Context Protocol (MCP) server, and developer endpoints providing verified coding statistics, developer profile metadata, and interactive contact handling for Urva Yogeshkumar Gandhi.",
     "version": "1.0.0",
     "contact": {
-      "name": "Urva Gandhi",
+      "name": "Urva Yogeshkumar Gandhi",
       "email": "23bce078@nirmauni.ac.in",
       "url": "https://urvagandhi.tech"
     },
@@ -31,7 +31,7 @@
       "get": {
         "operationId": "getLeetCodeStats",
         "summary": "Get LeetCode Statistics",
-        "description": "Fetches verified LeetCode profile statistics, global ranking, total problems solved, contest rating, and difficulty breakdown for Urva Gandhi.",
+        "description": "Fetches verified LeetCode profile statistics, global ranking, total problems solved, contest rating, and difficulty breakdown for Urva Yogeshkumar Gandhi.",
         "security": [],
         "parameters": [
           {
@@ -41,7 +41,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -104,7 +106,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -157,7 +161,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -210,7 +216,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -253,7 +261,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -286,10 +296,12 @@
       "post": {
         "operationId": "submitContactInquiry",
         "summary": "Submit Contact Form Inquiry",
-        "description": "Delivers an inquiry email directly to Urva Gandhi via Brevo HTTPS REST API.",
+        "description": "Delivers an inquiry email directly to Urva Yogeshkumar Gandhi via Brevo HTTPS REST API.",
         "security": [
           {
-            "oauth2": ["profile:write"]
+            "oauth2": [
+              "profile:write"
+            ]
           }
         ],
         "requestBody": {
@@ -332,7 +344,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           }
@@ -365,7 +379,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           }
@@ -406,7 +422,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           }
@@ -417,7 +435,7 @@
       "get": {
         "operationId": "getLeetCodeStats",
         "summary": "Get LeetCode Statistics",
-        "description": "Fetches verified LeetCode profile statistics, global ranking, total problems solved, contest rating, and difficulty breakdown for Urva Gandhi.",
+        "description": "Fetches verified LeetCode profile statistics, global ranking, total problems solved, contest rating, and difficulty breakdown for Urva Yogeshkumar Gandhi.",
         "security": [],
         "parameters": [
           {
@@ -427,7 +445,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -480,7 +500,7 @@
       "get": {
         "operationId": "getLeetCodeStats",
         "summary": "Get LeetCode Statistics",
-        "description": "Fetches verified LeetCode profile statistics, global ranking, total problems solved, contest rating, and difficulty breakdown for Urva Gandhi.",
+        "description": "Fetches verified LeetCode profile statistics, global ranking, total problems solved, contest rating, and difficulty breakdown for Urva Yogeshkumar Gandhi.",
         "security": [],
         "parameters": [
           {
@@ -490,7 +510,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -553,7 +575,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -606,7 +630,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -659,7 +685,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -712,7 +740,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -765,7 +795,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -808,7 +840,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -851,7 +885,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -894,7 +930,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           },
@@ -927,10 +965,12 @@
       "post": {
         "operationId": "submitContactInquiry",
         "summary": "Submit Contact Form Inquiry",
-        "description": "Delivers an inquiry email directly to Urva Gandhi via Brevo HTTPS REST API.",
+        "description": "Delivers an inquiry email directly to Urva Yogeshkumar Gandhi via Brevo HTTPS REST API.",
         "security": [
           {
-            "oauth2": ["profile:write"]
+            "oauth2": [
+              "profile:write"
+            ]
           }
         ],
         "requestBody": {
@@ -973,7 +1013,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           }
@@ -984,10 +1026,12 @@
       "post": {
         "operationId": "submitContactInquiry",
         "summary": "Submit Contact Form Inquiry",
-        "description": "Delivers an inquiry email directly to Urva Gandhi via Brevo HTTPS REST API.",
+        "description": "Delivers an inquiry email directly to Urva Yogeshkumar Gandhi via Brevo HTTPS REST API.",
         "security": [
           {
-            "oauth2": ["profile:write"]
+            "oauth2": [
+              "profile:write"
+            ]
           }
         ],
         "requestBody": {
@@ -1030,7 +1074,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           }
@@ -1063,7 +1109,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           }
@@ -1104,7 +1152,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           }
@@ -1137,7 +1187,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           }
@@ -1178,7 +1230,9 @@
             "description": "API version to target. Omit to use the latest stable version (1).",
             "schema": {
               "type": "string",
-              "enum": ["1"],
+              "enum": [
+                "1"
+              ],
               "default": "1"
             }
           }
@@ -1212,7 +1266,13 @@
     "schemas": {
       "ErrorResponse": {
         "type": "object",
-        "required": ["type", "title", "status", "code", "detail"],
+        "required": [
+          "type",
+          "title",
+          "status",
+          "code",
+          "detail"
+        ],
         "properties": {
           "type": {
             "type": "string",
@@ -1331,7 +1391,11 @@
       },
       "ContactPayload": {
         "type": "object",
-        "required": ["name", "email", "message"],
+        "required": [
+          "name",
+          "email",
+          "message"
+        ],
         "properties": {
           "name": {
             "type": "string",
@@ -1383,7 +1447,10 @@
       },
       "McpRequest": {
         "type": "object",
-        "required": ["jsonrpc", "method"],
+        "required": [
+          "jsonrpc",
+          "method"
+        ],
         "properties": {
           "jsonrpc": {
             "type": "string",

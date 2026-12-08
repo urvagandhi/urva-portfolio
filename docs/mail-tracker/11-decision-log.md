@@ -11,7 +11,7 @@
 
 ## 1. Overview and Governance
 
-This document records all architectural and operational decisions approved by Urva Gandhi at the conclusion of Phase 1 Discovery on 15 November 2026. Every decision is immutable during Phase 2 and Phase 3 unless formally re-opened with a dated addendum.
+This document records all architectural and operational decisions approved by Urva Yogeshkumar Gandhi at the conclusion of Phase 1 Discovery on 15 November 2026. Every decision is immutable during Phase 2 and Phase 3 unless formally re-opened with a dated addendum.
 
 ---
 
